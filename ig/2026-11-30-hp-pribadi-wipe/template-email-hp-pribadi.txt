@@ -1,0 +1,21 @@
+Template email ke IT (cc HRD) soal HP pribadi yang dipakai email kantor
+Sumber: Apple Platform Deployment, "Erase Apple devices" (support.apple.com/guide/deployment/dep0a819891e)
+
+Subjek: Konfirmasi metode pendaftaran HP pribadi untuk email kantor
+
+Pak/Bu [nama IT],
+
+HP yang saya pakai untuk email kantor adalah HP pribadi saya.
+Mohon info tertulis:
+1. HP ini didaftarkan dengan metode enrollment apa (User Enrollment, Device Enrollment, atau Automated Device Enrollment)?
+2. Data apa saja yang terhapus kalau HP dilaporkan hilang atau saya resign?
+
+Kalau memungkinkan, saya minta HP ini didaftarkan lewat User Enrollment, supaya data kantor dan data pribadi terpisah.
+
+Terima kasih,
+[nama], [divisi]
+
+Catatan:
+- Lampirkan email permintaan daftar HP yang dulu dikirim IT.
+- Panduan Apple: remote wipe (Erase All Content and Settings) tidak bisa dilakukan untuk akun User Enrollment. HP yang didaftarkan lewat Device Enrollment / Automated Device Enrollment tetap bisa dihapus total.
+- HP tetap bisa diatur terhapus otomatis setelah salah kode berkali-kali, jadi backup foto penting sendiri.
