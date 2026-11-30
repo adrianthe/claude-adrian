@@ -1,0 +1,22 @@
+CHECKLIST BAYAR QRIS AMAN (dari @adrianthe_)
+
+Sebelum scan
+[ ] Lihat stikernya: ada stiker lain yang ditempel di atasnya? Pinggirnya ngelupas, numpuk, atau beda warna? Kalau ragu, minta QR dari kasir atau dari tent card resminya.
+[ ] Scan cuma dari aplikasi m-banking atau e-wallet resmi. Jangan pakai aplikasi kamera HP.
+
+Setelah scan, SEBELUM masukin PIN
+[ ] Baca nama merchant yang muncul di layar.
+[ ] Tanya penjualnya: "Nama tokonya apa, Kak?" Nama di layar beda = batalin.
+[ ] Cek nominalnya sudah sesuai.
+
+Tanda QRIS palsu
+[ ] Habis scan kebuka link dan disuruh isi username, password, atau PIN = QRIS palsu. Tutup, jangan diisi.
+[ ] QRIS asli nggak pernah minta data login m-banking.
+
+Kalau udah kejadian
+1. Lapor ke bank atau aplikasi pembayaran lo dulu (call center resmi di belakang kartu atau di aplikasi).
+2. Kalau belum beres, adukan ke Bank Indonesia lewat BICARA 131 (telepon 131, email bicara@bi.go.id).
+
+Kirim ke orang rumah. Kalimatnya cukup satu: sebelum PIN, baca nama tokonya.
+
+Sumber: Bank Indonesia (Cerita BI, 11/11/2026), BCA Awas Modus (tips aman transaksi QRIS), detikFinance (04/08/2026), CNBC Indonesia (28/11/2026).
