@@ -1,0 +1,21 @@
+Template email ke IT (cc HRD) minta Managed Apple Account untuk Mac kantor
+Sumber: Apple Business, "Intro to Managed Apple Accounts" (support.apple.com/guide/business/axm78b477c81)
+
+Subjek: Permintaan Managed Apple Account untuk Mac kantor [nomor aset]
+
+Pak/Bu [nama IT],
+
+Terkait Mac kantor nomor aset [nomor aset], saya minta dibuatkan Managed Apple Account untuk kerja.
+Apple Business menyebut akun ini dibuat untuk organisasi dan membantu memisahkan data kantor dari data pribadi.
+
+Selama akun tersebut belum ada, saya keberatan login Apple Account pribadi di perangkat kantor, karena akun itu terhubung ke iCloud keluarga saya.
+
+Mohon konfirmasi tertulis paling lambat [tanggal].
+
+Terima kasih,
+[nama], [divisi]
+
+Catatan:
+- Managed Apple Account baru bisa dipakai login di perangkat setelah organisasi diverifikasi di Apple Business.
+- Akun ini punya batas: nggak bisa belanja di App Store, dan Find My, iCloud Mail, Family Sharing nggak tersedia.
+- Apple tidak melarang akun pribadi di Mac kantor. Ini cara yang Apple sediakan, bukan aturan hukum.
