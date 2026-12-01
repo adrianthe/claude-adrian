@@ -1,0 +1,32 @@
+CHECKLIST CEK STATUS NPWP (NIK) DI CORETAX
+dari @adrianthe_
+
+Dasar: sejak PMK 112/PMK.03/2022, NIK orang pribadi penduduk dipakai sebagai NPWP. NIK bisa udah kecatat di sistem pajak walaupun lu nggak pernah daftar NPWP (misalnya lewat integrasi data kependudukan atau unit pajak keluarga).
+
+[ ] 1. Buka coretaxdjp.pajak.go.id
+[ ] 2. Login: ID Pengguna = NIK 16 digit, isi kata sandi + kode keamanan
+       (Belum punya kata sandi / nggak bisa login padahal dulu udah punya NPWP?
+        Di halaman depan Coretax ada menu Aktivasi Akun Wajib Pajak: isi NPWP atau NIK,
+        verifikasi identitas, ikutin langkahnya. Ini cuma buka akses akun.)
+[ ] 3. Masuk Portal Saya > Profil Saya
+[ ] 4. Catat status NPWP yang tertulis:
+       - Aktif            : NIK lu udah jalan sebagai NPWP
+       - Belum Aktif (SPDN): NIK udah tercatat di sistem pajak, tapi belum diaktifin sebagai NPWP
+       - Nonaktif         : terdaftar, tapi statusnya dimatiin
+[ ] 5. Kalau Belum Aktif dan lu memang perlu NPWP:
+       Portal Saya > Aktivasi NIK > isi formulir > centang pernyataan > kirim
+[ ] 6. Kalau Nonaktif dan mau dipakai lagi:
+       Portal Saya > Perubahan Status > Pengaktifan Kembali Wajib Pajak Nonaktif
+[ ] 7. Cek juga punya pasangan / anggota keluarga yang udah kerja
+
+Kenapa sekarang:
+- SPT Tahunan orang pribadi tahun pajak 2026 batasnya 31 Maret 2027.
+- Telat lapor SPT Tahunan orang pribadi kena denda Rp100.000 (UU KUP Pasal 7).
+- Akun yang nggak bisa dibuka biasanya baru ketahuan pas mau lapor.
+
+Catatan biar adil:
+- Nggak semua pemilik NIK wajib aktif sebagai NPWP. Kewajibannya ikut aturan yang berlaku.
+- Anak di bawah 18 tahun nggak bisa aktivasi NIK sebagai NPWP.
+- Kalau aktivasi online gagal atau ragu, tanya KPP terdekat atau Kring Pajak.
+
+Sumber: PMK 112/PMK.03/2022 (jdih.kemenkeu.go.id), pajak.go.id, UU KUP Pasal 7.
