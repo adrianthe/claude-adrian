@@ -1,0 +1,35 @@
+5 PROMPT BIAR AI NYERANG IDE KAMU (BUKAN MUJI)
++ 3 prompt bonus
+dari @adrianthe.ai
+
+Kenapa perlu: kalau kamu nanya "ide aku bagus nggak?", AI cenderung setuju dan muji. Prompt di bawah maksa dia jadi kritikus. Ganti bagian [dalam kurung siku] sama punya kamu. Bisa dipakai di ChatGPT, Claude, atau Gemini.
+
+1. CARI CELAHNYA, JANGAN PUJI
+Ini ide aku: [jelaskan ide]. Jangan puji. Cari 5 kelemahan paling serius, urutkan dari yang paling bisa bikin gagal. Tiap kelemahan kasih 1 cara ngetesnya minggu ini.
+
+2. JADI INVESTOR YANG SKEPTIS
+Jadi investor skeptis yang udah lihat ratusan ide kayak gini gagal. Tanya aku 7 pertanyaan paling susah soal [ide]. Tanya satu per satu, tunggu jawabanku. Habis semua kejawab, kasih nilai 1 sampai 10 plus alasannya.
+
+3. PRE-MORTEM
+Bayangin 1 tahun lagi [ide] ini gagal total. Tulis 5 alasan paling mungkin kenapa gagal, lalu tandai mana yang bisa aku cegah mulai sekarang dan caranya.
+
+4. DARI KACAMATA PELANGGAN
+Kamu adalah [target pelanggan, misal: ibu rumah tangga 35 tahun di Bekasi]. Kamu lihat penawaran ini: [jelaskan produk + harga]. Jujur aja: apa yang bikin kamu ragu beli, apa yang bikin kamu skip, dan apa yang harus diubah biar kamu mau bayar hari ini?
+
+5. SKOR JUJUR TANPA BASA-BASI
+Nilai ide ini dari 1 sampai 10 di 5 aspek: masalahnya nyata atau nggak, ada yang mau bayar atau nggak, gampang ditiru atau nggak, bisa aku kerjain dengan modal [modal/waktu] atau nggak, dan seberapa cepat bisa dites. Jangan bulatkan ke atas. Kalau totalnya di bawah 30, bilang terus terang dan kasih 1 versi ide yang lebih kuat.
+
+BONUS
+
+6. ADVOKAT SETAN
+Ambil posisi berlawanan sama aku. Kasih argumen terkuat kenapa [ide/keputusan] ini salah. Habis itu, kasih tahu argumen mana yang menurutmu paling susah aku bantah.
+
+7. CEK KOMPETITOR
+Sebutkan jenis pesaing yang mungkin udah ngelakuin [ide] (langsung maupun tidak langsung). Apa alasan orang tetap pilih mereka daripada aku? Apa 1 hal yang bisa bikin aku beda? Kalau kamu nggak yakin soal nama pesaing tertentu, bilang aja nggak yakin, jangan ngarang.
+
+8. TES 7 HARI
+Bikin rencana tes [ide] dalam 7 hari dengan modal paling kecil. Tiap hari 1 aksi konkret, plus angka yang harus aku catat buat mutusin lanjut atau berhenti.
+
+Tips: kalau AI masih kebanyakan muji, tambahin kalimat "Anggap aku temen yang pengen dikritik pedas, bukan dihibur."
+
+dari @adrianthe.ai
