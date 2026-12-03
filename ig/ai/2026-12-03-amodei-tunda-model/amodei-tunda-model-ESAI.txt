@@ -1,0 +1,39 @@
+RINGKASAN ESAI DARIO AMODEI: "WE MUST PACE THE FRONTIER, PART 2"
+Versi bahasa Indonesia, 1 halaman
+dari @adrianthe.ai
+
+Penulis : Dario Amodei, CEO Anthropic (pembuat Claude)
+Terbit : 30 November 2026, di darioamodei.com
+Link   : https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+INTINYA
+Amodei minta laju AI paling canggih (frontier) diatur lewat undang-undang, bukan dipause. Menurut dia, aturan sukarela nggak cukup, karena satu perusahaan yang nggak ikut aturan udah cukup bikin publik kena risiko.
+
+YANG ANTHROPIC LAKUIN SENDIRI
+1. Pretraining model berikutnya ditunda minimal 6 minggu, dari November ke Januari. Tujuannya ngetatin keamanan bobot model dan kualitas alignment.
+2. Dia nulis penundaan ini bukan karena ada insiden keamanan. Kalau Januari belum puas, penundaan bisa diperpanjang.
+3. Uji coba masa tunggu 14 hari: setelah model frontier baru selesai dilatih, model itu nggak dipakai buat riset ningkatin kemampuan AI berikutnya. Kerja keamanan dikecualikan.
+4. Puluhan staf teknis udah dipindah ke tim alignment dan keamanan, dan lebih dari 100 orang lagi sedang dipindah.
+
+YANG DIA USULIN JADI ATURAN
+1. Penilaian risiko sebelum training dan rilis model besar.
+2. Tes dan audit wajib oleh lembaga pemerintah dan/atau pihak ketiga berlisensi. Pemerintah bisa nahan rilis yang risikonya nggak bisa diterima publik.
+3. Evaluator dari luar yang ditanam di dalam lab, dengan akses kayak karyawan.
+4. "Batas kecepatan" buat AI yang ngembangin AI sendiri: masa tunggu sekitar 60 sampai 90 hari di awal.
+5. Laju frontier diatur bareng, plus kontrol ekspor chip yang ketat.
+
+REAKSI PASAR
+Hari pengumumannya (Senin, 30 November 2026), saham Anthropic (ANT) naik sekitar 16% dan balik di atas 100 dolar (CNBC, Yahoo Finance).
+
+ARTINYA BUAT KAMU
+- Model baru Anthropic belum punya nama atau tanggal rilis resmi.
+- Claude yang ada sekarang tetap jalan seperti biasa.
+- Daripada nungguin model baru, latih cara kamu pakai AI yang udah ada: kasih konteks jelas, minta format spesifik, minta AI ngecek jawabannya sendiri.
+
+Sumber:
+- Esai asli: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+- CNBC, 30 Nov 2026: https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html
+- Yahoo Finance, 1 Des 2026: https://finance.yahoo.com/markets/stocks/articles/dario-amodei-delays-anthropic-next-051726909.html
+
+Ringkasan ini parafrase, bukan terjemahan kata per kata. Baca esai aslinya buat detail lengkap.
+dari @adrianthe.ai
