@@ -1,0 +1,22 @@
+CHECKLIST CEK PBB RUMAH ORTU
+dari @adrianthe_
+
+Kenapa perlu dicek:
+- Tunggakan PBB nempel di rumahnya (NOP), bukan di orangnya. Rumah diwarisin atau dijual, tunggakannya ikut.
+- Telat bayar PBB kena bunga 1% per bulan dari jatuh tempo, maksimal 24 bulan (PP 35/2023 Pasal 78), ditagih lewat STPD.
+- Notaris/PPAT biasanya minta bukti PBB lunas sebelum akta jual beli atau balik nama.
+
+[ ] 1. Ambil SPPT PBB rumah ortu (lembar tagihan yang tiap tahun dianter RT/kelurahan).
+[ ] 2. Catat NOP di bagian atas SPPT (18 digit angka).
+[ ] 3. Buka m-banking > menu bayar pajak/tagihan > PBB. Isi NOP + tahun pajak 2026. JANGAN bayar dulu, cuma lihat.
+[ ] 4. Ulang mundur satu-satu: 2025, 2024, 2023, dst.
+       - Keterangan "sudah dibayar" / tagihan nggak ditemukan = aman.
+       - Masih muncul nominal = tunggakan. Catat tahun + nominalnya.
+[ ] 5. Cek nama wajib pajak di SPPT. Masih atas nama kakek / pemilik lama?
+       Pembetulan ke Bapenda kota/kabupaten, bawa sertifikat + KTP.
+[ ] 6. Cocokin luas tanah dan bangunan di SPPT sama sertifikat. Cek m-banking nggak bisa mastiin ini.
+[ ] 7. Ketemu tunggakan? Jangan langsung bayar semua. Telepon Bapenda daerahnya dulu dan tanya:
+       "Ada program penghapusan denda PBB nggak tahun ini?"
+       Beberapa daerah suka bikin program ini, aturannya beda-beda tiap daerah.
+
+Catatan: menu dan nama di m-banking tiap bank bisa beda. Aturan teknis PBB diatur Perda masing-masing daerah.
