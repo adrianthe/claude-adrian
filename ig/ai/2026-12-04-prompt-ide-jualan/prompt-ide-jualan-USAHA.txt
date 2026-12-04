@@ -1,0 +1,48 @@
+5 MONEY PROMPT: NYUSUN IDE JUALAN DARI SKILL YANG UDAH KAMU PUNYA
++ lembar kerja tes ide 7 hari
+dari @adrianthe.ai
+
+Catatan jujur: prompt ini bantu kamu mikir dan nyusun langkah, bukan jaminan laku. Hasil tiap orang beda, tergantung idenya, pasarnya, dan seberapa rajin kamu nawarin. Ganti bagian [dalam kurung siku] sama punya kamu. Bisa dipakai di ChatGPT, Claude, atau Gemini.
+
+1. PROMPT UTAMA: GALI IDE DARI SKILL KAMU
+Aku punya skill: [kerjaan sekarang/keahlian], hobi: [hobi], waktu luang [jam per minggu], modal uang 0. Kasih 5 ide produk atau jasa kecil yang bisa aku jual dari situ. Tiap ide: siapa pembelinya, harga wajar, dan langkah pertama yang bisa aku lakuin besok.
+
+2. PILIH 1 IDE
+Nilai 5 ide tadi dari 1 sampai 10: seberapa cepat bisa dites, seberapa butuh orang, seberapa cocok sama skill aku. Pilih 1 yang paling masuk akal dan jelaskan alasannya. Jangan bulatkan nilai ke atas.
+
+3. RENCANA TES 7 HARI
+Bikin rencana tes [ide terpilih] 7 hari tanpa modal uang. Tiap hari 1 aksi konkret dan 1 angka yang harus aku catat, biar di hari terakhir aku bisa mutusin lanjut atau ganti ide.
+
+4. PESAN PENAWARAN PERTAMA
+Tulis 3 versi pesan WhatsApp singkat (maksimal 4 kalimat) buat nawarin [ide terpilih] ke kenalan aku. Nada santai, nggak maksa, ada ajakan jelas di akhir. Jangan janji hasil yang belum pasti.
+
+5. HARGA PERTAMA
+Aku mau jual [produk/jasa] ke [target pembeli] di [kota/online]. Kasih 3 pilihan paket harga (paket kecil, sedang, lengkap) beserta isi tiap paket. Jelaskan logikanya. Kalau kamu nggak yakin harga pasaran, bilang aja nggak yakin dan kasih cara aku ngeceknya sendiri.
+
+BONUS
+
+6. BANTAH IDE AKU
+Jadi calon pembeli yang skeptis. Kasih 5 alasan kamu nggak mau beli [ide terpilih], lalu kasih saran cara ngatasin tiap alasan.
+
+7. EVALUASI HARI KE-7
+Ini catatan tes 7 hari aku: [tempel catatan]. Bantu aku baca hasilnya: apa yang jalan, apa yang nggak, dan apakah aku lanjut, ubah sedikit, atau ganti ide. Kasih alasan yang jelas.
+
+LEMBAR KERJA TES IDE 7 HARI (salin ke catatan HP)
+Ide yang dites: ....................
+Target pembeli: ....................
+Harga yang ditawarin: ....................
+
+Hari 1 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 2 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 3 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 4 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 5 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 6 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+Hari 7 | Aksi: .......... | Orang yang dihubungi: .... | Yang bales: .... | Yang tertarik: ....
+
+Total yang mau bayar / pesan: ....
+Pertanyaan atau keberatan yang paling sering muncul: ....................
+Keputusan: lanjut / ubah sedikit / ganti ide
+Alasan: ....................
+
+dari @adrianthe.ai
