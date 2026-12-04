@@ -1,0 +1,22 @@
+CHECKLIST CEK DAN BLOKIR NOMOR YANG PAKAI NIK LU
+dari @adrianthe_
+
+Dasar aturan:
+- Permenkomdigi Nomor 7 Tahun 2026: maksimal 3 nomor prabayar per identitas (NIK) di tiap operator.
+- Operator wajib nyediain fasilitas buat cek nomor apa aja yang terdaftar pakai identitas lu.
+- Nomor yang dipakai tanpa sepengetahuan pemilik NIK wajib dinonaktifkan operator.
+(Sumber: Kompas TV 24/01/2026; Selular.id 18/11/2026)
+
+[ ] 1. Datang ke gerai resmi operator. Bawa KTP asli + HP yang nomornya beneran punya lu.
+[ ] 2. Minta petugas cekin daftar nomor yang terdaftar pakai NIK lu.
+[ ] 3. Tandai satu-satu: mana nomor lu, mana yang nggak lu kenal. Foto/catat nomor yang nggak lu kenal.
+[ ] 4. Minta nomor yang nggak lu kenal diblokir/dinonaktifkan saat itu juga.
+       Petugas bakal verifikasi dulu, bisa pakai kode OTP ke nomor lu. Jangan kasih OTP ke siapa pun selain di depan petugas gerai resmi.
+[ ] 5. Petugas bilang "nggak bisa"? Ucapin:
+       "Dua nomor itu bukan punya saya. Sesuai Permenkomdigi 7 Tahun 2026, operator wajib nonaktifin nomor yang dipakai tanpa sepengetahuan pemilik NIK. Tolong diblokir sekarang."
+[ ] 6. Ulangin di operator lain. Batasnya per operator, jadi NIK lu bisa kepake juga di operator yang nggak pernah lu pakai.
+[ ] 7. Minta bukti/nomor tiket permintaan blokir, simpan.
+
+Hati-hati:
+- Portal cek NIK nasional dari Komdigi belum resmi dibuka, masih uji coba (Selular.id 18/11/2026).
+- Jangan klik link "cek NIK" yang beredar di medsos atau WA. Bisa jadi phishing yang minta data KTP lu.
