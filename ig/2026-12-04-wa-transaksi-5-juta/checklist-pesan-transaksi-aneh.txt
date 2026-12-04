@@ -1,0 +1,28 @@
+CHECKLIST KALAU DAPET PESAN "TRANSAKSI" ANEH
+dari @adrianthe_
+
+Contoh pesannya: "Anda baru bertransaksi Rp5.000.000 di e-commerce. Benar ini transaksi Anda?" lalu ada link buat batalin. Bisa dikirim berulang, tiap 10 menit.
+
+SEBELUM KLIK APA PUN
+[ ] Jangan klik link di pesan itu, jangan bales, jangan telepon nomor yang dia kasih.
+[ ] Inget: bank resmi nggak pernah ngirim link buat batalin transaksi (BCA, halaman Awas Modus).
+[ ] Kalau ragu, stop dulu (pesan Bank Indonesia).
+
+CEK SENDIRI
+[ ] Buka aplikasi e-commerce lu langsung (bukan lewat link): cek menu Pesanan / Riwayat.
+[ ] Buka m-banking lu langsung: cek mutasi rekening.
+[ ] Nggak ada transaksinya = emang nggak ada. Hapus pesannya, blokir nomornya.
+[ ] Masih ragu? Telepon bank lewat nomor yang ada di belakang kartu ATM atau di situs resmi bank.
+
+KALAU UDAH TELANJUR KLIK / PASANG APLIKASI
+[ ] Matiin data seluler dan wifi.
+[ ] Hapus aplikasi yang barusan dipasang.
+[ ] Telepon bank lewat nomor resminya, minta blokir rekening / m-banking.
+[ ] Ganti PIN dan password m-banking dari HP yang aman.
+[ ] Jangan kasih kode OTP ke siapa pun, termasuk yang ngaku petugas bank.
+[ ] Lapor ke IASC OJK (iasc.ojk.go.id) kalau udah ada uang yang keluar.
+
+KIRIM KE ORANG TUA
+Kalimatnya cukup satu: kalau ragu, stop dulu.
+
+Sumber: JournalArta 17/11/2026 (Deputi Gubernur BI Filianingsih Hendarta), BCA Awas Modus pembatalan transaksi, Bank Indonesia "Telanjur klik APK penipuan".
