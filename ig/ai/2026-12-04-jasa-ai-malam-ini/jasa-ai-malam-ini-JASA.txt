@@ -1,0 +1,45 @@
+TEMPLATE PESAN PENAWARAN + PROMPT BIKIN CONTOH PORTOFOLIO
+Mulai jasa kecil pakai AI, 3 langkah
+dari @adrianthe.ai
+
+Catatan jujur: ini cara mulai, bukan jaminan dapat klien. Nggak semua orang bakal bales, itu normal. Hasil tiap orang beda. Ganti bagian [dalam kurung siku] sama punya kamu. Prompt bisa dipakai di ChatGPT, Claude, atau Gemini.
+
+LANGKAH 1: PILIH 1 JASA
+Pilih satu dulu:
+- Caption jualan buat UMKM
+- Rapihin CV
+- Deskripsi produk marketplace
+
+LANGKAH 2: PROMPT BIKIN 3 CONTOH PORTOFOLIO
+
+A. Caption jualan UMKM
+Kamu adalah copywriter UMKM. Bikin 3 caption jualan untuk [produk], buat [target pembeli], maksimal 4 kalimat per caption. Tiap caption beda gaya: 1 lucu, 1 bikin penasaran, 1 langsung ke promo. Jangan pakai emoji berlebihan.
+
+B. Rapihin CV
+Kamu adalah perekrut berpengalaman. Ini isi CV contoh: [tempel CV, hapus dulu nama, nomor HP, alamat]. Tulis ulang bagian pengalaman kerja jadi poin-poin yang jelas, pakai kata kerja aktif. Jangan nambahin pengalaman atau angka yang nggak ada di CV aslinya.
+
+C. Deskripsi produk marketplace
+Kamu adalah penjual top di marketplace. Bikin deskripsi produk untuk [produk] dengan susunan: 1 kalimat pembuka yang bikin tertarik, 5 poin keunggulan, spesifikasi, dan cara perawatan. Pakai bahasa yang gampang dibaca di HP. Jangan klaim hal yang nggak bisa dibuktiin.
+
+Tips: kalau hasil pertama kurang pas, ketik "Bikin 3 versi lagi yang lebih [singkat/santai/meyakinkan]." Pilih 3 hasil terbaik, simpan sebagai gambar atau dokumen. Itu portofolio kamu.
+
+LANGKAH 3: TEMPLATE PESAN PENAWARAN (WhatsApp/DM)
+
+Versi 1, ke temen yang jualan online:
+Halo [nama], aku lagi belajar bikin caption jualan pakai AI. Aku udah coba bikinin contoh buat produk kayak punyamu, ini hasilnya: [kirim contoh]. Kalau mau, aku bikinin 3 caption buat [nama produk] kamu, gratis sekali ini, asal nanti kasih masukan jujur ya.
+
+Versi 2, ke tetangga atau warung dekat rumah:
+Permisi [nama], aku lagi bantu UMKM sekitar bikin deskripsi produk biar lebih menarik di WhatsApp dan marketplace. Ini contoh yang udah aku bikin: [kirim contoh]. Boleh aku coba bikinin buat 1 produk [nama toko] dulu? Gratis buat percobaan.
+
+Versi 3, di grup alumni atau komunitas:
+Teman-teman, aku lagi buka jasa rapihin CV. Buat 3 orang pertama aku kerjain gratis, tukerannya testimoni jujur. Ini contoh sebelum-sesudahnya: [kirim contoh, data pribadi disensor]. Yang minat bisa japri aku ya.
+
+Habis dapat testimoni:
+Makasih banyak [nama] udah mau nyoba. Boleh aku pakai komentar kamu sebagai testimoni? Kalau nanti butuh lagi, paket [jasa] aku [harga yang kamu tentuin sendiri].
+
+BONUS PROMPT: TENTUIN HARGA PERTAMA
+Aku mau jual jasa [jasa] buat [target] di [kota/online]. Kasih 3 paket harga (kecil, sedang, lengkap) beserta isinya. Kalau kamu nggak yakin harga pasaran, bilang nggak yakin dan kasih cara aku ngecek sendiri.
+
+Yang penting: mulai dari 10 orang yang udah kenal kamu. Catat siapa yang bales, apa pertanyaannya, dan perbaiki penawaranmu dari situ.
+
+dari @adrianthe.ai
