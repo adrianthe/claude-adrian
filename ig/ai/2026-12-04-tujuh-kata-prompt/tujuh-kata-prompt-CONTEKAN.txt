@@ -1,0 +1,51 @@
+CHEAT SHEET 7 KATA BIAR JAWABAN AI NGGAK JELEK
+dari @adrianthe.ai
+
+Cara pakai: tempel 2 sampai 4 kata ini di prompt kamu. Nggak harus semua sekaligus. Bisa dipakai di ChatGPT, Claude, atau Gemini.
+
+1. "KAMU ADALAH..." = kasih peran
+Biar AI mikir dari sudut pandang yang pas.
+Sebelum: "Bikinin caption jualan."
+Sesudah: "Kamu adalah copywriter UMKM yang paham jualan online. Bikinin caption jualan..."
+
+2. "BUAT..." = siapa yang baca
+Bahasa dan contohnya jadi nyambung sama pembacanya.
+Sebelum: "Jelasin apa itu reksa dana."
+Sesudah: "Jelasin apa itu reksa dana buat anak SMA yang baru dapet uang jajan bulanan."
+
+3. "FORMATNYA..." = bentuk jawaban
+Biar langsung bisa dipakai, nggak perlu dirapihin lagi.
+Sebelum: "Bandingin 3 laptop ini."
+Sesudah: "Bandingin 3 laptop ini. Formatnya tabel: harga, berat, baterai, kelebihan, kekurangan."
+
+4. "MAKSIMAL..." = batas panjang
+AI suka kepanjangan. Kasih batas yang jelas.
+Sebelum: "Rangkum artikel ini."
+Sesudah: "Rangkum artikel ini maksimal 5 poin, tiap poin 1 kalimat."
+
+5. "CONTOHNYA..." = kasih 1 contoh
+Satu contoh lebih jelas daripada sepuluh penjelasan.
+Sebelum: "Bikin 10 judul konten soal hemat."
+Sesudah: "Bikin 10 judul konten soal hemat. Contohnya gaya kayak gini: 'Gaji 4 juta, tetap bisa nabung 1 juta. Begini caranya.'"
+
+6. "JANGAN..." = yang nggak boleh
+Buang hal yang bikin jawaban terasa kayak robot.
+Sebelum: "Tulis email izin sakit ke atasan."
+Sesudah: "Tulis email izin sakit ke atasan. Jangan bertele-tele, jangan pakai kalimat pembuka yang kaku."
+
+7. "TANYA AKU DULU" = biar AI nanya balik
+Kalau kamu belum ngasih info lengkap, AI nggak nebak-nebak.
+Sebelum: "Bikinin rencana belajar Excel."
+Sesudah: "Bikinin rencana belajar Excel. Sebelum jawab, tanya aku dulu 3 hal soal kemampuan dan waktuku."
+
+CONTOH GABUNGAN (tinggal ganti isi kurung siku)
+Kamu adalah [peran]. Bantu aku [tugas] buat [siapa yang baca]. Formatnya [tabel/poin/email]. Maksimal [panjang]. Contohnya kayak gini: [contoh]. Jangan [hal yang nggak kamu mau]. Sebelum jawab, tanya aku dulu kalau ada info yang kurang.
+
+BONUS: 3 KALIMAT BUAT BENERIN JAWABAN
+- "Bikin 3 versi yang beda gaya, aku pilih satu."
+- "Bagian [sebutkan] masih kurang. Perbaiki itu aja, sisanya biarin."
+- "Jelasin lagi kayak kamu ngomong ke temen, bukan nulis makalah."
+
+Simpan file ini, buka tiap kali mau ngetik prompt.
+
+dari @adrianthe.ai
