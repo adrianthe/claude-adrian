@@ -1,0 +1,62 @@
+4 PROMPT NOTULEN JADI DAFTAR TUGAS (+ 2 BONUS)
+dari @adrianthe.ai
+
+Cara pakai: rekam atau ambil transkrip rapat (Zoom, Google Meet, Teams, atau rekaman HP yang ditranskrip), tempel ke ChatGPT, Claude, atau Gemini, lalu jalankan prompt di bawah satu per satu di chat yang sama.
+Ganti bagian [dalam kurung siku] sesuai kebutuhan kamu.
+
+------------------------------------------------------------
+PROMPT 1 - NOTULEN PER KEPUTUSAN
+------------------------------------------------------------
+Ini transkrip rapat: [tempel transkrip].
+Jangan dirangkum per urutan obrolan. Kelompokkan per KEPUTUSAN yang diambil.
+Tiap keputusan: apa yang diputuskan, alasannya, dan siapa yang setuju.
+Yang belum diputuskan taruh di bagian terpisah dengan judul "BELUM DIPUTUSKAN".
+
+------------------------------------------------------------
+PROMPT 2 - TUGAS + PIC + DEADLINE
+------------------------------------------------------------
+Dari transkrip tadi, ambil semua tugas yang muncul.
+Bikin tabel dengan kolom: tugas, PIC, deadline, status.
+Kalau PIC atau deadline nggak disebut di rapat, tulis "BELUM DITENTUKAN", jangan ditebak.
+Urutkan dari deadline paling dekat.
+
+------------------------------------------------------------
+PROMPT 3 - YANG BELUM KEJAWAB
+------------------------------------------------------------
+Dari transkrip tadi, daftar semua pertanyaan atau masalah yang dibahas tapi belum ada jawabannya.
+Urutkan dari yang paling ngeblok kerjaan.
+Tiap poin kasih saran siapa yang paling cocok jawab, berdasarkan siapa yang ngomong soal itu di rapat.
+
+------------------------------------------------------------
+PROMPT 4 - DRAFT EMAIL / CHAT FOLLOW-UP
+------------------------------------------------------------
+Pakai hasil keputusan, tabel tugas, dan pertanyaan terbuka tadi.
+Tulis 1 pesan follow-up untuk semua peserta rapat, maksimal 150 kata, nada [santai / formal].
+Isinya: 3 keputusan utama, tugas per orang (sebut nama + deadline), dan pertanyaan yang perlu dijawab sebelum rapat berikutnya.
+Kasih 2 versi: versi email dan versi chat WhatsApp.
+
+------------------------------------------------------------
+BONUS 1 - RAPAT DENGAN KLIEN
+------------------------------------------------------------
+Ini transkrip rapat dengan klien: [tempel].
+Pisahkan jadi 3 bagian: (1) yang klien minta, persis pakai kata-kata mereka, (2) yang kita janjikan ke klien, lengkap dengan tenggat, (3) hal yang masih ambigu dan harus dikonfirmasi ulang.
+Lalu tulis pesan konfirmasi singkat ke klien yang merangkum poin 1 dan 2, dan menanyakan poin 3. Jangan menambah janji yang nggak ada di transkrip.
+
+------------------------------------------------------------
+BONUS 2 - RAPAT TIM KECIL (3-5 ORANG)
+------------------------------------------------------------
+Ini transkrip rapat tim kecil: [tempel].
+Bikin ringkasan super pendek format ini:
+- Minggu ini fokus: (1 kalimat)
+- Per orang: nama - 1 sampai 3 tugas - deadline
+- Hambatan: (maksimal 3 poin)
+- Rapat berikutnya bahas: (maksimal 3 poin)
+Maksimal 120 kata, tanpa basa-basi.
+
+------------------------------------------------------------
+CATATAN
+------------------------------------------------------------
+- Cek ulang nama PIC dan tanggal sebelum dikirim. AI bisa salah dengar nama dari transkrip.
+- Jangan tempel transkrip rapat yang isinya rahasia perusahaan ke AI kalau kantor kamu melarang.
+
+Simpan file ini. Prompt lain soal AI buat kerja ada di @adrianthe.ai
