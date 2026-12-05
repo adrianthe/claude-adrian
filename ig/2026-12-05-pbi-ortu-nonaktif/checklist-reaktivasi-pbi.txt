@@ -1,0 +1,32 @@
+CHECKLIST CEK STATUS + REAKTIVASI BPJS PBI ORTU (dari @adrianthe_)
+
+PBI = Penerima Bantuan Iuran, iuran BPJS Kesehatan-nya dibayarin negara.
+Status PBI bisa dinonaktifin. Kalau nonaktif, masih bisa diaktifin lagi, tapi ada batas waktunya.
+
+1. CEK STATUS SEKARANG (jangan nunggu sakit)
+   - Aplikasi Mobile JKN, atau layanan resmi BPJS Kesehatan.
+
+2. KALAU NONAKTIF DAN ORTU LAGI BUTUH BEROBAT
+   - Minta surat keterangan berobat dari puskesmas atau rumah sakit.
+
+3. AJUIN REAKTIVASI KE DINAS SOSIAL SETEMPAT
+   Berkas:
+   [ ] KK terbaru
+   [ ] KTP
+   [ ] Kartu BPJS / KIS yang nonaktif
+   [ ] SKTM dari kelurahan
+   [ ] Surat keterangan berobat
+   Masukin semua ke satu map biar sekali bawa nggak ada yang ketinggalan.
+
+4. CEK NAMA + NIK
+   - Nama dan NIK di semua berkas harus sama persis. Beda satu huruf bisa bikin pengajuan balik.
+
+5. BIAR ADIL
+   - Reaktivasi diprioritasin buat peserta yang sakit kronis, katastropik, atau kondisi darurat medis.
+   - Jalurnya lewat dinas sosial, lalu diverifikasi Kemensos.
+
+6. BATAS WAKTU
+   - Permensos Nomor 3 Tahun 2026: reaktivasi paling lama 6 bulan sejak tanggal penonaktifan.
+   - Lewat dari 6 bulan: ngajuin ulang dari awal lewat pendataan DTSEN.
+
+Sumber: Kompas 29/10/2026, Bisnis.com 27/10/2026, Permensos 3/2026 (peraturan.bpk.go.id), Detik Health, Suara.com 04/02/2026.
