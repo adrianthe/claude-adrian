@@ -1,0 +1,39 @@
+CHECKLIST CEK TAGIHAN LISTRIK NAIK (dari @adrianthe_)
+
+Tarif listrik PLN triwulan IV 2026 (Oktober-Desember) TETAP, nggak naik.
+Jadi kalau tagihan naik, yang naik hampir pasti jumlah kWh yang kepakai, atau angka meternya salah.
+
+1. CEK ANGKA kWh
+   - Pascabayar: PLN Mobile > menu Token dan Pembayaran > riwayat pemakaian.
+   - Token/prabayar: PLN Mobile > riwayat pembelian token.
+   - Bandingin kWh bulan ini sama 2-3 bulan sebelumnya. Catat selisihnya.
+
+2. INGET APA YANG BERUBAH BULAN INI
+   [ ] Cuaca lebih panas
+   [ ] AC disetel lebih dingin / nyala lebih lama
+   [ ] Anak libur, lebih banyak orang di rumah
+   [ ] Ada alat baru (kulkas, dispenser, pompa air, rice cooker yang dibiarin warm)
+   Menurut PLN, ini penyebab paling umum tagihan naik.
+
+3. UKUR ALATNYA SATU-SATU
+   - Pakai colokan pintar (smart plug) yang ada pengukur watt, colok di antara stop kontak dan alat.
+   - Cek di HP berapa watt yang disedot. Pindahin bergiliran: AC, kulkas, dispenser, pompa air, TV.
+   - Yang angkanya paling gede = tersangka utama.
+
+4. FOTO METERAN SENDIRI TIAP BULAN
+   - Foto angka stand meter di tanggal yang sama tiap bulan.
+   - Upload lewat fitur foto stand meter di PLN Mobile buat pembanding.
+
+5. BIAR ADIL
+   - Tiap daerah ada pajak penerangan jalan (PPJ), besarnya beda-beda. Dua rumah dengan kWh sama bisa beda tagihan sedikit.
+
+6. KALAU kWh DI TAGIHAN NGGAK COCOK SAMA FOTO METERAN LU
+   Bisa jadi kWh meter rusak atau angka meter salah dicatat. Itu bukan salah pemakaian lu.
+   - Ngadu lewat PLN Mobile (menu pengaduan) atau telepon PLN 123.
+   - Lampirin: foto meteran (ada tanggalnya), foto/riwayat tagihan, ID pelanggan.
+   - Catat nomor laporan pengaduannya.
+
+Contoh kalimat pengaduan:
+"Tagihan bulan ini tercatat ... kWh, tapi foto stand meter saya tanggal ... menunjukkan angka ... . Mohon dicek ulang pencatatan meter dan kondisi kWh meter saya. Foto terlampir."
+
+Sumber: pernyataan PLN soal tarif Okt-Des 2026 tetap (Pasardana 05/11/2026, Metro TV), penjelasan PLN soal penyebab tagihan naik (Katadata, Kompas TV, Antara), fitur PLN Mobile (Republika 02/06/2026).
