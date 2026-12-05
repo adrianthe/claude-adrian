@@ -1,0 +1,96 @@
+6 PROMPT CV BIAR KEBACA SISTEM HRD + TEMPLATE CV TEKS POLOS
+dari @adrianthe.ai
+
+Banyak perusahaan nyaring lamaran pakai sistem dulu (ATS, Applicant Tracking System) sebelum dibaca manusia. Prompt di bawah bantu CV kamu nyambung sama lowongan dan gampang dibaca sistem itu.
+Jujur dulu: nggak ada prompt yang menjamin kamu lolos. Ini bantu CV kamu lebih rapi dan relevan, sisanya tetap pengalaman dan usaha kamu.
+
+Cara pakai: buka ChatGPT, Claude, atau Gemini. Jalankan prompt berurutan di chat yang sama. Ganti [isian].
+Satu lowongan = satu versi CV. Jangan kirim CV yang sama ke semua lowongan.
+
+------------------------------------------------------------
+PROMPT 1 - BONGKAR LOWONGAN JADI KATA KUNCI
+------------------------------------------------------------
+Ini lowongan kerjanya: [tempel deskripsi lowongan].
+Ambil 15 kata kunci skill, tools, dan istilah yang paling penting atau paling sering muncul.
+Lalu bandingkan dengan CV aku: [tempel CV].
+Bikin tabel: kata kunci | ada di CV? (ya/tidak) | saran di bagian mana aku bisa masukin, kalau memang aku punya pengalamannya.
+Jangan sarankan aku nulis skill yang nggak aku punya.
+
+------------------------------------------------------------
+PROMPT 2 - TULIS ULANG PENGALAMAN PAKAI ANGKA
+------------------------------------------------------------
+Ini poin-poin pengalaman kerja aku: [tempel].
+Tulis ulang tiap poin pakai pola: kata kerja aktif + apa yang dikerjain + hasil yang bisa diukur.
+Kalau aku nggak kasih angkanya, TANYA aku dulu (berapa orang, berapa persen, berapa lama, berapa banyak). Jangan mengarang angka.
+Maksimal 2 baris per poin.
+
+------------------------------------------------------------
+PROMPT 3 - RINGKASAN PROFIL 3 KALIMAT
+------------------------------------------------------------
+Dari CV aku dan lowongan tadi, tulis ringkasan profil maksimal 3 kalimat untuk bagian paling atas CV.
+Kalimat 1: siapa aku + berapa tahun pengalaman di bidang apa.
+Kalimat 2: 2-3 skill utama yang paling cocok sama lowongan ini.
+Kalimat 3: 1 hasil kerja paling kuat.
+Hindari kata klise seperti "pekerja keras", "dinamis", "passionate".
+
+------------------------------------------------------------
+PROMPT 4 - CEK FORMAT BIAR KEBACA SISTEM
+------------------------------------------------------------
+Cek CV aku ini: [tempel teks CV].
+Kasih daftar masalah format yang bisa bikin CV susah dibaca sistem penyaring lamaran, misalnya: judul bagian yang nggak standar, info penting di dalam tabel/kolom/gambar, singkatan tanpa kepanjangan, tanggal yang formatnya beda-beda.
+Lalu kasih versi CV yang sudah dirapikan pakai judul bagian standar: Ringkasan, Pengalaman Kerja, Pendidikan, Keahlian, Sertifikasi.
+
+------------------------------------------------------------
+PROMPT 5 - SURAT LAMARAN YANG NYAMBUNG
+------------------------------------------------------------
+Pakai lowongan dan CV final tadi. Tulis surat lamaran maksimal 200 kata untuk posisi [posisi] di [nama perusahaan].
+Paragraf 1: posisi yang dilamar + 1 alasan spesifik kenapa tertarik sama perusahaan ini.
+Paragraf 2: 2 pengalaman paling relevan, pakai angka dari CV.
+Paragraf 3: penutup singkat, ajak ketemu untuk wawancara.
+Nada sopan tapi nggak kaku. Jangan menambah pengalaman yang nggak ada di CV.
+
+------------------------------------------------------------
+PROMPT 6 - LATIHAN WAWANCARA BARENG AI
+------------------------------------------------------------
+Jadi pewawancara HRD untuk posisi [posisi] berdasarkan lowongan tadi.
+Tanya aku SATU pertanyaan setiap kali, tunggu jawabanku.
+Setelah aku jawab, kasih nilai 1-10, 1 hal yang sudah bagus, 1 hal yang perlu diperbaiki, dan contoh jawaban yang lebih kuat pakai pola STAR (situasi, tugas, aksi, hasil).
+Total 8 pertanyaan: campur pertanyaan umum, teknis, dan "ceritakan saat kamu...".
+
+------------------------------------------------------------
+TEMPLATE CV TEKS POLOS (salin ke Google Docs / Word, 1 kolom, font standar)
+------------------------------------------------------------
+NAMA LENGKAP
+Kota | No. HP | Email | LinkedIn (opsional)
+
+RINGKASAN
+[3 kalimat dari prompt 3]
+
+PENGALAMAN KERJA
+[Posisi] - [Nama Perusahaan], [Kota]
+[Bulan Tahun] - [Bulan Tahun / Sekarang]
+- [kata kerja + apa yang dikerjain + hasil terukur]
+- [kata kerja + apa yang dikerjain + hasil terukur]
+- [kata kerja + apa yang dikerjain + hasil terukur]
+
+[Posisi sebelumnya] - [Nama Perusahaan], [Kota]
+[Bulan Tahun] - [Bulan Tahun]
+- [...]
+
+PENDIDIKAN
+[Jurusan] - [Nama Kampus/Sekolah], [Tahun lulus]
+
+KEAHLIAN
+[skill 1], [skill 2], [skill 3], [tools 1], [tools 2]
+
+SERTIFIKASI (kalau ada)
+[Nama sertifikat] - [Penerbit], [Tahun]
+
+------------------------------------------------------------
+CATATAN
+------------------------------------------------------------
+- Simpan dan kirim CV dalam format yang diminta lowongan (biasanya PDF). Hindari CV full gambar atau desain banyak kolom kalau lamar lewat portal online.
+- Jangan masukin data sensitif (NIK, nomor rekening) ke CV atau ke AI.
+- Baca ulang hasil AI. Kamu yang tanggung jawab sama isi CV kamu.
+
+Simpan file ini. Prompt lain soal AI buat kerja ada di @adrianthe.ai
