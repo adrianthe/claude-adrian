@@ -1,0 +1,58 @@
+5 PROMPT FOTO PRODUK + TEMPLATE CHAT NAWARIN JASA KE UMKM
+dari @adrianthe.ai
+
+Alat: HP + aplikasi Gemini (gemini.google.com atau aplikasi Gemini di HP).
+Cara edit: upload foto produk, lalu ketik prompt di bawah. Ganti [isian] sesuai produk.
+Catatan resmi Google: Gemini punya batas pemakaian (akun tanpa langganan pakai batas standar), dan edit gambar nggak tersedia buat pengguna di bawah 18 tahun.
+Sumber: support.google.com/gemini/answer/14286560 dan support.google.com/gemini/answer/16275805
+
+ATURAN PENTING SEBELUM MULAI
+- Selalu mulai dari foto produk ASLI. Jangan minta AI bikin produk dari nol.
+- Bentuk, warna, label, dan ukuran produk jangan diubah. Pembeli harus dapat barang yang sama dengan fotonya.
+- Cek hasil satu-satu. Kalau label/tulisan kemasan jadi aneh, ulang atau pakai versi yang lebih sederhana.
+
+------------------------------------------------------------
+PROMPT 1 - BACKGROUND POLOS RAPI (buat katalog / marketplace)
+------------------------------------------------------------
+Ganti background foto ini jadi putih bersih polos dengan bayangan lembut di bawah produk. Jangan ubah bentuk, warna, label, dan tulisan di produk. Produk di tengah, pencahayaan terang merata, gaya foto katalog marketplace.
+
+------------------------------------------------------------
+PROMPT 2 - SUASANA MEJA (buat feed Instagram)
+------------------------------------------------------------
+Taruh produk di foto ini di atas meja kayu terang, dekat jendela dengan cahaya pagi yang lembut. Tambah 2-3 properti kecil yang cocok dengan [jenis produk, misal: kopi, keripik, skincare], tapi jangan menutupi produk. Jangan ubah bentuk, warna, dan label produk. Rasio 4:5.
+
+------------------------------------------------------------
+PROMPT 3 - VERSI PROMO (buat story / status WA)
+------------------------------------------------------------
+Bikin versi foto produk ini dengan background warna [warna brand toko] polos dan ruang kosong di bagian atas untuk tulisan promo. Produk tetap sama persis, jangan ubah label. Rasio 9:16. Jangan tambahkan teks apa pun.
+(Tulisan promonya tambahkan sendiri di Canva atau editor HP, biar ejaan dan harganya pasti benar.)
+
+------------------------------------------------------------
+PROMPT 4 - PERBAIKI FOTO GELAP / BURAM
+------------------------------------------------------------
+Perbaiki pencahayaan foto ini: lebih terang, warna lebih natural, bayangan keras dikurangi. Rapikan latar yang berantakan jadi lebih bersih. Jangan ubah produknya sama sekali.
+
+------------------------------------------------------------
+PROMPT 5 - SET 3 FOTO SERAGAM (biar feed toko kelihatan rapi)
+------------------------------------------------------------
+Aku akan upload beberapa foto produk satu per satu. Untuk setiap foto, pakai gaya yang SAMA: background [warna], cahaya dari kiri, bayangan lembut, produk di tengah. Jangan ubah bentuk, warna, dan label produk. Mulai dari foto ini.
+
+------------------------------------------------------------
+TEMPLATE CHAT NAWARIN JASA KE UMKM
+------------------------------------------------------------
+Versi 1 (datang langsung / chat pertama):
+Halo Kak, aku [nama], tinggal di [daerah]. Aku lihat produk [nama produk] Kakak di [Shopee/IG/WA]. Kemarin aku coba rapihin 1 foto produknya, ini hasilnya (sebelum dan sesudah). Gratis kok, buat contoh aja.
+Kalau Kakak suka, aku bisa bantu rapihin foto produk lainnya biar toko onlinenya kelihatan lebih rapi. Boleh aku kirim daftar harganya?
+
+Versi 2 (follow-up 2-3 hari kemudian):
+Halo Kak, mau follow-up soal contoh foto [nama produk] kemarin. Kalau mau dicoba dulu untuk 3 produk, aku bisa kerjain minggu ini. Nanti Kakak tinggal kirim foto mentah dari HP aja.
+
+Tips harga: tentukan sendiri per foto atau per paket (misal paket 5 foto). Mulai dari harga yang wajar buat toko kecil di daerah kamu, naikkan setelah punya beberapa contoh dan testimoni. Hasil tiap orang beda.
+
+------------------------------------------------------------
+CATATAN
+------------------------------------------------------------
+- Minta izin dulu sebelum pakai foto produk toko orang buat contoh di portofolio kamu.
+- Kalau ada label merek, logo, atau tulisan kemasan yang berubah setelah diedit, jangan dipakai buat jualan.
+
+Simpan file ini. Ide cuan pakai AI lainnya ada di @adrianthe.ai
