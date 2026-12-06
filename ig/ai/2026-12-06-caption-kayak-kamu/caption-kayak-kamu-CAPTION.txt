@@ -1,0 +1,44 @@
+5 PROMPT CAPTION YANG KEDENGERAN KAYAK KAMU
+dari @adrianthe.ai
+
+Cara pakai: jalankan berurutan di satu chat (ChatGPT, Claude, atau Gemini). Ganti bagian [dalam kurung siku] dengan punyamu.
+
+------------------------------------------------------------
+1. KASIH CONTOH TULISANMU DULU
+Ini 3 caption lama aku: [tempel]. Jangan bikin caption baru dulu. Pelajari gaya bahasaku: panjang kalimat, kata sapaan, cara buka dan nutup. Jelasin gayaku dalam 5 poin, terus tunggu topik dari aku.
+
+Tips: pakai caption yang menurutmu paling "kamu banget", bukan yang paling rame.
+
+------------------------------------------------------------
+2. LARANG KATA KLISE
+Tulis caption soal [topik] pakai gayaku tadi. Dilarang pakai: 'yuk', 'jangan lupa', 'siapa di sini', 'game changer', 'nggak kalah penting', dan tanda seru lebih dari satu. Tiap kalimat maks 12 kata.
+
+Tips: tambahin kata-kata yang kamu sendiri bosen bacanya ke daftar larangan.
+
+------------------------------------------------------------
+3. TIGA HOOK, BEDA PINTU MASUK
+Bikin 3 versi kalimat pertama buat caption tadi: satu mulai dari pengakuan, satu dari pertanyaan, satu dari kejadian nyata ini: [ceritamu]. Jangan ngarang angka. Bilang mana yang paling bikin berhenti scroll, dan kenapa.
+
+------------------------------------------------------------
+4. POTONG JADI SATU NAPAS
+Caption ini kepanjangan: [tempel]. Potong sampai tiap paragraf bisa dibaca dalam satu tarikan napas. Buang kalimat yang cuma ngulang. Jangan nambah info baru. Kasih versi akhirnya aja.
+
+------------------------------------------------------------
+5. TES BACA KERAS
+Bayangin caption ini kamu ucapin langsung ke temen: [tempel]. Tandai kalimat yang kaku atau kedengeran kayak iklan. Tulis ulang bagian itu aja pakai bahasa ngobrol sehari-hari. Sisanya jangan diubah.
+
+============================================================
+BONUS: 3 PROMPT HOOK
+
+B1. HOOK DARI KESALAHAN
+Aku pernah salah soal [hal]. Bikin 3 kalimat pembuka caption yang ngaku kesalahan itu dengan jujur, tanpa drama berlebihan, dan bikin orang penasaran apa pelajarannya. Maks 15 kata per kalimat.
+
+B2. HOOK KEBALIKAN
+Pendapat umum soal [topik] adalah: [pendapat umum]. Aku nggak setuju karena [alasanku]. Bikin 3 kalimat pembuka yang langsung nyebut ketidaksetujuan itu. Jangan nyindir orang, jangan pakai kata "ternyata".
+
+B3. HOOK DETAIL KECIL
+Ini kejadian yang aku alami: [cerita singkat]. Ambil satu detail paling spesifik dari cerita itu (benda, jam, kalimat orang) dan jadiin kalimat pembuka caption. Kasih 3 pilihan.
+
+------------------------------------------------------------
+Catatan: AI cuma bantu ngerapihin. Cerita, pendapat, dan angka tetap harus dari kamu.
+Follow @adrianthe.ai buat prompt praktis tiap hari.
