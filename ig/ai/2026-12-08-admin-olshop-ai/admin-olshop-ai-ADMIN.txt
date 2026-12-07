@@ -1,0 +1,37 @@
+9 TOOL AI BUAT ADMIN OLSHOP + 5 PROMPT BALAS CHAT KOMPLAIN
+dari @adrianthe.ai
+
+Semua bisa mulai gratis. Fitur dan kuota versi gratisnya dibatasi dan bisa berubah, cek di situsnya.
+
+BUAT CHAT DAN REKAP
+1. ChatGPT (template balas chat): https://chatgpt.com
+2. Claude (deskripsi produk, balasan komplain): https://claude.ai
+3. Gemini (screenshot order jadi tabel): https://gemini.google.com
+4. Microsoft Copilot (rumus rekap Excel): https://copilot.microsoft.com
+5. Meta AI (bantu nulis langsung di WhatsApp, kalau udah muncul di WA kamu): https://www.meta.ai
+
+BUAT KONTEN JUALAN
+6. Perplexity (riset produk dan tren, ada sumbernya): https://www.perplexity.ai
+7. Photoroom (hapus background foto produk): https://www.photoroom.com
+8. Canva (template promo dan katalog): https://www.canva.com
+9. CapCut (foto jadi video pendek): https://www.capcut.com
+
+5 PROMPT BALAS CHAT KOMPLAIN
+(Ganti yang di [kurung]. AI bikin draf, kamu cek dulu sebelum kirim.)
+
+1. Barang telat datang
+"Pembeli komplain paketnya belum sampai. Resi: [resi], estimasi: [tanggal]. Tulis balasan maks 4 kalimat: minta maaf, kasih status terakhir, bilang kapan aku update lagi. Jangan janji tanggal yang belum pasti."
+
+2. Barang rusak atau cacat
+"Pembeli kirim foto barang rusak: [jelasin]. Kebijakan tokoku: [retur/tukar/refund + syarat]. Tulis balasan yang minta maaf tanpa nyalahin kurir atau pembeli, jelasin 1 solusi dan langkahnya, maks 5 kalimat."
+
+3. Salah kirim varian
+"Pembeli pesan [varian A] tapi nerima [varian B]. Tulis balasan: akui salah dari toko, tawarin tukar dengan ongkir ditanggung toko [sesuaikan], minta foto label paket. Maks 4 kalimat, nada santai."
+
+4. Pembeli marah dan kasar
+"Ini chat pembeli: [tempel]. Dia lagi emosi. Tulis balasan tenang yang nggak ikut kebawa emosi, ulang inti keluhannya biar dia ngerasa didengar, lalu tawarin 1 langkah konkret. Jangan pakai kata 'mohon bersabar'."
+
+5. Ancam kasih bintang 1
+"Pembeli bilang mau kasih bintang 1 karena [alasan]. Tulis balasan yang fokus ke nyelesaiin masalahnya, bukan minta dia ubah rating. Kasih 2 pilihan solusi. Maks 4 kalimat."
+
+BONUS: simpan balasan yang udah oke ke Balasan Cepat WhatsApp Business biar tinggal ketik "/" pas butuh.
