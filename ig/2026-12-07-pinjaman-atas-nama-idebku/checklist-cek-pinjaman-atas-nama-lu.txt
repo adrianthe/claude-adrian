@@ -1,0 +1,21 @@
+CHECKLIST CEK PINJAMAN ATAS NAMA LU (iDebKu OJK)
+dari @adrianthe_
+
+1. Buka idebku.ojk.go.id, pilih menu Pendaftaran. Layanannya GRATIS. Ada yang minta bayaran buat ngecekin = skip.
+2. Siapin: foto KTP + selfie pegang KTP + email aktif.
+3. Isi data, upload, kirim. Hasil iDeb dikirim ke email paling lambat 1 hari kerja.
+4. Cek tiap baris di hasilnya:
+   [ ] Nama pemberi pinjaman (bank / leasing / pinjol)
+   [ ] Jumlah pinjaman
+   [ ] Status (lancar / nunggak)
+5. Ada baris yang bukan punya lu: screenshot.
+6. Lapor ke OJK: telepon 157, WhatsApp resmi OJK 081157157157, atau email konsumen@ojk.go.id. Lampirin screenshot tadi.
+7. Jangan kasih OTP, PIN, atau foto KTP tambahan ke siapa pun yang nagih.
+8. Tutup jalur bocor: fotokopi KTP bekas jangan dibuang utuh. Hancurin dulu.
+
+Catatan jujur: SLIK nggak nyatet semua pinjol. Pinjol ilegal bisa nggak muncul, jadi hasil bersih belum tentu aman. Ditagih pinjol ilegal, tetap lapor OJK.
+
+Kalimat buat yang nagih:
+"Saya nggak pernah ngajuin pinjaman ini. Data saya udah saya cek di SLIK dan udah saya laporin ke OJK. Silakan kirim bukti perjanjiannya."
+
+Sumber: OJK (idebku.ojk.go.id), Katadata, Bisnis.com.
