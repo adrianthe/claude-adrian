@@ -1,0 +1,38 @@
+CONTEKAN 8 KALIMAT ANTI-NGARANG
+dari @adrianthe.ai
+
+Cara pakai: tempel 1-3 kalimat yang cocok di akhir prompt kamu (ChatGPT, Claude, Gemini). Nggak perlu semuanya sekaligus.
+
+------------------------------------------------------------
+1. IZIN NGGAK TAU (kalimat utama)
+Kalau kamu nggak yakin atau datanya nggak ada, bilang "aku nggak tau". Jangan nebak.
+
+2. PISAHIN FAKTA DAN TEBAKAN
+Tandai tiap poin: [FAKTA] kalau kamu yakin, [TEBAKAN] kalau nggak.
+
+3. TINGKAT YAKIN
+Kasih angka yakin 1-10 di tiap jawaban, plus alasannya satu kalimat.
+
+4. KUTIP DULU, JAWAB BELAKANGAN (buat dokumen/PDF)
+Ambil kutipan kata per kata yang relevan dari dokumen ini. Jawab cuma dari kutipan itu. Kalau nggak ada, bilang nggak ada.
+
+5. SUMBER ATAU HAPUS
+Tiap klaim kasih sumbernya. Klaim yang nggak ada sumbernya, hapus.
+
+6. CEK DI CHAT BARU
+(Buka chat baru, tempel jawaban sebelumnya) Ini jawaban dari AI lain. Cari bagian yang salah atau ngarang, dan jelasin kenapa.
+
+7. BATASI KE BAHAN YANG AKU KASIH
+Jawab cuma pakai informasi dari teks yang aku tempel. Jangan pakai pengetahuan umum kamu. Kalau jawabannya nggak ada di teks, bilang.
+
+8. TANYA BALIK DULU
+Sebelum jawab, tanya aku kalau ada informasi penting yang kurang. Jangan isi kekosongan pakai asumsi.
+
+------------------------------------------------------------
+COMBO SIAP TEMPEL (buat riset atau tugas penting)
+Jawab cuma kalau kamu yakin. Kalau nggak yakin atau datanya nggak ada, bilang "aku nggak tau". Tandai tiap poin [FAKTA] atau [TEBAKAN], dan kasih sumber buat tiap fakta.
+
+------------------------------------------------------------
+Catatan: cara ini ngurangin jawaban ngarang, tapi nggak ngilangin sama sekali. Soal kesehatan, hukum, dan duit tetap cek ke sumber aslinya.
+Dasar: panduan resmi Anthropic "Reduce hallucinations" (platform.claude.com/docs).
+Follow @adrianthe.ai buat prompt praktis tiap hari.
