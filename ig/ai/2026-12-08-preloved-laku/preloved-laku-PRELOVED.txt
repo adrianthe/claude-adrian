@@ -1,0 +1,42 @@
+5 PROMPT JUALAN PRELOVED + TEMPLATE LISTING + 3 BONUS
+dari @adrianthe.ai
+
+Bisa dipakai di ChatGPT, Gemini, atau Claude. Ganti yang di [kurung].
+
+1. Deskripsi jujur dari foto
+"Aku mau jual [barang] bekas. Ini fotonya: [upload]. Tulis deskripsi maks 80 kata: merek, ukuran, lama dipakai [isi], kondisi detail. Minusnya taruh di awal. Jangan tulis 'like new' kalau ada cacat."
+
+2. Judul yang gampang dicari
+"Bikin 5 judul listing buat [barang, merek, ukuran, warna], maks 60 karakter. Pakai kata yang biasa diketik pembeli di kolom cari marketplace. Tanpa huruf kapital semua, tanpa emoji."
+
+3. Harga yang masuk akal
+"Aku beli [barang] tahun [x] harga Rp[x]. Kondisinya sekarang: [jelasin]. Kasih rentang harga preloved yang wajar plus alasannya, harga buka, dan harga mentok buat nego. Bilang kalau kamu nggak yakin."
+
+4. Bales nego tanpa canggung
+"Pembeli nawar [barang] dari Rp[x] jadi Rp[y]. Harga mentokku Rp[z]. Tulis 3 balasan sopan: satu nerima, satu nawar balik, satu nolak halus. Maks 2 kalimat, bahasa santai."
+
+5. Jawaban buat pertanyaan berulang
+"Ini detail barangku: [tempel deskripsi]. Tebak 6 pertanyaan yang paling mungkin ditanya pembeli (ukuran, minus, COD, retur) lalu bikin jawaban singkat yang bisa aku copas."
+
+TEMPLATE LISTING SIAP ISI
+Judul: [merek] [jenis barang] [ukuran] [warna] preloved
+Minus: [tulis jelas di baris pertama]
+Kondisi: [persen pemakaian versi kamu + penjelasan]
+Ukuran: [ukuran label + ukuran asli dalam cm]
+Lama dipakai: [bulan/tahun]
+Kelengkapan: [box, nota, tag, dll]
+Alasan jual: [singkat]
+Harga: Rp[x] (nego tipis / fix)
+Kirim dari: [kota]
+
+3 PROMPT BONUS
+A. Foto mana yang dipakai duluan
+"Ini 6 foto barangku: [upload]. Urutkan mana yang paling bagus buat foto pertama listing dan kenapa. Kasih saran 1 foto tambahan yang belum ada."
+
+B. Bundling biar cepet habis
+"Ini daftar barang preloved aku: [daftar + harga]. Kasih 3 ide paket bundling yang masuk akal plus harga paketnya, biar barang yang kurang laku ikut kejual."
+
+C. Caption status WA atau story
+"Bikin 3 caption pendek buat status WhatsApp jualan [barang], maks 2 kalimat, nggak lebay, sebut minusnya sekilas dan harganya."
+
+Catatan: harga dari AI itu perkiraan. Bandingin sama barang serupa yang lagi dijual. Hasil tiap orang beda.
