@@ -1,0 +1,40 @@
+10 KALIMAT BUAT MINTA RUMUS EXCEL KE AI + 5 BONUS GOOGLE SHEETS
+dari @adrianthe.ai
+
+LANGKAH 0: CERITAIN TABELMU DULU
+Tempel pembuka ini di awal tiap permintaan:
+"Kolom A [isi], kolom B [isi], kolom C [isi]. Data mulai baris 2 sampai kira-kira baris [x]. Aku pakai [Excel 365 / Excel 2019 / Google Sheets], bahasa Excel-ku [Indonesia/Inggris]."
+Tambahin di akhir: "Kasih rumusnya + jelasin baris per baris."
+
+=== 10 KALIMAT ===
+1. Ambil harga dari sheet [Daftar Harga] berdasarkan kode barang di kolom [x]. Kalau kodenya nggak ketemu, tulis "tidak ada".
+2. Hitung total [penjualan] di kolom [x] cuma buat bulan [x] dan [nama sales/kategori] tertentu.
+3. Tandai baris yang datanya dobel berdasarkan kolom [x], kasih tulisan "DOBEL" di kolom baru.
+4. Pisahin nama lengkap di kolom [x] jadi nama depan dan nama belakang.
+5. Hitung umur dalam tahun dari tanggal lahir di kolom [x] per hari ini.
+6. Hitung jumlah hari kerja (Senin-Jumat) antara tanggal di kolom [x] dan [y], tanggal merah ada di sheet [Libur].
+7. Gabungin isi kolom [x] dan [y] pakai spasi di tengah, tanpa spasi dobel kalau salah satunya kosong.
+8. Kasih warna merah otomatis ke baris yang tanggal tenggatnya di kolom [x] udah lewat dan statusnya belum "selesai". Jelasin langkah conditional formatting-nya.
+9. Rumus ini error: [tempel rumus + pesan errornya]. Jelasin kenapa dan kasih versi yang bener.
+10. Ringkas data ini jadi tabel total per bulan per [kategori]. Kasih cara pakai PivotTable dan alternatif pakai rumus.
+
+=== CATATAN VERSI ===
+Menurut halaman bantuan Microsoft, XLOOKUP nggak ada di Excel 2016 dan 2019. Adanya di Microsoft 365, Excel 2021 ke atas, dan Excel versi web.
+Kalau versi lama, tambahin ke kalimatmu: "pakai VLOOKUP atau INDEX MATCH, jangan XLOOKUP".
+Google Sheets juga punya XLOOKUP.
+Pemisah rumus bisa koma (,) atau titik koma (;) tergantung setelan bahasa/regional. Kalau error pas ditempel, coba ganti pemisahnya.
+
+=== 5 BONUS KHUSUS GOOGLE SHEETS ===
+B1. Bikin rumus QUERY yang nampilin baris dengan status "[x]" aja, urut dari tanggal terbaru.
+B2. Ambil data dari file Google Sheets lain [link] range [x] pakai IMPORTRANGE, dan jelasin cara kasih izinnya.
+B3. Bikin dropdown di kolom [x] dengan pilihan [a, b, c], plus warna beda tiap pilihan.
+B4. Bikin satu rumus ARRAYFORMULA di baris 2 yang otomatis ngisi kolom [x] buat semua baris baru.
+B5. Hitung berapa kali tiap nama di kolom [x] muncul, tampilkan dari yang paling sering pakai rumus UNIQUE + COUNTIF atau QUERY.
+
+=== SEBELUM DIPAKAI KE SEMUA BARIS ===
+- Tes di 3 baris dulu, hitung manual 1 baris, cocokin.
+- Hasil aneh: tempel rumus + errornya balik ke AI.
+- AI bisa salah tebak kolom. Yang ngecek tetap kamu.
+
+Sumber: support.microsoft.com (XLOOKUP function), support.google.com/docs/answer/12405947
+Follow @adrianthe.ai buat prompt dan cara pakai AI lainnya.
