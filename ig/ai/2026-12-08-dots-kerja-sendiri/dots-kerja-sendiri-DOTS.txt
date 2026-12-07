@@ -1,0 +1,36 @@
+7 PERINTAH TUGAS BUAT DOTS + CHECKLIST ATURAN AMAN
+dari @adrianthe.ai
+
+Dots = agen AI di ChatGPT yang punya komputer awan sendiri. Info resmi: https://openai.com/index/introducing-dots/
+Mulai di: https://chatgpt.com/dots (desktop app atau browser laptop). Ketersediaan per negara bisa beda, cek di akun kamu.
+
+Rumus perintah: TUJUAN + SUMBER DATA + BATASAN + KAPAN HARUS NANYA DULU.
+
+1. Rangkuman email mingguan
+"Tiap Senin jam 8 pagi, baca email pelanggan seminggu terakhir di Gmail. Rangkum jadi 5 poin: keluhan paling sering, pertanyaan yang belum dibales, dan 1 saran perbaikan. Jangan bales email apa pun tanpa izin aku."
+
+2. Mantau harga
+"Pantau harga [nama barang + link]. Kabarin aku kalau harganya turun di bawah Rp[angka]. Jangan beli apa pun, cukup kasih tau."
+
+3. Draf balasan, bukan kirim
+"Bikin draf balasan buat 10 email terbaru yang belum aku bales. Simpan sebagai draf. Tandai mana yang butuh keputusan aku."
+
+4. Rekap file berantakan
+"Buka folder [nama folder] di Google Drive. Bikin 1 dokumen daftar isi: nama file, isi singkat 1 kalimat, tanggal terakhir diubah. Jangan hapus atau pindahin file."
+
+5. Draf konten mingguan
+"Dari catatan di dokumen [nama], bikin 5 draf caption Instagram buat minggu depan. Tunggu aku setujui sebelum dipakai di mana pun."
+
+6. Persiapan meeting
+"Sebelum meeting [nama] hari [hari], kumpulin email dan dokumen terkait. Bikin ringkasan 1 halaman + 3 pertanyaan yang sebaiknya aku tanyain."
+
+7. Follow up yang kelupaan
+"Cari email yang aku kirim 2 minggu terakhir tapi belum dibales. Bikin daftar + draf follow up singkat. Kirim cuma setelah aku acc satu per satu."
+
+CHECKLIST ATURAN AMAN
+[ ] Sambungin aplikasi yang perlu aja, bukan semua.
+[ ] Di Custom Rules, set "minta izin" buat: kirim email, posting, bayar, hapus file.
+[ ] Blok aksi yang nggak pernah kamu mau (misal transfer atau belanja).
+[ ] Cek Activity View tiap hari di minggu pertama. Stop tugas yang aneh.
+[ ] Jangan kasih data yang nggak perlu (KTP, nomor rekening, password di chat).
+[ ] Hasil penting tetap dicek manusia. OpenAI sendiri bilang Dots masih bisa salah.
