@@ -1,0 +1,35 @@
+5 PROMPT EMAIL + 2 BONUS
+dari @adrianthe.ai
+
+Isi bagian [kurung siku]. Bisa dipakai di ChatGPT, Claude, atau Gemini.
+Tips: selalu sebutin siapa yang baca dan kamu mau dia ngapain setelah baca.
+
+=== 1. RANGKUM THREAD YANG KEPANJANGAN ===
+Ini thread email: [tempel]. Rangkum jadi 3 poin: apa yang udah diputusin, apa yang masih nunggu, dan siapa nunggu apa dari aku. Lalu tulis draf balasan maks 5 kalimat.
+
+=== 2. MINTA TOLONG KE ATASAN ===
+Tulis email ke atasanku [nama/jabatan]. Aku butuh [bantuan] paling lambat [tanggal] karena [alasan]. Kalimat pertama langsung permintaannya. Kasih 2 pilihan yang gampang dia jawab. Maks 6 kalimat, sopan tapi nggak muter-muter.
+
+=== 3. FOLLOW UP YANG NGGAK DIDIEMIN ===
+Aku udah kirim email soal [topik] tanggal [x], belum dibales. Tulis follow up maks 4 kalimat: ingetin singkat isinya, kasih 1 pertanyaan yang jawabannya ya/tidak, dan tenggat yang jelas. Jangan pakai nada nyindir.
+
+=== 4. NOLAK TANPA BIKIN NGGAK ENAK ===
+Aku diminta [permintaan] tapi nggak bisa karena [alasan]. Tulis email penolakan maks 5 kalimat: terima kasih, alasan singkat, lalu 1 alternatif yang masih bisa aku bantu. Jangan minta maaf berkali-kali.
+
+=== 5. KOMPLAIN YANG DITANGGEPIN ===
+Aku mau komplain ke [vendor/layanan] soal [masalah], nomor pesanan [x], kejadian tanggal [x]. Tulis email tenang maks 7 kalimat: kronologi singkat, bukti yang aku lampirkan, dan 1 solusi yang aku minta beserta tenggatnya.
+
+=== BONUS 1. MINTA NAIK GAJI ===
+Bantu aku nulis email ke [atasan/HR] buat minta jadwal ngobrol soal penyesuaian gaji. Ini pencapaianku 12 bulan terakhir: [daftar, pakai angka kalau ada]. Email maks 6 kalimat: jangan sebut angka gaji di email, minta waktu ketemu 30 menit, nada percaya diri tapi nggak nuntut. Kasih juga 5 poin yang perlu aku siapin buat obrolannya.
+
+=== BONUS 2. MINTA MAAF TELAT KIRIM KERJAAN ===
+Aku telat ngirim [kerjaan] ke [siapa], harusnya [tanggal]. Penyebabnya [alasan singkat]. Tulis email maks 5 kalimat: akui telatnya tanpa drama, kasih tanggal pasti kapan dikirim, dan apa yang aku lakuin biar nggak keulang. Jangan nyalahin orang lain.
+
+=== CHECKLIST SEBELUM KLIK KIRIM ===
+[ ] Nama, tanggal, angka udah bener
+[ ] Kalimat pertama langsung ke intinya
+[ ] Ada 1 hal jelas yang kamu minta dari pembaca
+[ ] Nggak ada kata yang bukan gaya kamu
+[ ] Nggak ada data rahasia kantor yang ketempel ke AI
+
+Follow @adrianthe.ai buat prompt dan cara pakai AI lainnya.
