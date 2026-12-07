@@ -1,0 +1,43 @@
+PROMPT RISET IDE TEMPLATE + CHECKLIST SEBELUM JUALAN
+dari @adrianthe.ai
+
+Isi bagian [kurung siku] sesuai kondisi kamu. Bisa dipakai di ChatGPT, Claude, atau Gemini.
+
+=== PROMPT 1: CARI MASALAH KECIL ===
+Aku mau jualan template digital (Google Sheets atau file siap cetak). Aku paham soal [bidang/kebiasaan kamu, misal: ngatur uang kos, ngurus arisan, stok warung]. Sebutin 15 masalah kecil yang berulang tiap minggu buat [siapa], yang bisa dibantu pakai tabel atau checklist. Urutkan dari yang paling sering kejadian. Jangan kasih ide planner umum.
+
+=== PROMPT 2: UJI IDE SEBELUM BIKIN ===
+Ide template aku: [jelasin]. Buat [siapa]. Kasih 5 pertanyaan singkat yang bisa aku tanya ke 3 calon pembeli buat ngecek mereka beneran butuh ini. Pertanyaannya jangan menggiring, jangan nyebut harga dulu.
+
+=== PROMPT 3: SUSUN STRUKTUR ===
+Bikin struktur template [topik] di Google Sheets buat [siapa]. Tulis: nama tiap tab, kolom tiap tab, rumus yang perlu (jelasin fungsinya dalam 1 kalimat), validasi data/dropdown yang perlu, dan 3 baris contoh isian. Bikin sesederhana mungkin, maksimal 4 tab.
+
+=== PROMPT 4: PANDUAN PAKAI ===
+Ini struktur templateku: [tempel]. Tulis panduan pakai maksimal 8 langkah buat orang yang jarang buka Google Sheets. Bahasa santai, tiap langkah 1 kalimat.
+
+=== PROMPT 5: CAPTION JUALAN ===
+Templateku: [nama + isi singkat]. Buat [siapa]. Masalah yang diberesin: [masalah]. Tulis 3 versi caption jualan maks 80 kata. Buka pakai masalah pembeli, bukan fitur. Jangan janji hasil yang nggak bisa dibuktiin. Tanpa emoji.
+
+=== TRIK KIRIM GOOGLE SHEETS ===
+Link file kamu biasanya ujungnya .../edit (kadang ada tambahan di belakangnya).
+Ganti bagian /edit dan seterusnya jadi /copy, lalu kirim link itu ke pembeli.
+Pembeli akan diminta bikin salinan sendiri, file asli kamu aman.
+Pastikan setelan berbagi file aslinya "siapa saja yang punya link bisa melihat".
+
+=== CHECKLIST SEBELUM JUALAN ===
+[ ] Masalahnya spesifik, bisa dijelasin dalam 1 kalimat
+[ ] Udah ditanya ke minimal 3 calon pembeli, dan mereka beneran ngalamin
+[ ] Udah dites dipakai seminggu sama 3-5 orang
+[ ] Bagian yang bikin bingung udah dibenerin
+[ ] Ada contoh isian biar pembeli nggak mulai dari kosong
+[ ] Ada panduan pakai singkat
+[ ] Rumus udah dicek manual di beberapa baris
+[ ] Elemen desain milik sendiri, atau udah baca aturan lisensinya (misal elemen Canva)
+[ ] Bukan hasil nyontek template orang lain
+[ ] Link /copy udah dites di akun lain
+[ ] Harga udah dibandingin sama template serupa
+[ ] Cara bayar dan cara kirim udah jelas
+
+Catatan: hasil tiap orang beda, tergantung masalah yang kamu pilih dan seberapa konsisten kamu jualan.
+
+Follow @adrianthe.ai buat prompt dan cara pakai AI lainnya.
