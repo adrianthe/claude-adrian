@@ -1,0 +1,65 @@
+BUKA LES PR ANAK SD DARI RUMAH
+5 prompt + template laporan mingguan + 2 prompt bonus
+dari @adrianthe.ai
+
+Bisa dipakai di ChatGPT, Gemini, atau Claude. Ganti teks di [kurung siku].
+Wajib: kerjain sendiri dulu soal dan kunci dari AI sebelum dipakai ngajar. AI bisa salah hitung atau salah konsep.
+
+==============================
+5 PROMPT UTAMA
+==============================
+
+1. JELASIN MATERI PAKAI BAHASA ANAK
+Kamu guru SD yang sabar. Jelasin [topik, misal pecahan] buat anak kelas [x] pakai bahasa sehari-hari, maks 120 kata. Pakai 1 contoh benda yang ada di rumah. Tutup dengan 2 pertanyaan cek paham.
+
+2. LEMBAR SOAL + KUNCI
+Bikin 10 soal latihan [topik] kelas [x]: 4 gampang, 4 sedang, 2 menantang. Pisahin lembar soal dan kunci jawaban. Kunci tulis lengkap dengan cara ngerjainnya, biar aku bisa jelasin ulang.
+
+3. CEK JAWABAN ANAK
+Ini foto jawaban anak [upload]. Cek satu-satu, tandai yang salah, jelasin letak salahnya pakai bahasa yang nggak bikin anak minder. Jangan langsung kasih jawaban, kasih petunjuk dulu.
+
+4. LAPORAN KE ORANG TUA
+Bikin laporan mingguan buat orang tua [nama anak]: materi minggu ini [isi], yang udah lancar [isi], yang masih perlu latihan [isi], saran latihan 10 menit di rumah. Nada ramah, maks 80 kata, siap kirim WA.
+
+5. PROMOSI KE GRUP WA
+Bikin pesan promosi les PR anak SD kelas [x-y] di [daerah], jadwal [hari/jam], tempat [rumah/online], biaya [Rp]. Maks 60 kata, sopan, nggak lebay, akhiri dengan ajakan chat pribadi. Kasih 2 versi.
+
+==============================
+TEMPLATE LAPORAN MINGGUAN KE ORANG TUA
+==============================
+
+Halo Bapak/Ibu [nama orang tua],
+Ini catatan les [nama anak] minggu ini ([tanggal] sampai [tanggal]).
+
+Pertemuan: [jumlah] kali
+Materi: [mapel dan topik]
+Yang udah lancar: [1-2 hal]
+Yang masih perlu latihan: [1-2 hal]
+Latihan di rumah (10 menit): [1 kegiatan sederhana]
+Catatan sikap belajar: [fokus/semangat/perlu dorongan]
+
+Minggu depan rencananya: [topik]
+Kalau ada PR atau ulangan dari sekolah, boleh kabari saya ya.
+
+Terima kasih,
+[nama kamu]
+
+==============================
+2 PROMPT BONUS
+==============================
+
+B1. GAME BELAJAR 10 MENIT
+Bikin 3 ide permainan belajar 10 menit buat [topik] kelas [x] yang cuma butuh kertas, pensil, atau benda di rumah. Tulis aturan mainnya dalam 3 langkah, bisa buat 1 sampai 3 anak.
+
+B2. JADWAL LES SEMINGGU
+Aku ngajar [jumlah] anak, kelas [x, y, z], hari [isi] jam [isi]. Bikin jadwal seminggu yang nggak bentrok, gabungin anak yang kelasnya dekat, dan sisain 10 menit tiap sesi buat cek PR sekolah.
+
+==============================
+SEBELUM MULAI
+==============================
+- Kerjain dulu soal dari AI sendiri. Yang ditanya anak itu kamu, bukan AI.
+- Minta orang tua kirim foto jadwal pelajaran dan buku paket anak, materi les ikutin sekolah.
+- Mulai dari 2-3 anak tetangga dulu, rapihin cara ngajar baru tambah murid.
+- Hasil tiap orang beda, tergantung daerah, tarif, dan cara ngajar.
+
+Simpan file ini. Follow @adrianthe.ai buat prompt praktis lainnya.
