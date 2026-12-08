@@ -1,0 +1,14 @@
+CHECKLIST CEK IURAN BPJS KETENAGAKERJAAN LU
+
+[ ] Buka JMO, menu Jaminan Hari Tua, Cek Saldo. Liat iuran terakhir yang dibayar dan tanggalnya.
+[ ] Bandingin sama slip gaji. JHT 5,7% upah: 2% ditanggung pekerja, 3,7% ditanggung perusahaan. Slip bilang kepotong tapi bulannya nggak muncul di JMO = janggal.
+[ ] Cek dulu kemungkinan lain: nomor kartu peserta (KPJ) belum kehubung di JMO setelah pindah kerja.
+[ ] Tanya HRD atau payroll tertulis (chat/email): bulan mana yang belum disetor dan kapan disetor.
+[ ] Jawaban muter-muter: hubungin BPJS Ketenagakerjaan lewat Kontak 175 atau datang ke kantor cabang, bawa slip gaji.
+[ ] Kumpulin slip gaji tiap bulan di satu map sebagai bukti.
+
+Kalimat buat HRD: "Tolong kirim bukti setoran iuran BPJS Ketenagakerjaan gua bulan ini, tertulis."
+
+Dasar hukum: Pasal 55 UU 24/2011, pemberi kerja yang nggak bayar atau nggak nyetor iuran bisa dipenjara sampai 8 tahun atau denda sampai Rp1 miliar.
+
+Sumber: BPJS Ketenagakerjaan, Hukumonline, Suara Surabaya (31/07/2026).
