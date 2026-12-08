@@ -1,0 +1,72 @@
+REKAP PENGELUARAN DARI FOTO STRUK
+5 prompt + template tabel + 3 prompt bonus
+dari @adrianthe.ai
+
+Bisa dipakai di ChatGPT, Gemini, atau Claude (yang bisa terima upload foto).
+Ganti teks di [kurung siku] sama data kamu.
+
+==============================
+5 PROMPT UTAMA
+==============================
+
+1. STRUK JADI TABEL
+Ini foto struk belanjaku [upload]. Ambil semua item jadi tabel: tanggal, toko, nama barang, jumlah, harga. Tulisan yang nggak kebaca tandai '?', jangan ditebak. Di bawahnya tulis total, cocokin sama total di struk.
+
+2. KELOMPOKIN PER KATEGORI
+Kelompokin item di tabel tadi ke kategori: makan, dapur, transport, kebutuhan rumah, jajan, lain-lain. Kasih subtotal tiap kategori dan persennya dari total. Barang yang ragu kategorinya, tanya aku dulu.
+
+3. REKAP MINGGUAN
+Ini struk belanjaku minggu ini [upload semua]. Bikin rekap: total seminggu, 3 kategori terbesar, dan hari paling boros. Tulis singkat maks 5 baris, kayak laporan ke diri sendiri.
+
+4. CARI PENGELUARAN BOCOR
+Dari rekap sebulan ini [tempel], cari pengeluaran kecil yang sering berulang: jajan, ongkir, kopi, biaya admin. Hitung totalnya sebulan, lalu kasih 3 cara ngurangin yang realistis, bukan 'stop total'.
+
+5. BATAS BELANJA BULAN DEPAN
+Penghasilanku Rp[x] sebulan, tagihan dan cicilan tetap Rp[y]. Pakai rekap pengeluaranku [tempel], bikin batas belanja per kategori buat bulan depan plus jumlah yang bisa ditabung. Kasih alasan tiap angka.
+
+==============================
+TEMPLATE TABEL GOOGLE SHEETS
+==============================
+
+Cara pakai: buka sheets.new, bikin 2 tab: "Catatan" dan "Rekap".
+
+Tab "Catatan", baris 1 (judul kolom):
+A: Tanggal | B: Toko | C: Barang | D: Jumlah | E: Harga satuan | F: Total | G: Kategori
+
+Isi kolom F baris 2: =D2*E2  (tarik ke bawah)
+Kolom G: Data > Validasi data > Dropdown, isi: Makan, Dapur, Transport, Kebutuhan rumah, Jajan, Lain-lain
+
+Tab "Rekap":
+A1: Kategori | B1: Total bulan ini | C1: Batas | D1: Sisa
+A2 sampai A7: Makan, Dapur, Transport, Kebutuhan rumah, Jajan, Lain-lain
+B2: =SUMIF(Catatan!G:G; A2; Catatan!F:F)   (tarik sampai B7)
+C2: isi batas kamu sendiri
+D2: =C2-B2   (tarik sampai D7)
+B8: =SUM(B2:B7)
+
+Catatan: kalau Sheets kamu pakai format Inggris, ganti tanda ; jadi ,
+
+Biar cepat: minta AI keluarin tabel dari prompt 1 dalam format "pisah pakai tab", lalu copy dan paste ke tab Catatan.
+
+==============================
+3 PROMPT BONUS
+==============================
+
+B1. STRUK BELANJA ONLINE
+Ini screenshot rincian pesanan online-ku [upload]. Pisahin harga barang, ongkir, biaya layanan, diskon, dan total bayar. Hitung berapa persen dari total yang habis buat ongkir dan biaya tambahan.
+
+B2. BANDINGIN DUA BULAN
+Ini rekap pengeluaran bulan lalu [tempel] dan bulan ini [tempel]. Kategori mana yang naik paling banyak, mana yang turun? Tulis 3 kemungkinan penyebabnya dan tanya aku mana yang bener sebelum kasih saran.
+
+B3. DAFTAR BELANJA HEMAT
+Dari struk-struk bulan ini [tempel tabel], bikin daftar belanja rutin bulanan: barang yang selalu dibeli, jumlah rata-rata, dan saran beli sekaligus atau eceran biar lebih hemat. Jangan sarankan merek tertentu.
+
+==============================
+BIAR AKURAT
+==============================
+- Foto struk di tempat terang, rata, satu struk satu foto. Struk thermal cepat pudar.
+- Selalu cocokin total hasil AI sama total di struk. AI bisa salah baca angka.
+- Tutup nomor kartu atau data pribadi sebelum upload.
+- Rekap dari AI itu bantuan, keputusan duitnya tetap di kamu.
+
+Simpan file ini. Follow @adrianthe.ai buat prompt praktis lainnya.
