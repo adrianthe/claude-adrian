@@ -1,0 +1,50 @@
+8 PROMPT EDIT FOTO TANPA WAJAH BERUBAH
+dari @adrianthe.ai
+
+Cara pakai: buka ChatGPT atau Gemini, upload fotonya, tempel SATU prompt, lalu tambahin KALIMAT PENGUNCI di akhirnya. Satu masalah per sekali minta.
+
+KALIMAT PENGUNCI
+Wajah, bentuk muka, mata, hidung, senyum, dan warna kulit semua orang di foto ini jangan diubah sedikit pun. Ubah cuma bagian yang aku minta, sisanya biarin persis kayak aslinya.
+
+1. FOTO KEGELAPAN
+Terangin foto ini kayak difoto dekat jendela siang hari. Bayangan di muka dibikin lebih lembut, bagian yang udah terang jangan sampai putih gosong.
+
+2. FOTO BURAM ATAU GOYANG
+Bikin foto ini lebih tajam dan detailnya lebih jelas. Jangan tambahin detail baru yang nggak ada di foto asli.
+
+3. LATAR BERANTAKAN
+Hapus [jemuran / orang lewat / barang] di latar belakang foto ini. Posisi, pose, dan baju orang di depan tetap sama.
+
+4. FOTO LAMA RUSAK
+Ini foto lama yang ada lipatan, noda, dan goresan. Hapus kerusakannya aja, tekstur dan nuansa foto lamanya tetap dipertahankan.
+
+5. WARNA PUDAR
+Warna foto ini pudar dan kekuningan. Balikin warnanya jadi natural, kulit tetap kelihatan kayak kulit asli, jangan jadi pucat atau oranye.
+
+6. HITAM PUTIH JADI BERWARNA
+Warnain foto hitam putih ini dengan warna yang wajar buat zamannya. Kalau ragu warna baju atau benda, pilih warna netral.
+
+7. FOTO MALAM BERBINTIK
+Kurangin bintik di foto malam ini, tapi jangan sampai kulit jadi licin kayak plastik. Pori-pori dan garis wajah tetap kelihatan.
+
+8. MIRING DAN KEPOTONG
+Luruskan foto ini dan rapihin jadi rasio 4:5. Jangan potong kepala atau tangan siapa pun, dan jangan gambar ulang orangnya.
+
+CARA CEK HASIL
+- Taruh foto asli dan hasil berdampingan, zoom ke mata, alis, hidung, gigi. Bentuknya harus sama.
+- Ada yang geser? Bilang spesifik: "mata kirinya berubah, balikin persis kayak foto asli."
+- Kalau masih geser setelah 2 kali, mulai chat baru dan upload foto aslinya lagi (jangan edit hasil editan).
+
+BONUS: 3 PROMPT FOTO PRODUK
+(Untuk foto produk, ganti kalimat pengunci jadi: "Bentuk, warna, logo, dan tulisan di produk ini jangan diubah sedikit pun. Ubah cuma bagian yang aku minta.")
+
+B1. LATAR POLOS
+Ganti latar belakang foto produk ini jadi putih polos yang bersih, kasih bayangan tipis di bawah produk biar nggak kelihatan melayang.
+
+B2. SUASANA PAKAI
+Taruh produk ini di [meja kayu dapur / meja kerja / kamar mandi] dengan cahaya pagi dari samping. Ukuran produk harus wajar dibanding benda di sekitarnya.
+
+B3. FOTO KATALOG SERAGAM
+Rapihin foto ini biar seragam sama foto katalogku: latar [warna], cahaya dari kiri, produk di tengah, ruang kosong di atas buat tulisan harga.
+
+Catatan: minta izin dulu sebelum upload foto orang lain ke AI.
