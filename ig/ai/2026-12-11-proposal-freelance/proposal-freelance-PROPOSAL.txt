@@ -1,0 +1,59 @@
+CONTEKAN PROPOSAL FREELANCE
+dari @adrianthe.ai
+
+Isi [kurung siku] dengan data asli kamu. Draf dari AI tetap dibaca ulang sebelum dikirim. Hasil tiap orang beda.
+
+=== 5 PROMPT UTAMA ===
+
+1. RAPIKAN BRIEF KLIEN
+"Ini chat brief dari calon klien: [tempel chat]. Rangkum jadi: tujuan klien, hasil yang dia mau, hal yang belum jelas. Lalu tulis 3 pertanyaan buat aku tanyain balik."
+
+2. PEMBUKA YANG NYAMBUNG
+"Tulis pembuka penawaran 3 kalimat untuk klien [bidang usaha]. Sebut masalahnya dengan kata-kata dia sendiri dari brief tadi. Jangan pakai kata sapaan basa-basi."
+
+3. RUANG LINGKUP
+"Aku jasa [jenis jasa]. Susun daftar yang DIKERJAIN dan yang TIDAK termasuk untuk proyek ini: [ringkas proyek]. Tambahin batas revisi yang wajar."
+
+4. OPSI HARGA
+"Aku biasa pasang harga sekitar [kisaran kamu]. Buat 3 paket (hemat, standar, lengkap) untuk [jenis jasa] dengan isi berbeda. Jelaskan tiap paket 1 kalimat. Pakai angka dariku aja."
+
+5. PENUTUP DENGAN LANGKAH JELAS
+"Tulis penutup penawaran: langkah setelah klien setuju (DP, jadwal mulai, cara kirim hasil) dalam 4 poin singkat. Nada sopan dan tegas."
+
+=== TEMPLATE PENAWARAN 1 HALAMAN ===
+
+Kepada: [nama klien]
+Dari: [nama kamu], [jenis jasa]
+
+1. Yang saya tangkap dari kebutuhan Anda
+[2-3 kalimat dari prompt 1 dan 2]
+
+2. Yang saya kerjakan
+- [item 1]
+- [item 2]
+- [item 3]
+Tidak termasuk: [hal di luar lingkup]. Revisi: [jumlah].
+
+3. Pilihan paket
+Hemat: [isi] , Rp [harga]
+Standar: [isi] , Rp [harga]
+Lengkap: [isi] , Rp [harga]
+
+4. Langkah berikutnya
+[DP, jadwal mulai, cara kirim hasil]
+
+Penawaran berlaku sampai [tanggal].
+
+=== 3 PROMPT CADANGAN ===
+
+A. FOLLOW UP KLIEN YANG DIAM
+"Klien belum bales penawaran yang aku kirim [jumlah] hari lalu. Tulis pesan follow up 3 kalimat yang sopan, nggak memaksa, dan nawarin bantu jawab pertanyaan."
+
+B. KLIEN MINTA DISKON
+"Klien minta harga diturunin. Tulis balasan yang tetap sopan: tawarin opsi kurangi isi paket, bukan potong harga, dengan pilihan jelas."
+
+C. NOLAK PROYEK YANG NGGAK COCOK
+"Tulis pesan menolak proyek dengan sopan karena [alasan]. Tutup dengan tawaran rekomendasi atau jadwal lain kalau ada."
+
+Simpan, pakai, dan kirim ke temen freelancer yang masih begadang nyusun penawaran.
+@adrianthe.ai
