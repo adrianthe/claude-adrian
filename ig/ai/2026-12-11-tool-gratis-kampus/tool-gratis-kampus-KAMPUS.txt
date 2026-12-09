@@ -1,0 +1,20 @@
+6 TOOL GRATIS BUAT KULIAH + 5 PROMPT TUGAS
+dari @adrianthe.ai
+(Status gratis dicek ke situs resmi 9/12/2026. Batas pemakaian bisa berubah, cek lagi sebelum andalin.)
+
+TOOL
+1. Gemini (gratis dengan Akun Google, ada Deep Research): https://gemini.google/
+2. ChatGPT (chat teks gratis, upload file terbatas): https://chatgpt.com/
+3. Claude (paket Free, pemakaian terbatas): https://claude.ai/
+4. NotebookLM (gratis, 50 sumber per notebook): https://notebooklm.google/
+5. Grammarly (gratis, cek tata bahasa + 100 prompt AI per bulan): https://www.grammarly.com/
+6. Zotero (gratis, manajer referensi): https://www.zotero.org/
+
+5 PROMPT TUGAS KULIAH
+1. Peta topik: "Aku mau bahas [topik]. Kasih 5 sudut pandang, istilah kunci, dan 3 pertanyaan penelitian yang belum terjawab."
+2. Belajar: "Jelasin [konsep] ke anak SMA, lalu kasih 3 soal latihan. Jawabannya kasih setelah aku jawab."
+3. Kerangka: "Ini kerangka makalahku: [tempel]. Cari 3 bagian yang argumennya lemah dan jelasin kenapa. Jangan ditulis ulang."
+4. Ringkas jurnal: "Dari sumber ini, apa tujuan, metode, temuan, dan keterbatasannya? Jawab per poin, tanpa nambah info di luar sumber."
+5. Cek akhir: "Baca tulisanku: [tempel]. Tandai kalimat yang bertele-tele atau ambigu dan kasih opsi yang lebih singkat. Jangan ubah makna."
+
+CATATAN: AI bisa salah. Cek sumber aslinya, dan ikuti aturan kampusmu soal pemakaian AI.
