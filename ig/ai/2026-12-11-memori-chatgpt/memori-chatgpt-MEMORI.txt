@@ -1,0 +1,28 @@
+CEK MEMORI CHATGPT KAMU
+dari @adrianthe.ai
+
+Cara buka: Settings > Personalization > Memory.
+(Menu bisa beda tiap paket, wilayah, dan platform. Kalau nggak ada, berarti belum tersedia di akunmu.)
+
+4 PERTANYAAN SIAP SALIN
+1. Apa yang kamu ingat tentang pekerjaan dan proyek aku? Tulis sebagai daftar singkat.
+2. Apa yang kamu ingat tentang keluarga dan orang terdekat aku?
+3. Kebiasaan atau preferensi apa saja yang kamu simpan soal aku?
+4. Ada data sensitif aku yang kamu ingat, misalnya kesehatan, keuangan, atau alamat?
+
+CHECKLIST: JANGAN DICERITAIN KE AI
+- Nomor KTP, KK, paspor, NPWP
+- Nomor rekening, kartu kredit, PIN, OTP, password
+- Alamat rumah lengkap dan lokasi harian
+- Riwayat penyakit dan hasil lab
+- Dokumen rahasia kantor, data klien, kontrak
+- Nama lengkap anak, sekolahnya, dan jadwalnya
+- Foto dokumen pribadi
+
+KALAU ADA YANG KEBURU TERSIMPAN
+- Hapus item itu dari Saved memories, atau minta ChatGPT melupakannya.
+- Mau bersih total: menu titik tiga di memory summary > Delete and turn off memory.
+- Hapus juga chat asalnya. Hapus chat saja belum tentu menghapus memory dari chat itu.
+- Mau ngobrol tanpa jejak: pakai Temporary Chat.
+
+Sumber: help.openai.com Memory FAQ (dibaca 09/12/2026).
