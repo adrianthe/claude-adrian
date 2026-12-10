@@ -1,0 +1,25 @@
+PAKAI AI SENGAJA: 6 ATURAN + PROMPT REFLEKSI
+dari @adrianthe.ai
+
+6 ATURAN (racikan aku dari temuan studi Anthropic, bukan rekomendasi resmi mereka)
+1. Tentuin tugasnya dulu, baru buka AI. Tulis 1 kalimat: "Aku butuh AI buat ...".
+2. Kalau buka AI cuma karena bosan atau kebiasaan, tutup lagi.
+3. Tulis draf kasar sendiri sebelum minta bantuan, walau 3 kalimat.
+4. Minta AI kasih kritik atau pertanyaan balik, bukan langsung jawaban jadi.
+5. Baca hasilnya sampai habis dan ubah dengan kata-katamu, jangan langsung salin.
+6. Sekali seminggu, kerjain 1 tugas rutin tanpa AI biar skillnya tetap jalan.
+
+PROMPT SIAP SALIN
+- "Ini draf kasarku: [tempel]. Jangan tulis ulang. Kasih 3 kritik paling penting dan 2 pertanyaan yang bikin aku mikir."
+- "Aku mau belajar [topik]. Jangan kasih jawaban langsung, tanya aku dulu 3 hal buat ngecek pemahamanku."
+- "Jelasin hasil tadi dengan kata-kata paling sederhana, lalu kasih 1 soal latihan buat aku kerjain sendiri."
+
+PROMPT REFLEKSI MINGGUAN (jawab sendiri, atau tempel ke AI buat ditemenin mikir)
+1. Tugas apa yang aku kasih ke AI padahal bisa kukerjain sendiri?
+2. Mana yang bikin aku lebih paham, mana yang cuma lebih cepat?
+3. Skill apa yang mulai jarang kupakai?
+
+CATATAN STUDI
+Studi observasional Anthropic (2 Desember 2026), sekitar 2.000 pengguna Claude, hasilnya korelasi, bukan bukti sebab-akibat.
+
+Sumber: https://www.anthropic.com/research/wellbeing-ai-use (dibaca 10/12/2026).
