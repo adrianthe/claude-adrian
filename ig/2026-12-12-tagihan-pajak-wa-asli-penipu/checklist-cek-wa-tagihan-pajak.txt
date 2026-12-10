@@ -1,0 +1,24 @@
+CHECKLIST CEK WA TAGIHAN PAJAK: ASLI ATAU PENIPU
+(berdasarkan Pengumuman DJP PENG-65/PJ.09/2026, 24/11/2026, pajak.go.id)
+
+LIHAT DULU PESANNYA
+[ ] Nomor pengirim cuma boleh 0822-3000-9880. Beda nomor, tutup.
+[ ] Ada centang biru di samping nama profil.
+[ ] Pesan penagihan asli cuma dikirim ke wajib pajak yang masih punya utang pajak. Kalau lu merasa udah beres, curiga dulu.
+
+JANGAN LAKUIN
+[ ] Jangan klik link atau buka file dari chat. DJP nggak pernah ngirim tautan di luar situs resminya.
+[ ] Jangan transfer ke rekening yang dikasih di chat. DJP nggak pernah minta bayar ke rekening pribadi.
+[ ] Jangan kasih OTP, password, atau share layar ke siapa pun yang ngaku petugas pajak.
+
+CEK TAGIHANNYA SENDIRI
+[ ] Buka coretaxdjp.pajak.go.id lewat browser lu sendiri, bukan lewat link dari chat. Login.
+[ ] Kalau emang ada tagihan, bayar lewat menu Pembayaran, Pembuatan Kode Billing atas Tagihan Pajak.
+[ ] Kalau nggak ada tagihan di Coretax, abaikan pesannya dan blokir nomornya.
+
+KALAU MASIH RAGU
+[ ] Tanya ke KPP terdekat atau live chat di pajak.go.id.
+[ ] Kring Pajak 1500200.
+
+SIMPAN BUKTINYA
+[ ] Bukti lapor SPT dan bukti bayar per tahun disimpen di satu map bersekat, biar gampang dicek pas ada WA tagihan.
