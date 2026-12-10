@@ -1,0 +1,31 @@
+PANDUAN BIKIN CHANNEL YOUTUBE TANPA WAJAH PAKAI AI
+dari @adrianthe.ai
+
+Cara pakai: buka Claude (atau ChatGPT / Gemini), jalanin prompt di bawah BERURUTAN dalam satu obrolan, biar jawaban sebelumnya jadi bahan buat langkah berikutnya. Ganti isi [kurung] sesuai channel kamu.
+
+LANGKAH 1. RISET IDE & VIDEO YANG LAGI NAIK
+Cari pola dari video YouTube tanpa wajah di niche [niche] yang views-nya paling tinggi 30 hari terakhir. Bedah tema, gaya thumbnail, judul, dan sudut pandang yang bikin video itu ditonton. Dari pola itu, kasih aku 5 ide video baru yang peluang naiknya besar.
+Catatan: kalau AI-nya nggak bisa buka YouTube langsung, tempel sendiri 5-10 judul video paling rame dari niche kamu, lalu minta dia bedah.
+
+LANGKAH 2. KERANGKA NASKAH YANG BIKIN BETAH
+Tulis naskah YouTube untuk [topik] yang bikin orang nonton sampai habis. Buka dengan hook kuat di 10 detik pertama, bangun rasa penasaran dari awal, lalu kasih isi utamanya langkah demi langkah. Durasi 8 sampai 10 menit, tutup dengan ajakan yang nggak maksa.
+
+LANGKAH 3. JUDUL & THUMBNAIL YANG DIKLIK
+Bedah 10 video paling rame di [niche]: judulnya, thumbnailnya, dan emosi apa yang bikin orang klik. Lalu bikin 5 pasang judul + ide thumbnail baru yang bikin penasaran, gampang diklik, tapi tetap jujur sama isi video. Pakai pemicu kayak kaget, takut ketinggalan, atau pengen.
+
+LANGKAH 4. KALENDER KONTEN 30 HARI
+Susun kalender konten 30 hari buat channel YouTube tanpa wajah di [niche]. Isi tiap baris: ide video, judul, deskripsi singkat, dan tanggal upload (2 sampai 3 video seminggu). Bikin formatnya rapi dan bisa aku ulang tiap bulan.
+
+BONUS: POTONG JADI SHORTS
+Dari naskah ini, pilih 3 potongan yang bisa berdiri sendiri jadi YouTube Shorts di bawah 45 detik. Tiap potongan: kalimat pembuka baru, bagian naskah yang dipakai, dan teks layar 1 baris.
+
+CHECKLIST SEBELUM UPLOAD
+[ ] 10 detik pertama langsung masuk ke masalah, nggak pake intro panjang
+[ ] Suara (voice over AI atau rekaman sendiri) jelas dan nggak ada musik yang nutupin
+[ ] Visual ganti tiap beberapa detik (b-roll, teks, gambar) biar nggak monoton
+[ ] Judul dan thumbnail cocok sama isi, nggak clickbait bohong
+[ ] Deskripsi ada ringkasan + kata kunci utama di 2 baris pertama
+[ ] Cek aturan YouTube soal konten AI: video yang realistis dan dibuat/diubah AI wajib ditandai lewat opsi "altered or synthetic content" saat upload
+[ ] Upload di jadwal yang sama tiap minggu
+
+Pertanyaan? Bales DM ini aja.
