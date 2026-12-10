@@ -1,0 +1,16 @@
+5 PROMPT LATIHAN NGOBROL PAKAI AI SUARA
+dari @adrianthe.ai
+(Fitur dicek ke blog resmi Google 10/12/2026. Ketersediaan beda per akun, negara, dan perangkat.)
+
+Cara pakai: buka aplikasi Gemini, mulai mode Live (suara), lalu ucapkan prompt di bawah. Ganti isi [kurung siku].
+
+1. Wawancara kerja: "Kamu HRD. Wawancarai aku buat posisi [posisi] di [jenis perusahaan]. Satu pertanyaan per giliran. Habis aku jawab, kasih komentar singkat soal isi dan cara ngomongku."
+2. Bahasa asing: "Ngobrol sama aku pakai bahasa [bahasa] level pemula. Kalimat pendek. Di akhir tiap giliran, koreksi kesalahanku dan kasih versi yang benar."
+3. Presentasi: "Aku mau presentasi [topik] selama 3 menit. Dengerin sampai selesai, lalu bilang bagian mana yang bertele-tele, mana yang kurang jelas, dan 1 kalimat pembuka yang lebih kuat."
+4. Negosiasi: "Kamu klien yang minta diskon buat [jasa/produk]. Tawar aku 3 kali dengan alasan yang beda. Setelah itu nilai cara aku menjawab."
+5. Rangkum ide: "Aku mau ngoceh soal [topik] tanpa diatur. Dengerin dulu, jangan potong. Setelah aku bilang selesai, rangkum jadi 5 poin dan kasih 3 pertanyaan yang belum aku jawab."
+
+LIVE TRANSLATE
+Google Translate (Android/iOS) > mode Live Translate > pasang headphone. Di Google Meet cuma buat pelanggan Google AI atau Workspace yang memenuhi syarat.
+
+CATATAN: terjemahan dan jawaban AI bisa meleset. Jangan dipakai buat kontrak atau urusan penting tanpa dicek manusia.
