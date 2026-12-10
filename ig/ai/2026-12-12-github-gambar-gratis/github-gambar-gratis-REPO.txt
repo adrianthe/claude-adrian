@@ -1,0 +1,23 @@
+7 PROYEK GRATIS PEMBUAT GAMBAR AI DI GITHUB
+dari @adrianthe.ai
+(Info dicek ke repo resmi GitHub 10/12/2026. Lisensi dan status bisa berubah, cek README tiap repo sebelum dipakai.)
+
+1. ComfyUI (antarmuka node, fleksibel, GPL-3.0): https://github.com/Comfy-Org/ComfyUI
+2. InvokeAI (kanvas berlapis + workflow, Apache-2.0, FLUX.2 min VRAM 8 GB, FLUX.1 10 GB): https://github.com/invoke-ai/InvokeAI
+3. Fooocus (paling gampang, min 4 GB VRAM Nvidia, berbasis SDXL, GPL-3.0, sekarang bug fix saja): https://github.com/lllyasviel/Fooocus
+4. AUTOMATIC1111 (web UI Stable Diffusion, AGPL-3.0, update terakhir Maret 2026): https://github.com/AUTOMATIC1111/stable-diffusion-webui
+5. SwarmUI (modular, MIT): https://github.com/mcmonkeyprojects/SwarmUI
+6. SD.Next (all-in-one gambar + video, Apache-2.0): https://github.com/vladmandic/sdnext
+7. SD WebUI Forge (turunan A1111, AGPL-3.0, update terakhir Juli 2025): https://github.com/lllyasviel/stable-diffusion-webui-forge
+
+CARA MILIH
+- Baru mulai, laptop biasa: Fooocus.
+- Mau kontrol penuh dan siap belajar: ComfyUI.
+- Mau kerja rapi dengan kanvas: InvokeAI.
+- Mau banyak tutorial komunitas: AUTOMATIC1111.
+- Mau lisensi paling longgar: SwarmUI (MIT).
+
+SEBELUM PASANG
+1. Baca bagian requirements di README (VRAM, RAM, sistem operasi). Banyak yang butuh GPU Nvidia.
+2. Unduh cuma dari link repo resmi di atas.
+3. Model gambar punya lisensi sendiri, cek sebelum dipakai buat jualan.
