@@ -1,0 +1,32 @@
+5 PROMPT BONUS + CHECKLIST PROFIL LINKEDIN
+dari @adrianthe.ai
+
+Cara pakai: simpan profil LinkedIn kamu jadi PDF (desktop: Me > profil > More > Save to PDF), hapus nomor HP dan email, upload ke Claude, lalu tempel prompt di bawah. Ganti [isian] sesuai kebutuhan. Hasil tiap orang beda, cek lagi sebelum dipakai.
+
+PROMPT BONUS
+1. Bagian About
+"Tulis ulang bagian About di profilku jadi 3 versi (pendek, sedang, cerita). Pakai suara orang pertama, jangan tambah klaim yang nggak ada di profilku."
+
+2. Pengalaman jadi hasil
+"Ubah tiap poin pengalaman kerjaku jadi kalimat yang menekankan hasil. Kalau angka nggak ada di profilku, kasih tanda [ISI ANGKA] biar kuisi sendiri, jangan karang angkanya."
+
+3. Pertanyaan wawancara
+"Berdasarkan profilku, tebak 8 pertanyaan wawancara untuk posisi [POSISI]. Tiap pertanyaan beri kerangka jawaban yang bertumpu pada pengalamanku."
+
+4. Pesan ke recruiter
+"Tulis 3 pesan singkat (maks 600 karakter) untuk menghubungi recruiter posisi [POSISI], berdasarkan profilku. Nadanya sopan dan langsung ke poin."
+
+5. Rencana 30 hari
+"Dari celah profilku ke posisi [POSISI], susun rencana 30 hari: 4 minggu, tiap minggu 2 tugas kecil yang bisa dikerjakan 30 menit per hari."
+
+CHECKLIST PROFIL
+[ ] Foto jelas, wajah kelihatan
+[ ] Headline berisi peran + keahlian utama, bukan cuma jabatan
+[ ] About menjawab: kamu bantu siapa, dengan apa
+[ ] Tiap pengalaman punya hasil, bukan cuma daftar tugas
+[ ] Skills berisi kata kunci yang muncul di lowongan incaran
+[ ] Lokasi dan bidang sudah benar
+[ ] Nomor HP dan email nggak terbuka ke publik kalau nggak perlu
+[ ] Tidak ada klaim yang nggak bisa kamu buktikan
+
+Fitur Save to PDF: linkedin.com/help/linkedin/answer/a541960
