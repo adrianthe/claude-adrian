@@ -1,0 +1,36 @@
+5 KELAS AI GRATIS DARI KAMPUS TOP DUNIA
+dari @adrianthe.ai (dicek ke situs resminya, 11/12/2026)
+
+1. Elements of AI (University of Helsinki + MinnaLearn)
+   https://www.elementsofai.com/
+   Gratis, sesuai kecepatan sendiri, tanpa matematika/pemrograman rumit. Bahasa Inggris.
+
+2. MIT 6.S191 Introduction to Deep Learning
+   http://introtodeeplearning.com/
+   Semua materi dibuka gratis. 10 kuliah + 3 lab. Butuh aljabar linear dan kalkulus dasar. Edisi 2027 video/slide masih menyusul, cek edisi sebelumnya.
+
+3. Harvard CS50 AI dengan Python
+   https://cs50.harvard.edu/ai/
+   Gratis lewat OpenCourseWare, 7 minggu. Syarat: CS50x atau sekitar 1 tahun Python. Sertifikat verified lewat edX terpisah (cek harganya di sana).
+
+4. MIT 6.034 Artificial Intelligence (Fall 2010)
+   https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/
+   Video kuliah, tugas pemrograman, ujian, bacaan. Lisensi CC BY-NC-SA 4.0. Edisi lama, bagus buat fondasi konsep.
+
+5. Stanford CS224N NLP with Deep Learning
+   https://web.stanford.edu/class/cs224n/
+   Slide 2026 publik. Video lengkap gratis ada di YouTube edisi Spring 2024. Paling berat: Python, PyTorch, kalkulus, aljabar linear, probabilitas.
+
+JADWAL BELAJAR 7 HARI (30-60 menit per hari)
+Hari 1: Elements of AI, bab 1. Catat 3 istilah baru.
+Hari 2: Lanjut Elements of AI, selesaikan 1-2 bab.
+Hari 3: Tonton kuliah pertama MIT 6.S191.
+Hari 4: Kuliah kedua MIT 6.S191, coba lab pertama kalau sudah siap.
+Hari 5: Minggu pertama CS50 AI, tonton kuliahnya.
+Hari 6: Kerjakan soal latihan pertama CS50 AI (butuh Python).
+Hari 7: Tulis apa yang paling nyantol. Pilih 1 kelas buat dilanjutkan 3 minggu ke depan.
+
+BONUS: tanya Claude/ChatGPT biar ngejelasin materi yang bikin bingung:
+"Aku lagi belajar [NAMA KELAS] bagian [TOPIK]. Jelasin pakai analogi sehari-hari, lalu kasih 3 soal latihan beserta jawabannya."
+
+Catatan: status gratis, edisi, dan sertifikat bisa berubah. Cek situs resminya sebelum daftar.
