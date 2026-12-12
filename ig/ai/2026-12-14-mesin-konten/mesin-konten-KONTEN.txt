@@ -1,0 +1,36 @@
+7 PROMPT MESIN KONTEN + TEMPLATE KALENDER 30 HARI
+dari @adrianthe.ai
+
+Cara pakai: tempel ke ChatGPT atau Claude, ganti [NICHE] dan [TOPIK] sesuai kebutuhan. Hasil tiap orang beda, baca dan sesuaikan sebelum tayang.
+
+1. Ahli Strategi Konten
+"Bertindaklah sebagai ahli strategi konten. Pelajari niche [NICHE], lalu susun strategi 30 hari: topik yang berpotensi ramai, hook, format, dan jadwal posting."
+
+2. Ide Konten Viral
+"Buat 50 ide konten untuk niche [NICHE]. Fokus ke topik yang lagi dicari, masalah audiens, hook yang bikin penasaran, dan hal yang enak dibagikan."
+
+3. Pembuat Skrip Reels
+"Tulis 10 skrip Reels untuk [NICHE]. Tiap skrip wajib punya hook 3 detik pertama, isi yang padat, pemecah pola, dan ajakan bertindak yang jelas."
+
+4. Mesin Carousel
+"Ubah [TOPIK] jadi carousel 10 slide. Tulis hook yang kuat, poin yang gampang dipahami, contoh nyata, dan penutup yang bikin orang mau menyimpan."
+
+5. Ahli Daur Ulang Konten
+"Ubah konten ini [TEMPEL KONTEN] jadi 5 Reels, 3 carousel, 5 tweet, dan 2 post LinkedIn. Sesuaikan gaya bahasanya untuk tiap platform."
+
+6. Pembuat Caption dan Hashtag
+"Tulis 5 caption untuk [TOPIK]. Mulai dengan kalimat yang bikin penasaran, gaya ngobrol, kata kunci yang relevan, ajakan yang jelas, dan 5 hashtag sesuai niche."
+
+7. Sistem Konten 30 Hari
+"Susun sistem produksi konten 30 hari untuk [NICHE]: topik harian, hook, skrip, caption, ajakan, dan kalender mingguan. Rapikan sampai siap tayang dengan edit minimal."
+
+TEMPLATE KALENDER 30 HARI (isi sendiri atau minta AI mengisinya)
+Minggu 1: Kenalan. Hari 1-7: 1 konten per hari, topik dasar niche dan masalah umum audiens.
+Minggu 2: Edukasi. Hari 8-14: tips, langkah, dan kesalahan umum. Simpan 2 konten untuk didaur ulang.
+Minggu 3: Bukti. Hari 15-21: contoh nyata, sebelum-sesudah, jawaban dari pertanyaan yang masuk.
+Minggu 4: Ajakan. Hari 22-30: ulang konten yang paling banyak disimpan, tambah ajakan yang jelas.
+
+Format tiap hari: Tanggal | Topik | Hook | Format (Reels/Carousel/Teks) | Caption | Status
+Tiap Minggu: lihat konten mana yang paling banyak disimpan atau dibagikan, bikin versi lain dari topik itu.
+
+Tips: jangan klaim hasil yang belum kamu buktikan, dan selalu sesuaikan dengan gayamu sendiri.
