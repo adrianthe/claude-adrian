@@ -1,0 +1,44 @@
+16 ALAT AI BUAT BIKIN SKRIP, VIDEO, DAN SUARA
+dari @adrianthe.ai
+
+1. Skrip dan ide
+- ChatGPT https://chatgpt.com
+- Claude https://claude.ai
+Prompt: "Aku bikin video [topik] buat [penonton], durasi [detik]. Tulis 3 versi hook dan outline 5 poin, bahasa santai."
+
+2. Riset ide dan niche
+- Perplexity https://www.perplexity.ai
+- Gemini https://gemini.google.com
+Prompt: "Kasih 10 sudut konten untuk niche [niche] yang jarang dibahas, sebut sumbernya."
+
+3. Gambar dan thumbnail
+- Midjourney https://www.midjourney.com
+- Ideogram https://ideogram.ai
+Prompt: "Thumbnail [topik], satu objek utama, latar kontras tinggi, ruang kosong untuk judul."
+
+4. Desain dan presentasi
+- Canva https://www.canva.com
+- Gamma https://gamma.app
+Prompt: "Buat presentasi 8 slide tentang [topik] untuk [audiens], 1 pesan per slide."
+
+5. Teks jadi video
+- Runway https://runway.com
+- Kling https://kling.ai
+Prompt: "Adegan: [subjek] sedang [aksi] di [tempat], kamera bergerak pelan, cahaya hangat, 5 detik."
+
+6. Edit video
+- CapCut https://www.capcut.com
+- Descript https://www.descript.com
+Tips: pakai caption otomatis, lalu rapikan manual.
+
+7. Suara dan voiceover
+- ElevenLabs https://elevenlabs.io
+- Murf https://murf.ai
+Prompt naskah: "Ubah naskah ini jadi kalimat pendek yang enak dibaca keras, tanpa istilah rumit."
+
+8. Klip pendek dan caption
+- OpusClip https://www.opus.pro
+- Submagic https://www.submagic.co
+Tips: potong dari video panjang, ambil 3 klip dengan hook paling kuat.
+
+Catatan: fitur dan paket tiap alat bisa berubah. Cek situs resminya sebelum bayar.
