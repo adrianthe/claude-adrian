@@ -1,0 +1,19 @@
+9 KERJAAN AI YANG ADA VERSI GRATISNYA
+dari @adrianthe.ai
+(Dicek ke halaman resmi 9-12/12/2026. Batas pemakaian bisa berubah, cek lagi sebelum diandalkan.)
+
+1. Tanya jawab harian: ChatGPT Free, chat teks tanpa batas dengan pagar anti-penyalahgunaan, upload file dibatasi. https://chatgpt.com/pricing
+2. Riset mendalam: Gemini dengan Akun Google, ada Deep Research. https://gemini.google/subscriptions/
+3. Bikin gambar: Gemini dengan Akun Google, ada image creation. https://gemini.google/subscriptions/
+4. Ngobrol sama PDF: NotebookLM, 100 notebook, 50 sumber per notebook. https://support.google.com/notebooklm/answer/16213268
+5. Cek tata bahasa: LanguageTool, 2.000 karakter per kolom, parafrase AI 3 per hari. https://languagetool.org/premium
+   Pilihan lain: Grammarly Free, ejaan dan tata bahasa, 100 prompt AI per bulan. https://www.grammarly.com/plans
+6. Bongkar draf tulisan: Claude Free, pemakaian terbatas. https://claude.com/pricing
+7. Coba model Gemini: Google AI Studio gratis dipakai; Gemini API punya Free tier untuk model tertentu, model gambar tidak termasuk. https://aistudio.google.com/docs/pricing
+8. Tes banyak model: OpenRouter, model berakhiran :free, 20 request per menit dan 50 per hari (1.000 per hari kalau sudah beli minimal 10 kredit). https://openrouter.ai/docs/api-reference/limits
+9. Daftar pustaka: Zotero, gratis (bukan AI). https://www.zotero.org/
+
+TIPS HEMAT
+- Satu tugas, satu alat. Jangan buka semuanya sekaligus.
+- Naskah panjang? Potong per bagian biar nggak mentok batas.
+- Gratis itu buat nyoba dan kerja ringan. Kalau sering mentok batas, baru pertimbangkan berbayar.
