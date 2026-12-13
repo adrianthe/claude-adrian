@@ -1,0 +1,32 @@
+7 PROMPT RAPIIN RUANGAN + CHECKLIST BUDGET
+dari @adrianthe.ai
+
+Cara pakai: unggah foto ruanganmu ke ChatGPT, tempel prompt, ganti [BUDGET], [GAYA], [UKURAN]. Hasilnya saran, bukan pengganti desainer profesional. Hasil tiap orang beda.
+
+1. Rencana ubah total
+"Aku unggah foto ruanganku. Bertindaklah seperti konsultan penataan ruang. Nilai tata letak, furnitur, cahaya, warna, dinding, lantai, dan ruang kosongnya. Lalu susun rencana perubahan: apa yang dibuang, dipindah, dicat, ditambah. Budget [BUDGET], gaya [GAYA]."
+
+2. Tampil lebih mahal
+"Lihat foto ruanganku. Cari perubahan paling murah yang efek tampilannya paling besar. Kasih saran spesifik soal lampu, tirai, warna, hiasan dinding, seprai, karpet, dan tanaman sesuai yang kelihatan di foto."
+
+3. Renovasi sesuai budget
+"Aku unggah foto ruanganku, budget maksimal [BUDGET]. Susun perubahan dengan dampak visual terbesar. Bagi jadi tiga: wajib, berdampak tinggi, opsional. Sebut apa yang dipertahankan, dibuang, diperbaiki, atau dibeli."
+
+4. Warna dan lampu
+"Analisis foto ruanganku: ukuran, cahaya alami, furnitur, lantai, warna dinding. Rekomendasikan warna dinding, jenis lampu, posisi tirai, dan warna aksen supaya ruangan terasa nyaman dan rapi."
+
+5. Susun ulang perabot
+"Dari foto ruanganku, usulkan 3 pilihan tata letak perabot tanpa beli barang baru. Jelaskan tiap pilihan: jalur jalan, titik fokus, dan kekurangannya."
+
+6. Ruang kecil
+"Ini foto ruangan sempitku, ukurannya sekitar [UKURAN]. Kasih ide supaya terasa lebih lega: penyimpanan, cermin, warna, dan posisi furnitur. Urutkan dari yang paling murah."
+
+7. Cek seluruh rumah
+"Aku unggah foto beberapa area rumahku. Nilai semuanya bersamaan, bukan per ruangan. Cari warna, gaya, dan cahaya yang tidak nyambung. Buat konsep yang kompak dan urutkan apa yang diubah duluan."
+
+CHECKLIST BUDGET RUANGAN
+- Tulis budget total dan batas per kategori (cat, lampu, tekstil, dekor, perabot).
+- Urutkan: wajib, berdampak tinggi, opsional.
+- Beli yang murah dan berdampak dulu (lampu, tirai, seprai).
+- Foto ruangan dari 2 sudut sebelum dan sesudah.
+- Sisakan 10 persen cadangan.
