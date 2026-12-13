@@ -1,0 +1,43 @@
+6 PROMPT SKRIPSI + TEMPLATE OUTLINE
+dari @adrianthe.ai
+
+Catatan: AI bantu nyusun, kamu yang nulis dan cek sumbernya. Cek aturan kampusmu soal pakai AI. Ganti [TOPIK] dengan topik skripsimu.
+
+1. STRATEGI RISET
+Bertindaklah sebagai peneliti akademik berpengalaman. Analisis topik skripsiku: [TOPIK]. Cari celah riset, rumuskan pertanyaan penelitian, tentukan tujuan, lalu susun rencana riset yang jelas.
+Hasil: Topik yang kabur jadi arah yang jelas.
+
+2. TINJAUAN PUSTAKA
+Bantu aku menyusun tinjauan pustaka tentang [TOPIK]. Bandingkan temuan penelitian yang ada, tunjukkan pendapat yang bertentangan, dan sebut celah yang belum diteliti. Kasih tahu bacaan apa yang perlu aku cari dan cek sendiri.
+Hasil: Tahu harus baca apa, bukan nebak.
+
+3. METODOLOGI
+Sarankan desain penelitian, cara kumpul data, teknik sampling, dan metode analisis yang cocok untuk studiku. Jelaskan alasannya, keterbatasannya, dan pertimbangan etiknya.
+Hasil: Metodenya punya alasan, siap dibela pas sidang.
+
+4. KERANGKA BAB
+Buat outline skripsi yang detail dan bantu aku nyusun tiap bab sesuai panduan kampusku. Pakai bahasa akademik, alur logis, dan argumen yang didukung bukti. Aku yang menulis isinya, kamu yang mengarahkan.
+Hasil: Bab kosong jadi punya poin yang harus diisi.
+
+5. ANALISIS KRITIS
+Nilai argumenku seperti dosen pembimbing yang galak. Tunjukkan penalaran yang lemah, bukti yang kurang, kelemahan metode, dan bagian yang tidak konsisten. Beri saran perbaikan yang spesifik.
+Hasil: Ketahuan lemahnya sebelum dosen yang bilang.
+
+6. REVIEW AKHIR
+Periksa naskah skripsiku soal kejelasan, struktur, tata bahasa, sitasi, format, dan konsistensi. Tandai sumber yang tidak bisa diverifikasi, klaim tanpa dukungan, dan masalah yang belum selesai sebelum aku kumpulkan.
+Hasil: Cek terakhir sebelum dikumpulin.
+
+BONUS 1: PROMPT PEMBIMBING
+Bertindaklah sebagai dosen pembimbing. Aku akan kirim bab [NOMOR] skripsiku. Beri 5 pertanyaan sulit yang mungkin ditanyakan dosen penguji, lalu bantu aku menyiapkan jawabannya.
+
+BONUS 2: PROMPT SITASI
+Rapikan daftar pustakaku ke format [APA/Harvard/sesuai kampus]. Tandai entri yang datanya tidak lengkap dan jangan menambah sumber yang tidak kuberikan.
+
+TEMPLATE OUTLINE SKRIPSI (sesuaikan dengan panduan kampusmu)
+Bab 1 Pendahuluan: latar belakang, rumusan masalah, tujuan, manfaat, batasan
+Bab 2 Tinjauan Pustaka: teori utama, penelitian terdahulu, kerangka berpikir
+Bab 3 Metodologi: desain penelitian, populasi dan sampel, pengumpulan data, analisis data
+Bab 4 Hasil dan Pembahasan: temuan, interpretasi, keterkaitan dengan teori
+Bab 5 Penutup: kesimpulan, saran, keterbatasan
+
+Checklist sebelum kumpul: sumber sudah dicek manual, sitasi konsisten, format sesuai panduan kampus, naskah dibaca ulang sekali dari awal.
