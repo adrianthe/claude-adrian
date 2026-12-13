@@ -1,0 +1,45 @@
+5 PROMPT BELAJAR SQL + 20 SOAL LATIHAN BISNIS
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke ChatGPT (versi gratis juga bisa), jawab dan kerjakan latihannya satu per satu. Hasil belajar tiap orang beda.
+
+1. Belajar SQL dari nol
+"Bertindaklah sebagai instruktur SQL. Ajari aku SQL dari nol sampai mahir. Jelaskan tiap konsep pakai contoh sederhana, latihan, dan skenario database nyata. Beri satu pelajaran per giliran, lalu tes pemahamanku sebelum lanjut."
+
+2. Kuasai query SQL
+"Bertindaklah sebagai developer SQL senior. Ajari aku SELECT, WHERE, JOIN, GROUP BY, HAVING, subquery, dan window function. Beri soal bisnis nyata dengan tingkat kesulitan naik pelan-pelan. Jelaskan salahku dan tunjukkan cara yang lebih baik."
+
+3. Latihan pakai data nyata
+"Bertindaklah sebagai analis data profesional. Buat database bisnis fiktif lengkap dengan tabel dan datanya. Beri 20 soal SQL soal penjualan, pelanggan, omzet, dan kinerja karyawan. Nilai query-ku dan jelaskan cara memperbaikinya."
+
+4. Belajar analisis data
+"Ajari aku analisis data dari pemula sampai lanjut. Cakup Excel, SQL, Python, statistik, pembersihan data, visualisasi, dan business intelligence. Pakai penjelasan sederhana, contoh praktis, dan tugas yang bisa langsung kukerjakan."
+
+5. Bikin portofolio analis
+"Bertindaklah sebagai analis data senior dan mentor karier. Pandu aku membuat 3 proyek analisis data memakai SQL, Excel, dan Python. Ajari cara membersihkan data, menemukan insight, membuat dashboard, dan mempresentasikannya dengan rapi."
+
+20 SOAL LATIHAN BISNIS
+Minta ChatGPT membuat tabel contoh (pelanggan, pesanan, produk, karyawan), lalu kerjakan soal ini dengan query SQL:
+
+1. Tampilkan 10 pelanggan dengan total belanja terbesar.
+2. Hitung total omzet per bulan.
+3. Cari produk yang belum pernah terjual sama sekali.
+4. Tampilkan jumlah pesanan per kota pelanggan.
+5. Cari pelanggan yang belanja lebih dari sekali dalam satu bulan.
+6. Hitung rata-rata nilai pesanan per pelanggan.
+7. Tampilkan 5 produk terlaris berdasarkan jumlah unit.
+8. Cari pesanan yang nilainya di atas rata-rata semua pesanan.
+9. Gabungkan tabel pesanan dan pelanggan, tampilkan nama pelanggan beserta tanggal pesanan terakhir.
+10. Hitung omzet per kategori produk dan urutkan dari yang terbesar.
+11. Cari pelanggan yang terdaftar tapi belum pernah memesan.
+12. Hitung jumlah pelanggan baru per bulan.
+13. Tampilkan karyawan dengan total penjualan tertinggi di tiap bulan (window function).
+14. Hitung pertumbuhan omzet bulan ini dibanding bulan lalu.
+15. Cari produk yang stoknya di bawah batas minimal.
+16. Kelompokkan pelanggan jadi tiga lapis (besar, sedang, kecil) berdasarkan total belanja.
+17. Hitung berapa persen pesanan yang dibatalkan per bulan.
+18. Cari hari dalam seminggu dengan penjualan paling ramai.
+19. Hitung total belanja kumulatif tiap pelanggan dari pesanan pertama (window function).
+20. Buat laporan ringkas: omzet, jumlah pesanan, rata-rata nilai pesanan, dan pelanggan unik per bulan.
+
+Setelah query jalan, minta ChatGPT menilai dan menjelaskan cara yang lebih rapi.
