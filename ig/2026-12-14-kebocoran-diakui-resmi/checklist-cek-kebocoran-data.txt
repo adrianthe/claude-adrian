@@ -1,0 +1,20 @@
+CHECKLIST SETELAH BRAND YANG LU PAKAI KEBOBOLAN
+
+[ ] Ada pesan ngaku dari brand yang kebobolan (Fore, Mekari, Toyota, dll)? Jangan klik link di dalamnya. Buka aplikasinya sendiri dari HP lu.
+[ ] Ada yang minta login ulang, verifikasi, atau klaim hadiah lewat link? Anggap penipuan sampai terbukti sebaliknya.
+[ ] OTP sama PIN cuma diketik di aplikasi resmi. CS beneran nggak minta itu lewat chat atau telepon.
+[ ] Password akun yang kebobolan sama kayak password email atau akun lain? Ganti semuanya sekarang, satu password satu akun.
+[ ] Nyalain verifikasi dua langkah WhatsApp: Setelan > Akun > Verifikasi dua langkah, pasang PIN 6 digit + email pemulihan.
+[ ] Ngetik PIN atau OTP di tempat rame: tutup layar, atau pakai pelindung layar anti intip.
+
+Cara cek pesan palsu:
+- Nama pengirim dikenal tapi nomornya nomor pribadi biasa? Curiga.
+- Pesan nyebut nama lengkap atau tanggal lahir lu supaya meyakinkan? Itu bukan bukti dia asli, datanya bisa dari kebocoran.
+- Ada tekanan waktu ("diblokir hari ini", "hadiah hangus")? Tanda khas penipuan.
+- Bingung? Hubungi CS lewat nomor di aplikasi/situs resmi, bukan nomor dari pesan.
+
+Ngaku udah kena penipuan? Lapor ke bank/e-wallet lu secepatnya, lalu ke patroli siber atau aduannomor.id.
+
+Fakta kejadian (dicek 14/12/2026): Fore 28/10 (sekitar 5,7 juta akun), Mekari 25/11 (serangan siber, layanan dimatiin), Toyota Indonesia 5/12 (akses ilegal database internal, klaim data konsumen tidak kena). Sumber: Bisnis.com, Katadata, Suara.com.
+
+Backsound: tegang
