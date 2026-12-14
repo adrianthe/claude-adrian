@@ -1,0 +1,32 @@
+KUMPULAN PROMPT RENCANA REELS 7 HARI
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke ChatGPT (versi gratis juga bisa), ganti bagian [..] dengan data akunmu. Hasil tiap akun beda, ini bantu kamu punya rencana, bukan jaminan jangkauan.
+
+1. Cari 7 ide Reels
+"Bertindaklah sebagai ahli strategi Reels Instagram. Niche-ku [NICHE], audiensku [TARGET AUDIENS], pengikutku [JUMLAH], tujuanku [JANGKAUAN/FOLLOWER/PENJUALAN]. Beri 7 ide Reels realistis untuk 7 hari ke depan: masalah audiens, hook, format, dan kenapa cocok dengan niche-ku."
+
+2. Hook 3 detik pertama
+"Topik Reels-ku [TOPIK], audiensku [AUDIENS]. Tulis 20 kalimat pembuka untuk 3 detik pertama: rasa penasaran, kesalahan umum, kontras, opini tegas. Hindari clickbait menyesatkan. Urutkan 5 terbaik dan jelaskan alasannya."
+
+3. Naskah penahan scroll
+"Ubah ide [IDE] jadi naskah Reels 30 detik. Mulai dengan pembuka kuat, alur jelas, dan penutup yang bikin penasaran. Tulis per bagian lengkap dengan arahan visual, dan sebut alasan tiap bagian menahan penonton agar tidak scroll."
+
+4. Konten layak di-save
+"Ubah [TOPIK] jadi Reels yang orang mau simpan atau kirim ke temannya. Beri 5 konsep berdasarkan manfaat praktis, identitas, atau pemecahan masalah, lengkap dengan hook, struktur isi, ide visual, dan penutup alami. Jangan minta orang share secara paksa."
+
+5. Bedah Reels lama
+"Ini Reels, naskah, dan datanya: [KONTEN + ANGKA VIEWS, SAVE, KOMEN]. Tunjukkan bagian terkuat dan terlemah. Jelaskan mana yang pasti dari data dan mana yang cuma dugaan. Beri 3 perubahan prioritas, lalu tulis ulang versi barunya."
+
+6. Ikut tren tanpa ngejiplak
+"Tren yang lagi kupertimbangkan: [TREN]. Niche-ku [NICHE]. Jelaskan mekanisme di balik tren itu, lalu adaptasikan jadi 10 konsep orisinal dari pengalaman dan sudut pandangku. Tandai ide yang terasa dipaksakan atau terlalu pasaran."
+
+7. Kalender uji coba 7 hari
+"Buat rencana uji coba Reels 7 hari untuk [NICHE]. Tujuanku [TUJUAN], aku bisa posting [JUMLAH] Reels per hari. Tiap hari tulis hipotesis, topik, hook, format, dan angka yang harus dipantau. Variasikan tiap hari supaya ketahuan mana yang paling efektif."
+
+BONUS
+8. Ide dari komentar: "Ini 20 komentar dan pertanyaan dari audiensku: [TEMPEL]. Kelompokkan jadi tema, lalu ubah 5 tema teratas jadi ide Reels lengkap dengan hook."
+9. Caption + CTA: "Tulis 3 versi caption untuk Reels ini: [NASKAH]. Singkat, jelas, dan akhiri dengan ajakan komen yang natural, tanpa memaksa."
+10. Evaluasi mingguan: "Ini data Reels 7 hari terakhirku: [DATA]. Cari pola dari hook, topik, dan format. Susun 3 hal yang diulang dan 3 hal yang dihentikan minggu depan."
+
+Tips: jalankan rencananya 7 hari penuh, baru nilai. Satu video belum cukup buat menyimpulkan apa pun.
