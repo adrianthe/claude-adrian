@@ -1,0 +1,31 @@
+5 PROMPT BELAJAR BAHASA + 3 BONUS
+dari @adrianthe.ai
+
+Cara pakai: ganti [BAHASA] dengan bahasa yang mau kamu pelajari, tempel ke ChatGPT (versi gratis juga bisa). Hasil tiap orang beda.
+
+1. Jadi tutor pribadiku
+"Bertindaklah sebagai tutor [BAHASA] pribadiku. Anggap aku pemula total. Susun rencana belajar 30 hari yang mencakup kosakata, tata bahasa, pelafalan, mendengar, bicara, dan menulis. Ajari satu pelajaran per giliran."
+
+2. Belajar lewat obrolan harian
+"Bertindaklah sebagai penutur asli [BAHASA]. Ajak aku ngobrol level pemula soal situasi sehari-hari. Tanya satu pertanyaan per giliran, koreksi kesalahanku, dan jelaskan cara menjawab yang lebih natural."
+
+3. Bangun kosakata sehari-hari
+"Ajari aku 500 kata paling berguna dalam [BAHASA]. Kelompokkan per kategori, beri arti sederhana, panduan pelafalan, dan contoh kalimat praktis. Tes aku secara berkala."
+
+4. Kuasai tata bahasa tanpa bingung
+"Ajari aku tata bahasa [BAHASA] dari pemula sampai menengah. Jelaskan tiap konsep dengan bahasa Indonesia sederhana, beri contoh praktis, bandingkan kesalahan umum, dan beri latihan setelah tiap pelajaran."
+
+5. Mulai mikir dalam bahasa targetnya
+"Bantu aku mulai berpikir dalam [BAHASA], bukan menerjemahkan dari Indonesia. Beri latihan bicara harian, skenario kehidupan nyata, ungkapan berguna, dan latihan pelafalan. Naikkan tingkat kesulitan pelan-pelan sesuai kemajuanku."
+
+BONUS
+
+B1. Koreksi tulisanku
+"Bertindaklah sebagai guru [BAHASA]. Aku akan kirim paragraf pendek. Koreksi kesalahannya, jelaskan kenapa salah, dan tulis versi yang lebih natural."
+
+B2. Rencana belajar 15 menit
+"Aku cuma punya 15 menit per hari untuk belajar [BAHASA]. Susun jadwal 4 minggu dengan tugas harian yang singkat dan bisa dicek."
+
+B3. Siap percakapan nyata
+"Aku mau ke [NEGARA/SITUASI]. Ajari frasa penting untuk [KEBUTUHAN], lalu latihan dialog denganku satu per satu."
+
