@@ -1,0 +1,27 @@
+KUMPULAN PROMPT TULISAN NATURAL
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke ChatGPT (versi gratis juga bisa), ganti bagian [..] dengan teks kamu. Hasil tiap orang beda. Prompt ini bantu tulisan terdengar lebih alami, bukan jaminan lolos pengecekan apa pun.
+
+1. Manusiakan teks AI
+"Tulis ulang teks di bawah supaya terdengar alami, santai, dan seperti ditulis orang. Buang frasa kaku, kalimat berpola sama, dan kata klise ala AI. Makna tetap sama, bacanya enak. Teks: [tempel teks kamu]"
+
+2. Nulis kayak orang beneran
+"Bertindaklah sebagai penulis berpengalaman. Tulis ulang teksku dengan bahasa sehari-hari, panjang kalimat yang beragam, dan transisi yang mengalir. Hasilnya harus terdengar seperti orang cerdas yang menulis sendiri, bukan mesin."
+
+3. Buang nada AI
+"Analisis teks berikut dan tunjukkan frasa serta pola kalimat yang bikin terdengar buatan AI. Lalu tulis ulang pakai bahasa yang lebih sederhana tanpa mengubah pesan dan detail pentingnya. Teks: [tempel teks kamu]"
+
+4. Gaya ngobrol
+"Ubah tulisan ini jadi gaya ngobrol yang ramah dan enak diikuti. Pakai kata sehari-hari, hindari bahasa terlalu formal, klise, dan kata yang lebay. Jaga isinya tetap utuh. Tulisan: [tempel tulisan kamu]"
+
+5. Editor tulisan natural
+"Bertindaklah sebagai editor manusia yang berpengalaman. Rapikan alur, kejelasan, dan karakter tulisanku. Pertahankan suara dan maksudku, buang kata yang canggung dan pengulangan, tanpa menambah fakta yang nggak ada. Tulisan: [tempel tulisan kamu]"
+
+BONUS
+6. Contoh suara sendiri: "Ini 3 contoh tulisanku: [tempel]. Pelajari gaya, pilihan kata, dan panjang kalimatku. Lalu tulis [topik] dengan gaya yang sama."
+7. Cek akhir: "Baca draf ini sebagai pembaca awam. Tandai kalimat yang terasa kaku atau berulang, lalu beri versi perbaikannya."
+8. Buang kata klise: "Cari kata dan frasa yang terlalu sering dipakai AI di teks ini (misalnya 'di era digital ini', 'sangat penting untuk'), ganti dengan padanan yang lebih membumi."
+9. Tambah sentuhan pribadi: "Tandai 3 tempat di tulisan ini yang cocok diisi contoh atau pengalaman pribadiku, dan tanyakan dulu padaku sebelum menulis."
+
+Tips: selalu baca ulang dan ubah sedikit pakai kata-katamu sendiri. Itu yang bikin tulisan benar-benar terasa punyamu.
