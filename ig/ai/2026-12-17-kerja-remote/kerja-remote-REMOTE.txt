@@ -1,0 +1,24 @@
+KUMPULAN PROMPT KERJA REMOTE
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke ChatGPT (versi gratis juga bisa), ganti bagian [..] dengan datamu. Hasil tiap orang beda, ini bantu kamu punya arah dan persiapan, bukan jaminan diterima. Cek sendiri tiap lowongan dan tautan lamarannya sebelum melamar.
+
+1. Cari lowongan remote yang cocok
+"Bertindaklah sebagai peneliti lowongan kerja remote. Skillku [SKILL], pengalamanku [PENGALAMAN], bidang yang kuminati [BIDANG]. Cari jenis posisi remote yang cocok, perusahaan yang layak dicek, skill yang diminta, dan kisaran gaji. Utamakan yang menerima pelamar dari [NEGARA KAMU]."
+
+2. Rapikan CV biar lolos seleksi awal
+"Bertindaklah sebagai rekruter senior. Ini CV-ku: [TEMPEL CV] dan deskripsi lowongannya: [TEMPEL LOWONGAN]. Tulis ulang CV agar menonjolkan pencapaian yang relevan, hasil terukur, dan kata kunci ATS. Jangan tambah klaim yang tidak benar, tandai bagian yang masih kurang."
+
+3. Bandingkan jalur karier remote
+"Bertindaklah sebagai konsultan karier kerja remote. Skillku [SKILL], pengalamanku [PENGALAMAN], target penghasilanku [TARGET PER BULAN]. Beri 5 jalur karier remote yang realistis. Bandingkan peluang penghasilan, permintaan, hambatan masuk, skill yang kurang, dan waktu menuju siap melamar. Rekomendasikan satu."
+
+4. Latihan interview remote
+"Bertindaklah sebagai manajer perekrutan. Siapkan aku untuk interview posisi [POSISI] di [PERUSAHAAN]. Buat 15 pertanyaan yang mungkin muncul, jelaskan jawaban yang kuat, lalu pakai pengalamanku [PENGALAMAN] untuk menyusun jawabannya. Setelah itu simulasi interview, satu pertanyaan per giliran."
+
+5. Susun rencana lamaran 30 hari
+"Bertindaklah sebagai pelatih karier. Target posisiku [POSISI], kualifikasiku [KUALIFIKASI], waktu luangku [JAM PER HARI]. Susun rencana 30 hari: tugas harian, skill yang diasah, proyek portofolio, pesan networking, jadwal melamar, dan follow-up. Beri target mingguan yang terukur."
+
+BONUS
+6. Pesan ke rekruter: "Tulis 3 versi pesan singkat LinkedIn ke rekruter untuk posisi [POSISI] di [PERUSAHAAN]. Sopan, spesifik, maksimal 80 kata, sebut 1 pencapaianku yang relevan: [PENCAPAIAN]. Jangan terdengar memohon."
+7. Portofolio mini: "Aku mau melamar sebagai [POSISI] tapi belum punya portofolio. Usulkan 3 proyek kecil yang bisa kuselesaikan dalam 7 hari, lengkap dengan langkah, hasil yang ditunjukkan, dan cara menyajikannya di CV."
+8. Cek lowongan mencurigakan: "Ini teks lowongan yang kutemukan: [TEMPEL]. Tandai tanda bahaya penipuan atau hal yang janggal, dan daftar pertanyaan yang harus kuajukan sebelum mengirim data pribadi."
