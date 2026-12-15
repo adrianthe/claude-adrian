@@ -1,0 +1,30 @@
+KUMPULAN PROMPT CV UNTUK CARI PELUANG
+dari @adrianthe.ai
+
+Cara pakai: upload CV (PDF atau DOCX) ke ChatGPT, lalu tempel satu prompt. Versi gratis bisa upload file dengan batas harian. Hasil tiap orang beda. SELALU cek tenggat dan syarat di situs resmi sebelum daftar, dan hapus data sensitif (NIK, alamat lengkap) dari CV sebelum upload.
+
+1. Bedah profil
+"Aku upload CV-ku. Baca semuanya, lalu rangkum latar belakang, keahlian, dan pengalaman terkuatku. Sebutkan 5 jenis peluang (beasiswa, hibah, kerja, magang, fellowship) yang paling cocok dan alasannya."
+
+2. Cari beasiswa
+"Berdasarkan CV-ku, cari beasiswa dalam dan luar negeri yang relevan. Sertakan syarat, tenggat pendaftaran, jenjang, dan sumber resmi pendaftarannya. Urutkan dari yang paling cocok."
+
+3. Cari hibah dan dana
+"Analisis latar belakangku dan cari hibah, fellowship, atau program pendanaan yang mungkin relevan. Sertakan syarat kelayakan, tenggat, besaran dana, dan sumber pendaftaran resmi."
+
+4. Peluang yang jarang diiklankan
+"Dari CV-ku, sarankan situs lowongan, database beasiswa, direktori hibah, dan organisasi tempat orang dengan latar belakangku bisa menemukan peluang yang jarang dipromosikan."
+
+5. Cocokin CV dengan lowongan
+"Bertindaklah sebagai rekruter yang memakai sistem ATS. Bandingkan CV-ku dengan deskripsi lowongan ini: [TEMPEL LOWONGAN]. Tunjukkan kata kunci dan skill yang kurang, lalu cara memperbaiki CV tanpa menambah hal yang tidak benar."
+
+6. Rencana lamaran 30 hari
+"Buat strategi melamar 30 hari berdasarkan CV-ku. Tiap minggu tentukan jenis kerja, beasiswa, hibah, dan fellowship yang dituju, serta berapa lamaran yang realistis dikirim."
+
+7. Peluang yang masih buka
+"Cari di web peluang kerja, beasiswa, hibah, dan fellowship yang cocok dengan CV-ku. Hanya masukkan yang tenggatnya belum lewat, dan sertakan link resmi pendaftaran tiap peluang."
+
+BONUS
+8. Surat motivasi: "Tulis draf surat motivasi untuk beasiswa [NAMA BEASISWA] berdasarkan CV-ku. Pakai pengalaman nyata dari CV saja, jangan menambah cerita yang tidak ada. Maksimal 400 kata."
+9. Perbaiki ringkasan CV: "Tulis ulang bagian ringkasan profil di CV-ku jadi 3 kalimat yang jelas dan jujur, sesuai posisi [POSISI]."
+10. Persiapan wawancara: "Berdasarkan CV-ku dan peluang [NAMA], buat 10 pertanyaan wawancara yang mungkin keluar beserta kerangka jawabanku dari pengalaman di CV."
