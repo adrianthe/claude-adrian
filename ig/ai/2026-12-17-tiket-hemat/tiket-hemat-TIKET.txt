@@ -1,0 +1,31 @@
+5 PROMPT HEMAT TIKET PESAWAT
+dari @adrianthe.ai
+
+Cara pakai: ganti isian [dalam kurung siku], tempel ke ChatGPT. Harga dan jadwal selalu cek ulang di situs maskapai atau agen resmi sebelum bayar. Hasil tiap orang beda.
+
+1. BANDINGKAN TIKET TERMURAH
+Bertindaklah sebagai pemburu tiket pesawat murah. Aku mau terbang dari [KOTA ASAL] ke [KOTA TUJUAN] pada [TANGGAL]. Bandingkan jenis maskapai, durasi, transit, bagasi, dan total biaya. Susun 5 opsi dan sebut mana yang paling masuk akal buatku.
+
+2. GESER TANGGAL, CEK SELISIHNYA
+Bertindaklah sebagai analis harga tiket. Aku mau terbang [KOTA ASAL] ke [KOTA TUJUAN] sekitar [TANGGAL]. Susun tabel kombinasi berangkat dan pulang dari 3 hari sebelum sampai 3 hari sesudahnya, dan beri tahu hari mana yang biasanya lebih longgar. Aku cek harganya sendiri di situs maskapai.
+
+3. CARI RUTE DAN BANDARA ALTERNATIF
+Bertindaklah sebagai travel hacker yang hati-hati. Dari [KOTA ASAL] ke [KOTA TUJUAN], cari bandara terdekat lain dan rute dengan transit. Bandingkan dengan penerbangan langsung, jelaskan risiko telat sambung dan biaya ekstra transportasinya.
+
+4. TENTUKAN KAPAN SEBAIKNYA BELI
+Bertindaklah sebagai peneliti harga tiket pesawat. Aku mau terbang [KOTA ASAL] ke [KOTA TUJUAN] pada [TANGGAL]. Jelaskan pola umum kapan orang biasanya beli, apa yang bikin harga naik, dan buat rencana pantau harga mingguan. Ingatkan aku untuk cek harga terbaru di situs resmi.
+
+5. SUSUN STRATEGI BELI LENGKAP
+Bertindaklah sebagai asisten perjalanan pribadi. Budgetku [BUDGET], dari [KOTA ASAL] ke [KOTA TUJUAN] sekitar [TANGGAL]. Susun langkah beli yang jelas: tanggal fleksibel, bandara alternatif, bagasi, promo resmi, dan batas harga yang mau kuterima. Beri checklist sebelum bayar.
+
+BONUS 1. HITUNG BIAYA TERSEMBUNYI
+Bertindaklah sebagai penasihat perjalanan. Aku menimbang dua tiket: [TIKET A: harga, bagasi, transit] dan [TIKET B: harga, bagasi, transit]. Hitung total biaya sebenarnya termasuk bagasi, makan, transportasi ke bandara, dan waktu tunggu. Mana yang lebih hemat secara keseluruhan?
+
+BONUS 2. CHECKLIST SEBELUM BAYAR
+Bertindaklah sebagai petugas pemeriksa pemesanan. Buat checklist 10 poin yang harus kucek sebelum bayar tiket pesawat: nama sesuai identitas, tanggal, bandara, bagasi, kebijakan ubah jadwal dan refund, biaya tambahan, dan keamanan situs pembayaran.
+
+BONUS 3. ITINERARI SINGKAT TIBA DI KOTA TUJUAN
+Bertindaklah sebagai pemandu perjalanan hemat. Aku tiba di [KOTA TUJUAN] pada [JAM] untuk [JUMLAH] hari dengan budget [BUDGET]. Susun rencana dari bandara ke penginapan, transportasi termurah yang aman, dan kegiatan hari pertama.
+
+Simpan, dan kirim ke temen yang lagi cari tiket.
+- @adrianthe.ai
