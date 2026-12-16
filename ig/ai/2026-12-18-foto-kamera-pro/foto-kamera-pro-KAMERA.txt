@@ -1,0 +1,28 @@
+5 PROMPT EDIT FOTO KAYAK KAMERA PROFESIONAL
+dari @adrianthe.ai
+
+Cara pakai: unggah fotomu ke ChatGPT, tempel satu prompt, ganti isian [dalam kurung siku]. Tulis juga apa yang tidak boleh berubah. Hasil tiap orang beda, cek dulu hasilnya sebelum diposting.
+
+1. EFEK KAMERA FULL FRAME
+Edit fotoku ini supaya terlihat diambil dengan kamera full frame dan lensa 85mm. Baca arah cahaya, keseimbangan warna, dan kedalaman bidang. Buat latar sedikit blur, cahaya di wajah merata, warna bersih. Jangan ubah wajah, tubuh, dan pakaian.
+
+2. RAPIKAN CAHAYA DAN BAYANGAN
+Bertindaklah sebagai editor foto profesional. Fotoku ada bagian yang terlalu gelap dan terlalu terang. Seimbangkan cahayanya, jaga detail, hindari overexposure. Ubah cuma cahaya dan bayangan, sisanya biarkan persis sama.
+
+3. BERSIHKAN LATAR BELAKANG
+Bertindaklah sebagai editor foto yang fokus ke latar. Hapus benda dan orang yang mengganggu di belakang subjek, isi area kosongnya secara natural. Subjek jangan diubah sama sekali.
+
+4. WARNA LEBIH NATURAL
+Bertindaklah sebagai spesialis koreksi warna. Baca nada warna, hijau, biru, dan kontras di fotoku. Rapikan supaya natural dan hidup. Setelah itu jelaskan apa saja yang kamu ubah.
+
+5. SIAPIN BUAT DIPOSTING
+Bertindaklah sebagai editor konten media sosial. Fotoku mau diposting di [PLATFORM]. Cek komposisi dan posisi subjek, luruskan garis, tajamkan sedikit, kurangi noise, lalu sarankan ukuran crop yang pas.
+
+BONUS 1. HAPUS SATU BENDA
+Hapus [BENDA] dari fotoku. Keep everything else exactly the same.
+
+BONUS 2. LATAR LEBIH LUAS
+Perluas latar fotoku ke samping supaya komposisinya lebih lega. Subjek jangan diubah.
+
+BONUS 3. KOREKSI FOTO PRODUK
+Bertindaklah sebagai fotografer produk. Rapikan cahaya, bersihkan latar jadi polos, dan jaga warna produk sesuai aslinya.
