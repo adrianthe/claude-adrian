@@ -1,0 +1,30 @@
+PROMPT EDIT VIDEO GEMINI
+dari @adrianthe.ai
+
+Catatan: fitur edit video Gemini (Gemini Omni) butuh paket Google AI, video 3-10 detik (sampai 15 detik untuk AI Ultra). Ketersediaan beda per negara. Sumber: support.google.com/gemini/answer/16126339
+
+1. HOOK 2 DETIK
+Edit videoku jadi reel pendek. Buat 2 detik pertama langsung menarik perhatian, potong bagian diam dan ragu-ragu, rapikan alur, dan pertahankan pesan aslinya.
+
+2. SINEMATIK
+Ubah videoku jadi tampil sinematik. Perbaiki warna, kontras, dan pencahayaan, tambah gerakan kamera halus, tetap realistis dan jangan ubah isi adegannya.
+
+3. GANTI ATAU HAPUS OBJEK
+Di videoku, hapus [objek yang mengganggu] dari latar belakang, lalu isi bagian kosongnya supaya tampak natural. Jangan ubah subjek utama.
+
+4. UBAH SUDUT KAMERA
+Ubah sudut kamera videoku jadi lebih dramatis, misalnya dari bawah atau dari atas. Pertahankan subjek dan gerakannya, jangan tambah elemen baru.
+
+5. PERPANJANG ADEGAN
+Perpanjang videoku beberapa detik ke depan. Lanjutkan gerakan dan suasana yang sama secara mulus, tanpa pindah lokasi atau ganti subjek.
+
+6. UBAH SUASANA
+Ubah suasana videoku jadi [senja / hujan / malam hari]. Sesuaikan cahaya dan warna, tapi pertahankan subjek dan gerakannya.
+
+7. REVISI BERTAHAP
+Aku mau edit videoku bertahap. Mulai dari langkah pertama: [instruksi]. Setelah hasilnya muncul, aku kasih revisi berikutnya, jadi jangan ubah bagian yang belum aku minta.
+
+BONUS
+8. Pertajam subjek: Edit videoku supaya subjek utama lebih jelas dan menonjol dari latar, tanpa mengubah warna kulit atau bentuknya.
+9. Tema satu warna: Beri videoku palet warna konsisten [pilih satu tema], rapikan agar semua adegan terasa satu gaya.
+10. Versi tenang: Ubah videoku jadi lebih tenang dan lambat, gerakan kamera halus, suasana santai.
