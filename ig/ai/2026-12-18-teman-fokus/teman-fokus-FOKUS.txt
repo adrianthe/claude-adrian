@@ -1,0 +1,31 @@
+KUMPULAN PROMPT FOKUS HARIAN
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke ChatGPT (versi gratis juga bisa), lalu kasih daftar tugasmu. Hasil tiap orang beda. Ini prompt bantu atur fokus, bukan fitur resmi ChatGPT.
+
+1. Buang distraksi
+"Bertindaklah sebagai pelatih fokus pribadiku. Bantu aku mengenali apa yang paling mengganggu, kenapa aku menghindari tugas penting, dan cara menyingkirkannya. Buat rencana sederhana supaya aku fokus satu tugas dalam satu waktu."
+
+2. Sistem kerja 4 jam
+"Bertindaklah sebagai ahli strategi produktivitas. Ambil daftar kerjaanku minggu ini, lalu susun jadi blok kerja fokus 4 jam kalau memungkinkan. Utamakan tugas berdampak besar, buang yang tidak perlu, dan selipkan jeda istirahat."
+
+3. Lawan nunda
+"Bertindaklah sebagai pelatih anti-nunda. Setiap kali aku kasih tugas yang kuhindari, pecah jadi langkah kecil 5-10 menit. Kasih aku langkah pertama saja, dan bantu aku mulai tanpa merasa terbebani."
+
+4. Rutinitas ramah dopamin
+"Bertindaklah sebagai pelatih kebiasaan. Rancang rutinitas harian yang bikin kerja terasa lebih memuaskan daripada scroll tanpa tujuan. Masukkan kemenangan kecil, hadiah yang berarti, jeda singkat, dan cara mengurangi godaan instan."
+
+5. Partner akuntabilitas
+"Bertindaklah sebagai partner akuntabilitasku. Bantu pilih 3 tugas terpenting hari ini, pecah jadi langkah, perkirakan waktunya, dan pandu satu tugas per satu. Jangan biarkan aku pindah tugas sebelum selesai atau sengaja dijadwal ulang."
+
+BONUS
+6. Review sore
+"Bertindaklah sebagai pelatih fokus. Ini daftar tugas yang kuselesaikan dan yang belum hari ini: [isi]. Bantu aku lihat apa yang menghambat dan susun 3 prioritas untuk besok."
+
+7. Reset 10 menit
+"Aku baru saja terdistraksi dan susah mulai lagi. Pandu aku reset dalam 10 menit: satu napas, satu tugas kecil, satu target yang jelas."
+
+8. Aturan main sendiri
+"Bantu aku bikin 5 aturan fokus pribadi yang realistis untuk jam kerjaku: [jam kerja], dengan cara menegakkannya tanpa merasa tersiksa."
+
+Dari @adrianthe.ai
