@@ -1,0 +1,16 @@
+CHECKLIST: AMANIN HP + PIN LU DI TEMPAT UMUM
+
+Konteks: post viral yang bilang AI baru bisa baca PIN dari video gerakan jari BELUM terverifikasi (belum ada konfirmasi pembuat model). Tapi riset peer-reviewed-nya beneran ada:
+- Peneliti University of Chicago nunjukin serangan keystroke dari video satu HP biasa, tanpa sensor khusus dan tanpa tau bentuk keyboard (USENIX Security 2023).
+- PIN ATM 5 digit yang diketik sambil tangan ditutup tangan satunya bisa ditebak 30 persen dalam tiga percobaan (USENIX Security 2022).
+Catatan: riset pakai metode khusus, bukan berarti HP sembarang langsung bisa baca PIN lu.
+
+3 LANGKAH HARI INI (saran praktis, bukan kutipan riset):
+1. Di tempat ramai, hindari ketik PIN kalau ada pilihan lain. Aktifin sidik jari atau wajah buat buka HP dan bayar.
+2. Kalau harus ketik PIN, puter badan buat nutup layar. Jangan cuma nutup pakai tangan.
+3. Ngerasa ada kamera ngarah ke lu? Jangan ketik, pindah tempat dulu.
+
+TAMBAHAN:
+- Pasang pelindung layar anti intip biar layar nggak kebaca dari samping. Ini nutup layar, bukan gerakan jari, jadi langkah 2 tetap jalan.
+- Ganti PIN yang gampang ditebak (tanggal lahir, 123456).
+- Aktifin notifikasi transaksi di m-banking biar kelihatan kalau ada yang aneh.
