@@ -1,0 +1,23 @@
+TEMPLATE MINTA KOMPENSASI DELAY PESAWAT + LANGKAH KLAIM
+
+DASAR ATURAN (dicek 17/12/2026, teks asli di peraturan.bpk.go.id)
+- PM 89 Tahun 2015 Pasal 9 ayat 1: delay lebih dari 240 menit = ganti rugi Rp300.000 per penumpang.
+- Delay 30-60 menit: minuman ringan. 61-120 menit: minuman + snack box. 121-180 menit: minuman + makanan berat. 181-240 menit: minuman + snack box + makanan berat.
+- Pasal 9 ayat 2: kompensasi diberikan aktif oleh petugas maskapai.
+- Pengecualian: delay karena cuaca, teknis operasional, atau faktor lain tidak ditanggung ganti rugi.
+- Pasal 5 ayat 6: kalau alasannya teknis operasional atau cuaca, maskapai wajib menginformasikan dengan bukti surat keterangan resmi dari instansi terkait. Jadi lu boleh minta lihat suratnya.
+- Cek lagi sebelum klaim: ada perubahan aturan atau putusan baru atau nggak.
+
+SELAMA NUNGGU
+[ ] Foto papan jadwal + pengumuman delay (ada jam dan tanggalnya)
+[ ] Minta alasan delay secara tertulis atau lewat chat resmi maskapai
+[ ] Simpen boarding pass + tiket/e-ticket
+[ ] Catat jam delay mulai dan jam terbang sebenarnya
+
+TEMPLATE PESAN KE MASKAPAI
+"Selamat siang, saya penumpang penerbangan <nomor penerbangan> tanggal <tanggal>, rute <asal-tujuan>. Penerbangan ini mengalami keterlambatan lebih dari 4 jam (jadwal <jam>, berangkat <jam>). Merujuk PM 89 Tahun 2015 Pasal 9, mohon diproses kompensasi keterlambatan. Mohon juga dijelaskan penyebab keterlambatan secara tertulis. Terlampir boarding pass dan foto pengumuman delay. Terima kasih."
+
+KALAU DITOLAK
+[ ] Minta penolakan + alasannya secara tertulis
+[ ] Lapor Kemenhub lewat nomor 151 (cek ulang nomor di situs resmi Kemenhub)
+[ ] Simpen nomor tiket laporan
