@@ -1,0 +1,32 @@
+7 KURSUS CLAUDE ACADEMY + URUTAN BELAJAR 7 HARI
+dari @adrianthe.ai
+
+Daftar resmi (30 kursus): https://academy.claude.com/courses
+Data di bawah dibaca dari halaman resmi per 17 Desember 2026. Durasi, isi, dan biaya bisa berubah, cek lagi di halaman kursusnya. Kursus bertanda "Completion badge" kasih badge; login dulu biar progresmu tersimpan.
+
+1. Claude 101 (13 pelajaran, sekitar 2,5 jam)
+   https://academy.claude.com/courses/claude-101
+   Syarat: akun Claude paket apa pun, termasuk Free. Fitur Cowork dan Research di dalamnya butuh paket berbayar.
+2. AI capabilities and limitations (13 pelajaran, sekitar 3,5 jam)
+   https://academy.claude.com/courses/ai-capabilities-and-limitations
+3. AI Fluency: Framework and foundations (14 pelajaran, sekitar 4 jam)
+   https://academy.claude.com/courses/ai-fluency-framework-foundations
+4. AI Fluency for small businesses (8 pelajaran, sekitar 3,5 jam, berlabel Free course)
+   https://academy.claude.com/courses/ai-fluency-for-small-businesses
+5. AI Fluency for students (5 pelajaran, sekitar 3 jam, berlabel Free course)
+   https://academy.claude.com/courses/ai-fluency-for-students
+6. AI Fluency for creative work (8 pelajaran, sekitar 5 jam, berlabel Free course)
+   https://academy.claude.com/courses/ai-fluency-for-creative-work
+7. AI Fluency for educators (4 pelajaran, sekitar 1,5 jam, berlabel Free course)
+   https://academy.claude.com/courses/ai-fluency-for-educators
+
+URUTAN BELAJAR 7 HARI (racikan @adrianthe.ai, sesuaikan jadwalmu)
+Hari 1: Claude 101, pelajaran 1-7. Praktik langsung di akun Claude kamu.
+Hari 2: Claude 101, sisa pelajaran + kuisnya.
+Hari 3: AI capabilities and limitations, separuh pertama. Catat 3 hal yang AI bisa salah.
+Hari 4: AI capabilities and limitations, selesaikan.
+Hari 5: AI Fluency: Framework and foundations, separuh pertama (kenalan sama 4D).
+Hari 6: AI Fluency: Framework and foundations, selesaikan.
+Hari 7: Pilih 1 kursus sesuai kerjaanmu (nomor 4 sampai 7). Cukup mulai dan selesaikan pelajaran pertama.
+
+Tips: setelah tiap kursus, pakai 1 ilmunya di kerjaan nyata hari itu juga.
