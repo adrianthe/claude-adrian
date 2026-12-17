@@ -1,0 +1,37 @@
+KUMPULAN PROMPT DENAH RUMAH KE 3D
+dari @adrianthe.ai
+
+Cara pakai: upload gambar denah rumah (foto atau screenshot) ke ChatGPT, lalu tempel satu prompt. Hasil tiap orang beda, dan ukuran di gambar AI bisa meleset. Pakai buat gambaran ide, BUKAN dasar membangun. Ukuran asli tetap cek ke arsitek atau kontraktor.
+
+1. Denah 2D jadi maket 3D
+"Aku upload denah rumah 2D. Ubah jadi maket 3D realistis ala dollhouse dari sudut isometrik. Pertahankan ukuran ruangan, posisi dinding, pintu, jendela, dan tata letak sesuai gambar. Tambahkan lantai dan detail dinding."
+
+2. Isi semua ruangan dengan perabot
+"Dari denah yang aku upload, isi setiap ruangan dengan perabot 3D: sofa, kasur, lemari, meja makan, kabinet dapur, perlengkapan kamar mandi, dan lampu. Jangan tutupi pintu, jendela, dan jalur jalan."
+
+3. Gaya modern mewah
+"Desain ulang interior denah ini bergaya modern mewah: lantai marmer, aksen kayu, warna netral, furnitur desainer, dan lampu modern. Jangan ubah tata letak aslinya, hasilkan visual 3D yang realistis."
+
+4. Fokus ruang tamu
+"Fokus ke ruang tamu di denah yang aku upload. Buat interior 3D dengan sofa nyaman, dinding TV, meja tamu, tirai, tanaman, dan lampu hias. Pertahankan ukuran ruangan, tampilkan dari sudut pandang orang berdiri."
+
+5. Kamar tidur yang tenang
+"Fokus ke kamar tidur utama di denah ini. Buat visual 3D dengan tempat tidur, lemari pakaian, meja rias, tirai, dan lampu hangat bernuansa tenang. Pertahankan ukuran dan posisi jendela serta pintu."
+
+6. Dapur yang efisien
+"Ubah dapur di denah ini jadi dapur modern dengan kabinet, meja kerja, kulkas, kompor, bak cuci, dan ruang simpan. Rapikan alur masak dan jaga ukuran serta posisi bukaan aslinya."
+
+7. Kamar mandi hemat tempat
+"Fokus ke kamar mandi di denah ini. Buat visual 3D dengan area shower, closet, wastafel, dan rak simpan yang hemat tempat. Pertahankan ukuran ruang dan posisi pintu, tampilkan dari sudut atas."
+
+BONUS
+8. Tata ulang perabot
+"Dari denah yang aku upload, usulkan 3 alternatif tata letak perabot untuk ruang tamu dan kamar tidur, lengkap alasan tiap alternatif dan visual 3D sederhana. Jangan geser dinding, pintu, atau jendela."
+
+9. Ganti gaya
+"Ubah visual 3D interior ini ke gaya Scandinavian, minimalis, dan industrial. Pertahankan tata letak, buat satu gambar per gaya."
+
+10. Cek jalur jalan
+"Periksa denah ini: apakah ada pintu yang terhalang perabot, lorong terlalu sempit, atau ruang yang sulit dipakai? Beri saran perbaikan yang masih menjaga layout dasarnya."
+
+Follow @adrianthe.ai buat prompt AI praktis lainnya.
