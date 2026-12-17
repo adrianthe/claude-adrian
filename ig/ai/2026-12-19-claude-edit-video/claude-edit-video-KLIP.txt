@@ -1,0 +1,34 @@
+7 REPO GITHUB UNTUK EDIT VIDEO PAKAI CLAUDE
+dari @adrianthe.ai
+
+(Semua dicek ke halaman GitHub resmi, 17/12/2026. Baca README dan lisensi tiap repo sebelum dipasang.)
+
+1. HyperFrames - https://github.com/heygen-com/hyperframes
+   Tulis video dalam HTML, render jadi MP4. Bisa lewat Claude Code, Codex, atau Studio app gratis. Lisensi Apache-2.0.
+
+2. ffmpeg-skill - https://github.com/kajisho5/ffmpeg-skill
+   41 tool FFmpeg lokal + server MCP: potong, caption, reframe, loudness, ekspor platform. Tanpa cloud, tanpa API key. MIT.
+
+3. Whisper - https://github.com/openai/whisper
+   Ubah suara jadi teks. Teks ber-timestamp bikin Claude bisa milih bagian video berdasarkan kata. MIT.
+
+4. yt-dlp - https://github.com/yt-dlp/yt-dlp
+   Downloader audio/video via command line. Pakai hanya untuk konten yang kamu punya hak pakainya.
+
+5. claude-shorts - https://github.com/AgriciDaniel/claude-shorts
+   Skill Claude Code: video panjang jadi klip vertikal dengan caption animasi Remotion. MIT.
+
+6. ghost-editor - https://github.com/kurbaitaev/ghost-editor
+   Rekaman talking-head mentah jadi reel rapi, 21 gaya. Render di Mac. MIT.
+
+7. motion-skills - https://github.com/iart-ai/motion-skills
+   56 skill motion graphics dan animasi untuk AI coding agent, 19 paket. MIT.
+
+CARA MULAI (30 menit pertama)
+1. Siapkan 1 video pendek milikmu sendiri (1-3 menit).
+2. Pasang Claude Code, lalu pasang SATU repo dulu. Saran: ffmpeg-skill untuk potong-potong, atau HyperFrames untuk bikin video dari HTML.
+3. Prompt awal: "Aku punya video <nama file>. Potong bagian diam dan kata 'eee', tambahkan caption bahasa Indonesia, ekspor 9:16. Cek hasilnya sebelum bilang selesai."
+4. Kalau butuh teks ber-timestamp, jalankan Whisper dulu, lalu kasih hasilnya ke Claude.
+5. Setelah nyaman, baru tambah repo berikutnya. Jangan pasang semuanya sekaligus.
+
+Catatan: repo open-source jalan di komputermu sendiri. Cek izin yang diminta sebelum install, dan pakai video yang kamu punya haknya.
