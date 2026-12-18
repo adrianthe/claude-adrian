@@ -1,0 +1,30 @@
+5 PROMPT WIDGET CLAUDE (SIAP SALIN)
+dari @adrianthe.ai
+
+Cara pakai: buka aplikasi Claude (plan Pro, Max, atau Ultra, widget masih beta), tempel satu prompt, isi bagian [kurung siku]. Butuh iOS 26.4+ atau Android 12+. Kalau Claude minta izin akses aplikasi, kasih izin. Hasil pertama bisa meleset, minta revisi aja. Hasil tiap orang beda.
+
+Cara pasang di iPhone: tekan lama Home Screen, ketuk Edit > Add Widget > Claude, pilih widget kamu.
+
+1. SIAP RAPAT
+"Buatkan widget Home Screen yang menampilkan rapat berikutnya, hal yang perlu aku siapkan, dan tombol untuk bergabung."
+
+2. HITUNG MUNDUR DEADLINE
+"Buatkan widget Home Screen hitung mundur ke [tanggal] plus daftar yang belum selesai: [tugas 1], [tugas 2], [tugas 3]."
+
+3. PANTAU PESANAN TOKO (contoh sumber untuk Android)
+"Buatkan widget Home Screen berisi pesanan di spreadsheet tokoku, dan aku bisa tanya-tanya soal pesanan itu."
+
+4. PAPAN SKOR KEBIASAAN
+"Buatkan widget Home Screen bergaya papan skor retro untuk mencatat menang dan kalahku main [olahraga]."
+
+5. BONUS: REVISI WIDGET
+"Widget tadi kurang pas. Ubah jadi [warna/ukuran/isi] dan tampilkan [info yang kamu mau] di paling atas."
+
+Batasan yang perlu kamu tahu:
+- 1 widget cuma bisa pakai 1 aplikasi terhubung atau situs yang kamu setujui.
+- Belum bisa dibagikan ke orang lain.
+- Dihitung ke batas pemakaian plan kamu.
+- Update tiap 15-60 menit; berhenti kalau aplikasi Claude 7 hari nggak dibuka.
+- Konektor kesehatan dan keuangan sebagian besar belum didukung.
+
+Sumber: https://claude.com/resources/articles/make-widgets (dibaca 18/12/2026)
