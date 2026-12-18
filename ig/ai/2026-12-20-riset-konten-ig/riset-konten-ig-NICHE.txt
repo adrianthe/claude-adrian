@@ -1,0 +1,24 @@
+PROMPT RISET KONTEN INSTAGRAM PAKAI CLAUDE
+dari @adrianthe.ai
+
+Ganti [niche], [topik] sesuai akunmu. Prompt riset tren paling jalan kalau pencarian web Claude aktif; kalau nggak, tempel sendiri contoh postingan yang lagi rame. Ini prompt racikan, bukan fitur resmi, jadi cek dan edit hasilnya sebelum dipakai.
+
+1. CARI YANG LAGI JALAN DI NICHE KAMU
+Cari Reels dengan performa terbaik di [niche] selama 30 hari terakhir. Catat hook, topik, dan gaya visual yang berulang. Beri 5 sudut konten paling potensial.
+
+2. NASKAH REEL 30 DETIK
+Tulis naskah Reel 20-30 detik tentang [topik]. Buka dengan kalimat yang bikin orang berhenti scroll dalam 2 detik, kasih isi yang cepat dan jelas, tutup dengan ajakan komen yang halus.
+
+3. BEDAH HOOK YANG BERHASIL
+Ini 10 hook Reels yang rame di niche [niche]: [tempel hook]. Jelaskan pola dan pemicu emosinya, lalu buat 5 hook baru dengan pola yang sama tapi kata dan topiknya beda.
+
+4. KALENDER KONTEN 7 HARI
+Buat kalender konten 7 hari untuk akun Instagram [niche] saya. Tiap hari: topik, hook, format (Reel atau carousel), dan ajakan di akhir. Selang-seling topik biar nggak monoton.
+
+5. JADIKAN RUTINITAS MINGGUAN
+Susun alur kerja mingguan untuk akun [niche]: cari tren, pilih topik, tulis naskah, bikin caption dan tagar, jadwalkan posting. Tulis sebagai checklist yang bisa aku ulang tiap minggu.
+
+BONUS
+6. Caption + tagar: Tulis 3 pilihan caption untuk postingan tentang [topik], masing-masing maksimal 4 baris, ada ajakan komen, plus 8 tagar yang relevan.
+7. Balas komentar: Aku dapat komentar ini: [tempel komentar]. Tulis 3 balasan singkat yang ramah dan mengajak orang ngobrol lebih lanjut.
+8. Evaluasi seminggu: Ini data postinganku minggu ini: [tempel views, like, simpan, komen per post]. Mana yang paling jalan, apa kemungkinan alasannya, dan 3 hal yang aku coba minggu depan?
