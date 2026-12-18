@@ -1,0 +1,36 @@
+16 TOOL AI BUAT BIKIN BISNIS DIGITAL
+dari @adrianthe.ai
+
+A. Bikin dan jalanin kerjaan
+1. Claude https://claude.ai  (rencana, alur kerja, naskah)
+2. Manus https://manus.im  (AI agent ngerjain tugas berurutan)
+3. Canva https://www.canva.com  (desain dan presentasi)
+4. Vapi https://vapi.ai  (agen suara AI)
+5. ElevenLabs https://elevenlabs.io  (suara AI natural)
+6. Make https://www.make.com  (sambungin tool, automasi no-code)
+7. Perplexity https://www.perplexity.ai  (riset plus sumber)
+8. Notion https://www.notion.com  (catat klien dan proyek)
+
+B. Cari klien dan terima bayaran
+9. GoHighLevel https://www.gohighlevel.com  (CRM all-in-one)
+10. Apollo https://www.apollo.io  (data kontak calon klien)
+11. Clay https://www.clay.com  (rapiin dan saring leads)
+12. Apify https://apify.com  (ambil data web)
+13. Instantly https://instantly.ai  (outreach email otomatis)
+14. Loom https://www.loom.com  (rekam demo layar)
+15. Calendly https://calendly.com  (booking jadwal call)
+16. Midtrans https://midtrans.com  (payment gateway Indonesia)
+
+URUTAN PAKAI
+1. Riset 1 masalah klien (Perplexity). Tulis dalam 1 kalimat.
+2. Susun tawaran + alurnya (Claude). Prompt: "Aku mau jual jasa [jasa] ke [jenis bisnis] yang punya masalah [masalah]. Susun tawaran, harga awal, dan 5 langkah kerjanya."
+3. Cari 20 calon klien (Apollo atau Apify). Cek aturan kontak tiap platform.
+4. Tulis pesan penawaran sendiri, kirim bertahap, jangan massal.
+5. Klien tertarik: demo Loom 2 menit, booking Calendly.
+6. Deal: tagih lewat Midtrans, catat di Notion.
+7. Langkah berulang: sambungin pakai Make.
+
+CATATAN
+- Mulai 3 sampai 4 tool, bukan 16.
+- Fitur dan paket tiap tool bisa berubah, cek situs resminya.
+- Hasil tiap orang beda, ini peta alat bukan janji penghasilan.
