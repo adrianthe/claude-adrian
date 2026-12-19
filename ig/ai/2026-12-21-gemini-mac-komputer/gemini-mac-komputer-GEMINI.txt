@@ -1,0 +1,34 @@
+8 PROMPT TUGAS KOMPUTER UNTUK GEMINI DI MAC
+dari @adrianthe.ai
+
+Catatan: fitur penggunaan komputer di aplikasi Gemini untuk Mac diluncurkan gratis sejak 15/12/2026, awalnya bahasa Inggris, akun Google pribadi 18+, di Amerika Serikat, India, Jepang, Korea. Unduh: gemini.google/desktop. Sumber: gemini.google/release-notes/
+Tulis prompt dalam bahasa Inggris kalau akunmu masuk peluncuran awal. Isi [kurung siku] dengan datamu. Semua prompt racikan aku, hasil tiap orang beda. Cek hasilnya sebelum dipakai.
+
+1. ISI FORMULIR DARI PDF
+"Take the details from the PDF [file name] in folder [folder name] and fill in the form at [web address]. Stop and ask me before pressing submit."
+
+2. BANDINGKAN ONGKIR
+"Open 3 courier websites, enter a parcel of [weight and size] from [origin city] to [destination city], and summarize price and delivery time in one table."
+
+3. SAMAKAN BANYAK FOTO
+"The folder [folder name] has portrait photos. Open them one by one in the photo editor, match brightness, crop to 4:5, and save the results in a new folder."
+
+4. DRAF LISTING BARANG BEKAS
+"Look at the photos in [folder name], check prices of similar items on [marketplace], then write a draft listing: title, condition, and a realistic price. Do not post it."
+
+5. RAPIKAN FILE
+"Go through the folder [folder name], rename each file as YYYY-MM-DD_topic, and list every rename in a table. Do not delete anything."
+
+6. REKAP PENAWARAN
+"Read the quotes in [folder name] (PDF) and make a comparison spreadsheet with vendor, price, scope, and delivery time."
+
+7. DAFTAR HARGA PESAINGAN
+"Open [3 competitor websites], note the price of [product type], and put it in a table with the date checked and the link."
+
+8. RENCANA DARI CATATAN KASAR
+"Read my rough notes in [file name] and turn them into a weekly plan with priorities and deadlines. Ask me if anything is unclear."
+
+TIPS AMAN
+- Selalu tambah: "Ask me before sending, buying, or deleting anything."
+- Tonton langsung di chat. Berhenti kapan saja dengan sekali klik.
+- Pilih hanya aplikasi yang memang perlu diakses.
