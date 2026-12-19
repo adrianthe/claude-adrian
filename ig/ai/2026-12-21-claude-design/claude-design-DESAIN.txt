@@ -1,0 +1,32 @@
+8 PROMPT CLAUDE DESIGN (siap salin)
+dari @adrianthe.ai
+
+Cara pakai: di chat Claude, ketik permintaannya (atau pilih Output lalu Design). Ganti isian [kurung siku]. Hasil pertama meleset? Revisi lewat chat atau komentar di kanvas.
+
+1. One-pager dari teks
+Ubah teks ini jadi one-pager satu halaman: judul besar, 3 poin utama, harga, dan kontak. Gaya bersih, warna [warna brand]. Teks: [tempel teks].
+
+2. Landing page jualan
+Buat landing page untuk [produk] ke [target pembeli]: headline, 3 manfaat, bagian testimoni kosong buat diisi, dan tombol pesan lewat WhatsApp.
+
+3. Prototipe aplikasi
+Buat prototipe interaktif alur onboarding aplikasi [jenis aplikasi] di HP: 3 layar, tombol bisa diklik, gaya simpel.
+
+4. Dasbor rekap
+Buat dasbor sederhana untuk [jenis usaha]: ringkasan penjualan, 3 kartu angka, dan satu grafik. Pakai data contoh dulu, nanti aku ganti.
+
+BONUS
+5. Formulir pesanan
+Buat formulir pemesanan untuk [jenis usaha]: nama, nomor WhatsApp, pilihan produk, jumlah, catatan. Rapi dan gampang diisi dari HP.
+
+6. Halaman daftar harga
+Buat halaman daftar harga untuk [jasa] dengan 3 paket: dasar, standar, lengkap. Tiap paket ada daftar isi dan tombol pilih. Tandai paket tengah sebagai yang paling dipilih.
+
+7. Kartu profil usaha
+Buat satu halaman profil usaha [nama usaha]: siapa kami, layanan, area layanan, dan cara menghubungi. Nada ramah, warna [warna].
+
+8. Revisi terarah
+Dari desain tadi: bikin warna lebih gelap dan minimal, perbesar judul, kurangi teks jadi maksimal 2 baris per bagian.
+
+Catatan: ini prompt racikan, bukan fitur bawaan. Fitur dan batas pemakaian Claude Design bisa berubah, cek di support.claude.com.
+Project lama dari situs claude.ai/design: pindahkan lewat Artifacts, menu titik tiga, Move to Claude, atau Download project.
