@@ -1,0 +1,30 @@
+KUMPULAN PROMPT: SATU TULISAN JADI BANYAK KONTEN
+dari @adrianthe.ai
+
+Cara pakai: tempel tulisanmu ke ChatGPT, Claude, atau Gemini, lalu jalankan prompt berurutan dalam satu percakapan. Ganti bagian [..] dengan datamu. Hasil tiap orang beda, ini bantu kamu punya bahan konten, bukan jaminan jangkauan.
+
+1. Cari inti tulisanmu dulu
+"Ini tulisanku: [TEMPEL TULISAN]. Ambil 7 poin inti, 3 kutipan paling kuat, dan 1 kalimat yang merangkum semuanya. Jangan tambah fakta yang nggak ada di tulisan."
+
+2. Ubah jadi 5 ide Reels
+"Dari 7 poin inti tadi, tulis 5 ide Reels 30 detik. Tiap ide: hook 3 detik, 3 poin isi, penutup, dan arahan visual singkat. Pakai bahasa lisan yang santai."
+
+3. Ubah jadi 3 carousel
+"Pilih 3 poin paling berguna dari tulisan tadi. Untuk tiap poin, susun kerangka carousel 8 slide: cover dengan hook, 6 slide isi (1 ide per slide), dan slide penutup ajakan simpan."
+
+4. Ubah jadi 5 tweet
+"Tulis 5 tweet dari tulisan tadi, masing-masing maksimal 280 karakter. Satu berisi kutipan, satu pertanyaan, satu daftar singkat, satu opini tegas, satu tips praktis. Tanpa hashtag berlebihan."
+
+5. Ubah jadi 2 post LinkedIn
+"Tulis 2 post LinkedIn dari tulisan tadi. Nada profesional tapi tetap manusiawi, buka dengan 1 kalimat kuat, isi 3 pelajaran, tutup dengan 1 pertanyaan buat pembaca."
+
+6. Cek biar nggak ngarang
+"Bandingkan semua hasil tadi dengan tulisan asliku. Tandai kalimat yang menambah klaim, angka, atau fakta yang nggak ada di tulisan, lalu tulis ulang versi yang aman."
+
+7. Susun jadwal posting 7 hari
+"Susun jadwal 7 hari dari semua konten tadi: hari, platform, format, dan jam yang disarankan. Aku bisa posting [JUMLAH] konten per hari. Beri urutan yang variatif supaya tidak monoton."
+
+BONUS
+8. Hook alternatif: "Dari tulisan tadi, tulis 10 versi kalimat pembuka (hook) dengan sudut berbeda: pertanyaan, kontras, kesalahan umum, angka. Urutkan 3 terbaik dan jelaskan alasannya."
+9. Caption: "Tulis 3 caption Instagram untuk carousel pertama tadi. Pembuka menarik, isi singkat, ajakan simpan yang natural, tanpa memaksa."
+10. Evaluasi: "Ini data performa konten minggu ini: [DATA]. Cari pola dari format dan topik, lalu susun 3 hal yang diulang dan 3 hal yang dihentikan minggu depan."
