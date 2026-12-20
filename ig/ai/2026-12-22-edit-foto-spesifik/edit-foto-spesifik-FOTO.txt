@@ -1,0 +1,30 @@
+KUMPULAN PROMPT: EDIT FOTO PAKAI CHATGPT
+dari @adrianthe.ai
+
+Cara pakai: unggah fotomu ke ChatGPT, lalu tempel prompt. Ganti bagian [..] dengan keinginanmu. Hasil tiap foto beda, AI bisa meleset di detail, jadi cek hasilnya sebelum dipakai. Edit hanya foto milikmu sendiri atau yang kamu punya izinnya.
+
+1. Ganti latar belakang
+"Ganti latar belakang foto ini dengan [LATAR BARU]. Subjek utama jangan berubah: pertahankan wajah, pakaian, pose, dan proporsi. Samakan cahaya, bayangan, dan warna dengan latar yang baru."
+
+2. Tajamkan dan bersihkan
+"Perbaiki foto ini supaya lebih tajam, bersih, dan jernih tanpa mengubah komposisi atau isinya. Rapikan cahaya, warna, dan kontras, tapi jangan sampai hasilnya terlihat buatan."
+
+3. Ganti pakaian
+"Ganti pakaian di foto ini dengan [DESKRIPSI PAKAIAN]. Wajah, gaya rambut, pose, tangan, dan latar belakang harus tetap sama. Buat pakaian barunya pas di badan secara natural."
+
+4. Hapus objek pengganggu
+"Hapus [OBJEK ATAU ORANG] dari foto ini, lalu isi area kosongnya secara realistis. Samakan dengan tekstur, bayangan, dan perspektif di sekitarnya supaya tidak kelihatan bekas editan."
+
+5. Retus yang tetap natural
+"Retus foto ini secara halus. Pertahankan wajah, tekstur kulit, proporsi badan, dan gaya rambut. Cukup rapikan cahaya, ketajaman, dan keseimbangan warna supaya tetap terlihat seperti aslinya."
+
+6. Ubah waktu dalam sehari
+"Ubah suasana foto ini dari [WAKTU SEKARANG] ke [PAGI / SENJA / MALAM]. Sesuaikan langit, arah cahaya, warna, dan bayangan supaya seluruh adegan terasa cocok dengan waktu yang baru."
+
+7. Buka mata yang tertutup
+"Perbaiki mata yang tertutup atau setengah tertutup di foto ini supaya terlihat terbuka natural. Pertahankan ekspresi, arah pandang, bentuk mata, dan identitas orangnya."
+
+BONUS
+8. Ubah gaya: "Ubah foto ini ke gaya [GAYA: sketsa pensil / cat air / poster retro]. Pertahankan komposisi dan wajah orangnya tetap dikenali."
+9. Ukuran media sosial: "Perluas foto ini jadi rasio 4:5 untuk Instagram. Lengkapi sisi yang kosong secara natural, subjek utama jangan bergeser."
+10. Foto produk: "Jadikan foto produk ini terlihat rapi untuk toko online: latar bersih [WARNA], cahaya lembut, bentuk dan warna produk tetap sama persis."
