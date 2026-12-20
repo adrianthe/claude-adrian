@@ -1,0 +1,39 @@
+10 PROMPT BELAJAR PAKAI AI (versi lengkap)
+dari @adrianthe.ai
+
+Cara pakai: ganti tulisan [DALAM KURUNG SIKU] dengan topikmu, tempel ke ChatGPT, Claude, atau Gemini. Hasil tiap orang beda, dan untuk topik penting (kesehatan, hukum, uang) tetap cek ke sumber resmi.
+
+1. BELAJAR DARI NOL
+Kamu guru yang sabar. Ajari aku [TOPIK] dari nol sampai mahir. Pecah jadi pelajaran pendek, pakai contoh sehari-hari, jelaskan langkah demi langkah. Anggap aku belum tahu apa-apa.
+
+2. RENCANA BELAJAR 30 HARI
+Buat peta belajar 30 hari untuk menguasai [SKEMA/KEAHLIAN]. Bagi per hari: materi, latihan, target mingguan, dan tanda kemajuan. Aku punya [JUMLAH] jam per hari.
+
+3. BELAJAR DARI CARA ORANG AHLI MIKIR
+Berperan sebagai praktisi berpengalaman di bidang [BIDANG]. Jelaskan cara mikir, strategi, dan kebiasaan orang yang jago di sana. Tiap konsep kasih contoh nyata.
+
+4. LATIHAN SATU TUGAS PER KALI
+Jadi pelatih pribadiku untuk [KEAHLIAN]. Kasih satu tugas praktik tiap giliran, nilai hasilku, tunjukkan kesalahannya, lalu naikkan tingkat kesulitan pelan-pelan.
+
+5. JELASIN KAYAK KE ANAK 10 TAHUN
+Jelaskan [TOPIK] seolah aku anak 10 tahun. Pakai bahasa sederhana, perumpamaan dari kehidupan sehari-hari, dan hindari istilah teknis yang nggak perlu.
+
+6. BELAJAR LEWAT PROYEK NYATA
+Rancang 5 proyek praktik untuk belajar [KEAHLIAN], dari yang paling gampang ke yang makin sulit. Dampingi aku mengerjakan tiap proyek langkah demi langkah.
+
+7. UJI PEMAHAMANMU
+Buat kuis tentang [TOPIK]. Tanya satu pertanyaan per giliran, tunggu jawabanku, nilai, jelaskan salahku, dan catat perkembanganku.
+
+8. ATURAN 80/20 (SISA 3 PROMPT)
+Terapkan prinsip 80/20 untuk [KEAHLIAN]. Tunjukkan 20 persen konsep dan teknik yang paling banyak memberi hasil praktis, lalu susun rencana belajar yang fokus ke situ.
+
+9. CARI DAN PERBAIKI KELEMAHANMU
+Jadi mentor belajarku. Uji pengetahuanku soal [TOPIK] lewat beberapa pertanyaan, temukan bagian yang bolong, lalu susun rencana untuk memperbaikinya. Jangan lanjut ke materi berikutnya sebelum dasarnya kupahami.
+
+10. JALUR SIAP KERJA
+Susun peta penguasaan [KEAHLIAN] dari pemula sampai siap kerja. Sertakan konsep penting, proyek praktik, tantangan dunia nyata, sumber belajar gratis yang kamu sarankan (aku cek sendiri kebenarannya), dan penilaian akhir.
+
+BONUS
+- Tambahkan di akhir prompt apa saja: "Kalau kamu nggak yakin, bilang nggak yakin. Jangan mengarang."
+- Minta ringkasan tiap akhir sesi: "Rangkum yang kupelajari hari ini dalam 5 poin dan kasih 3 soal latihan buat besok."
+- Belajar tiap hari 20 menit lebih berguna daripada maraton 3 jam sekali seminggu.
