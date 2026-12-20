@@ -1,0 +1,67 @@
+5 PROMPT SISTEM USAHA ONLINE + 10 PROMPT BONUS + CHECKLIST ROADMAP 30 HARI
+dari @adrianthe.ai
+
+Catatan: AI membantu merancang, kamu yang menjalankan dan mengecek. Hasil tiap orang beda, ini bukan janji pemasukan. Isi tanda kurung [ ] dengan kondisimu yang asli.
+
+1. CETAK BIRU DARI NOL
+Bantu aku susun rencana usaha online langkah demi langkah dari kondisiku: skill [SKILL], modal [MODAL], waktu [JAM PER HARI]. Fokus ke yang kerja hariannya paling ringan dan jelaskan alasannya.
+Hasil: Tahu mulai dari mana, sesuai kondisimu.
+
+2. MODEL BISNIS BERULANG
+Kasih 3 model usaha online yang pemasukannya bisa berulang. Untuk tiap model jelaskan cara setup, alat yang dipakai, bagian yang bisa diotomatisasi, dan risikonya. Sesuaikan dengan [SKILL] dan [MODAL].
+Hasil: 3 pilihan dibanding, bukan satu ide mentah.
+
+3. MESIN KONTEN DAN CALON PEMBELI
+Rancang alur kerja otomatis untuk usaha [JENIS USAHA]: bikin konten, tarik calon pembeli, balas pertanyaan awal, sampai closing. Tandai langkah mana yang tetap harus aku cek sendiri.
+Hasil: Alurnya kelihatan, kamu tahu bagian yang nggak boleh dilepas.
+
+4. PRODUK DIGITAL
+Bantu aku bikin produk digital (template, ebook, atau kumpulan prompt) untuk [TARGET PEMBELI]. Kasih ide produk, isi tiap bagian, kisaran harga yang masuk akal, dan cara menawarkannya.
+Hasil: Dari ide samar jadi daftar isi produk.
+
+5. ROADMAP 30 HARI
+Susun rencana 30 hari untuk meluncurkan usaha [JENIS USAHA] dengan waktu [JAM PER HARI] sehari. Bagi per minggu, tulis target harian yang kecil, dan cara cek apakah ada calon pembeli yang tertarik.
+Hasil: Target harian kecil, jelas, bisa dicentang.
+
+BONUS: 10 PROMPT TAMBAHAN
+
+1. Cari 5 masalah yang sering dikeluhkan [TARGET PEMBELI] dan urutkan dari yang paling mungkin mereka bayar untuk diselesaikan.
+
+2. Buat daftar pertanyaan wawancara singkat 10 menit untuk 5 calon pembeli [JENIS USAHA] sebelum aku bikin produk.
+
+3. Tulis 3 versi penawaran singkat untuk [PRODUK] yang bisa dikirim lewat chat, dengan bahasa santai dan tanpa janji berlebihan.
+
+4. Susun 20 ide konten untuk usaha [JENIS USAHA] yang menjawab pertanyaan calon pembeli, dikelompokkan jadi edukasi, bukti, dan ajakan.
+
+5. Buat template balasan otomatis untuk 10 pertanyaan yang paling sering masuk soal [PRODUK], dan tandai yang harus dijawab manual.
+
+6. Hitung kasar modal, biaya bulanan, dan titik impas usaha [JENIS USAHA] dari angka yang aku kasih: [ANGKA]. Tunjukkan asumsinya.
+
+7. Cari 5 risiko terbesar usaha [JENIS USAHA] dan rencana cadangan untuk tiap risiko.
+
+8. Rangkum kompetitor [KOMPETITOR] dari informasi yang aku tempel: kelebihan, kekurangan, dan celah yang bisa aku isi.
+
+9. Buat checklist mingguan 30 menit untuk ngecek apakah sistem usahaku masih jalan benar: pesan masuk, pembayaran, keluhan, dan konten.
+
+10. Berperan sebagai mentor usaha yang kritis. Baca rencanaku di bawah dan tunjukkan 3 asumsi yang paling berbahaya kalau salah: [RENCANA].
+
+CHECKLIST ROADMAP 30 HARI
+
+Minggu 1: pilih satu masalah, tulis siapa pembelinya, ngobrol dengan 3 calon pembeli.
+[ ] Hari 1-2 pilih 1 masalah dan 1 target pembeli
+[ ] Hari 3-5 wawancara singkat 3 orang
+[ ] Hari 6-7 tulis ringkasan temuan
+Minggu 2: bikin versi paling sederhana dari produk atau jasa.
+[ ] Hari 8-10 bikin draf produk/jasa
+[ ] Hari 11-12 tes ke 2-3 orang
+[ ] Hari 13-14 perbaiki dari masukan
+Minggu 3: siapin penjualan dan konten.
+[ ] Hari 15-17 tulis penawaran + harga
+[ ] Hari 18-19 siapin 5 konten pertama
+[ ] Hari 20-21 pasang balasan cepat untuk pertanyaan umum
+Minggu 4: luncurkan kecil, ukur, perbaiki.
+[ ] Hari 22-24 tawarkan ke 10 orang
+[ ] Hari 25-27 catat siapa yang tertarik dan siapa yang tidak, plus alasannya
+[ ] Hari 28-30 putuskan: lanjut, ubah, atau berhenti
+
+Ingat: otomatisasi dipasang setelah tahu apa yang laku. Cek sistemnya rutin, jangan dilepas total.
