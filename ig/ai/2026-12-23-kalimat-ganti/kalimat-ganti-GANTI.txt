@@ -1,0 +1,56 @@
+20 KALIMAT GANTI + TEMPLATE PROMPT
+dari @adrianthe.ai
+
+Isi [kurung] pakai punyamu. Hasil tiap orang beda, cek lagi hal penting ke sumber resmi.
+
+RUMUS: tugas + konteks + bentuk hasil
+
+--- 20 KALIMAT GANTI ---
+1. Jangan: "Tulis caption."
+   Ganti: "Tulis 5 caption Instagram buat [produk], untuk [target], nada santai, maksimal 120 karakter."
+2. Jangan: "Bikin email."
+   Ganti: "Tulis email ke [penerima] soal [tujuan]. Maksimal 120 kata, 1 permintaan jelas, nada sopan."
+3. Jangan: "Perbaiki tulisan ini."
+   Ganti: "Rapikan tulisan ini tanpa mengubah maksudnya. Tandai bagian yang kamu ubah dan alasannya."
+4. Jangan: "Terjemahin."
+   Ganti: "Terjemahkan ke bahasa Indonesia yang natural, bukan kata per kata. Pertahankan istilah teknis."
+5. Jangan: "Bikin rencana."
+   Ganti: "Susun rencana [tujuan] dalam [jangka waktu], dibagi per minggu, dengan target yang bisa diukur."
+6. Jangan: "Bikin jadwal."
+   Ganti: "Susun jadwal [kegiatan] dengan waktu luang [jam] per hari. Sisakan jeda dan 1 hari cadangan."
+7. Jangan: "Bikin judul."
+   Ganti: "Kasih 10 judul buat [topik], 5 yang bikin penasaran dan 5 yang to the point. Pilih yang terbaik dan jelasin kenapa."
+8. Jangan: "Bikin script video."
+   Ganti: "Tulis naskah video 30 detik soal [topik]: hook 3 detik, 3 poin isi, penutup ajakan."
+9. Jangan: "Kasih tips."
+   Ganti: "Kasih 5 tips [topik] untuk pemula yang baru mulai, urut dari yang paling gampang dikerjakan."
+10. Jangan: "Cari kesalahan."
+   Ganti: "Periksa [teks/kode] ini. Sebut 3 kesalahan paling serius, kenapa salah, dan versi perbaikannya."
+11. Jangan: "Bandingin ini."
+   Ganti: "Bandingkan [A] dan [B] dalam tabel: harga, kelebihan, kekurangan, cocok buat siapa."
+12. Jangan: "Bikin lebih menarik."
+   Ganti: "Tulis ulang supaya 3 kalimat pertama bikin orang lanjut baca. Jangan tambah fakta baru."
+13. Jangan: "Bikin lebih profesional."
+   Ganti: "Ubah nada tulisan ini jadi profesional tapi hangat. Hapus kata berlebihan, pertahankan isinya."
+14. Jangan: "Bantu aku belajar."
+   Ganti: "Ajari aku [materi] dari nol. Mulai dari 1 konsep, kasih contoh, lalu uji aku dengan 3 soal."
+15. Jangan: "Kasih ringkasan buku."
+   Ganti: "Ringkas buku [judul] jadi 5 ide utama, 1 contoh penerapan tiap ide, dan 1 hal yang bisa kucoba minggu ini."
+16. Jangan: "Bikin presentasi."
+   Ganti: "Susun kerangka presentasi 10 slide soal [topik] untuk [audiens]. Tiap slide: judul, 3 poin, 1 ide visual."
+17. Jangan: "Jawab pelanggan ini."
+   Ganti: "Balas pesan pelanggan ini dengan ramah. Akui masalahnya, kasih solusi 2 langkah, dan tutup singkat."
+18. Jangan: "Bikin deskripsi produk."
+   Ganti: "Tulis deskripsi produk [nama] untuk [target]: masalah yang diselesaikan, 3 manfaat, 1 ajakan beli."
+19. Jangan: "Aku bingung mulai dari mana."
+   Ganti: "Aku mau [tujuan] tapi bingung mulai. Tanya aku 5 hal dulu, lalu kasih 3 langkah pertama."
+20. Jangan: "Lanjutin."
+   Ganti: "Lanjutkan dari bagian terakhir dengan gaya yang sama, panjang kira-kira [jumlah] kata, jangan ulang yang sudah ditulis."
+
+--- TEMPLATE PROMPT (copy, isi kurung) ---
+"Kamu bertindak sebagai [peran]. Tugasku: [tugas]. Konteksnya: [siapa audiens, tujuan, batasan]. Bentuk hasil: [jumlah poin / format / panjang]. Kalau ada informasi yang kamu belum tahu, tanya aku dulu, jangan menebak."
+
+Tips cepat:
+- Satu prompt, satu tugas. Tugas banyak? Pecah jadi beberapa pesan.
+- Kalau hasilnya meleset, jangan ulang prompt yang sama. Tambah konteks atau contoh hasil yang kamu mau.
+- Minta AI menandai bagian yang dia tidak yakin, lalu cek sendiri.
