@@ -1,0 +1,32 @@
+KUMPULAN PROMPT: RISET TANPA PEMBIMBING
+dari @adrianthe.ai
+
+Cara pakai: jalankan prompt berurutan dalam satu percakapan di ChatGPT, Claude, atau Gemini. Ganti bagian [..] dengan datamu. AI bisa salah atau ngarang referensi, jadi semua sumber dan angka wajib kamu cek sendiri ke aslinya. Hasil tiap orang beda.
+
+1. Susun kerangka risetnya
+"Topik risetku: [TOPIK]. Bantu aku merumuskan 3 pertanyaan riset, tujuan, batasan ruang lingkup, dan pendekatan yang paling masuk akal. Tanyakan dulu kalau ada yang belum jelas."
+
+2. Peta bacaan awal
+"Buat peta bacaan awal tentang [TOPIK]: teori utama, istilah kunci, dan perdebatan yang ada. Jangan sebut judul jurnal atau nama peneliti kalau kamu nggak yakin ada."
+
+3. Cari celah risetnya
+"Dari peta bacaan tadi, tunjukkan area yang belum banyak dibahas, pertanyaan yang belum terjawab, dan temuan yang saling bertentangan di [TOPIK]. Tandai mana yang kesimpulanmu sendiri."
+
+4. Rancang cara cari sumber
+"Bantu aku menyusun kata kunci pencarian (Indonesia dan Inggris) dan kriteria memilih sumber buat [TOPIK], untuk dipakai di Google Scholar atau perpustakaan kampus. Jangan karang judul artikel."
+
+5. Bedah argumen yang lemah
+"Ini ringkasan artikel yang kubaca: [TEMPEL]. Jelaskan argumen utamanya, asumsi yang dipakai, keterbatasan, dan pertanyaan kritis yang perlu kutanyakan ke penulisnya."
+
+6. Tandai klaim yang perlu dicek
+"Ini draf tulisanku: [TEMPEL]. Tandai klaim yang belum ada buktinya, angka yang perlu sumber, dan kalimat yang terlalu pasti. Jangan tambah fakta baru."
+
+7. Ubah jadi bahan presentasi
+"Dari ringkasan risetku: [TEMPEL], susun kerangka presentasi 10 slide: masalah, pertanyaan, metode, temuan, keterbatasan, dan kesimpulan. Pakai kalimat singkat per slide."
+
+BONUS
+8. Kerangka tulisan: "Bantu aku menyusun kerangka makalah tentang [TOPIK] dengan bagian abstrak, pendahuluan, metode, temuan, pembahasan, dan kesimpulan. Isi tiap bagian dengan poin yang perlu kutulis, bukan paragraf jadi."
+9. Daftar sumber: "Ini daftar sumber yang sudah kukumpulkan: [TEMPEL]. Kelompokkan per tema, tandai yang saling mendukung dan yang bertentangan, dan sebutkan bagian mana yang masih kurang sumbernya."
+10. Latihan sidang: "Anggap kamu penguji. Dari ringkasan risetku: [TEMPEL], ajukan 10 pertanyaan sulit yang mungkin muncul, lalu beri catatan bagian mana jawabanku perlu diperkuat."
+
+Dari @adrianthe.ai
