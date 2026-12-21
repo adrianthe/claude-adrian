@@ -1,0 +1,10 @@
+CHECKLIST: CEK NOMOR HP + NIK LU DI GOOGLE
+
+1. Ketik nomor HP pakai tanda kutip, dua versi: "08xxxxxxxxxx" dan "628xxxxxxxxxx".
+2. Ketik nama lengkap pakai tanda kutip + kota. Cek sampai halaman 3.
+3. Tambahin filetype:pdf (contoh: "nama lengkap lu" filetype:pdf). Sering nemuin daftar hadir, lampiran, formulir panitia.
+4. Buka aplikasi Google > ketuk foto profil > Hasil tentang Anda. Ajuin penghapusan nomor/alamat dan nyalain notifikasi hasil baru. (Cek ketersediaan fitur di akun lu; Google Search Help)
+5. Hubungi panitia/pengunggah file buat nurunin file aslinya. Google cuma ngilangin dari hasil pencarian.
+6. Pakai nomor cadangan buat daftar hadir, formulir, lamaran online. Nomor utama buat OTP bank sama e-wallet aja.
+
+Catatan: situs pemerintah, pendidikan, berita biasanya nggak dihapus dari hasil Google.
