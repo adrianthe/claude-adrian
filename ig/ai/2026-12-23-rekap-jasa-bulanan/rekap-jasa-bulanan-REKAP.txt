@@ -1,0 +1,46 @@
+7 PROMPT + 4 BONUS REKAP SPREADSHEET JADI JASA
+dari @adrianthe.ai
+
+Cara pakai: tempel data kamu di bagian [KURUNG SIKU]. Jangan kirim data klien yang sensitif ke AI tanpa izin mereka. Cek ulang semua angka sebelum kirim ke klien. Hasil tiap orang beda.
+
+1. RAPIIN DATA MENTAH
+Ini data mentah dari spreadsheet: [TEMPEL DATA]. Rapikan jadi tabel: seragamkan format tanggal dan nominal, pisahkan kolom yang tercampur, jangan ubah angka apa pun. Tulis daftar perubahan yang kamu buat.
+Hasil: Tabel bersih plus catatan apa yang diubah.
+
+2. CARI YANG JANGGAL
+Periksa tabel ini: [TEMPEL TABEL]. Tandai baris duplikat, sel kosong, tanggal di luar bulan [BULAN], dan angka yang jauh beda dari baris lain. Cuma tandai, jangan perbaiki sendiri.
+Hasil: Daftar baris yang perlu kamu cek manual.
+
+3. REKAP PER KATEGORI
+Dari tabel ini [TEMPEL TABEL], hitung total per [KATEGORI] untuk bulan [BULAN]. Tampilkan sebagai tabel kecil, urutkan dari terbesar, dan sebutkan kolom mana yang kamu pakai.
+Hasil: Rekap siap tempel ke laporan.
+
+4. MINTA RUMUSNYA, BUKAN CUMA HASILNYA
+Aku pakai [EXCEL/GOOGLE SHEETS]. Kolom A tanggal, B kategori, C nominal. Buatkan rumus total per kategori per bulan, jelaskan tiap bagian rumus, dan kasih cara ngecek hasilnya.
+Hasil: Bulan depan tinggal salin, nggak bikin ulang.
+
+5. RINGKASAN BUAT KLIEN
+Dari rekap ini [TEMPEL REKAP], tulis ringkasan 5 kalimat untuk pemilik usaha yang nggak suka angka. Sebut 2 pos terbesar, 1 hal yang naik atau turun, dan 1 saran. Pakai angka dari rekap saja.
+Hasil: Laporan yang gampang dibaca, bukan tembok angka.
+
+6. CEK ULANG SEBELUM KIRIM
+Bandingkan ringkasan ini [TEMPEL RINGKASAN] dengan rekap [TEMPEL REKAP]. Tandai setiap kalimat atau angka yang tidak bisa dibuktikan dari rekap. Kalau tidak yakin, bilang tidak yakin.
+Hasil: Angka yang ngarang ketahuan sebelum klien lihat.
+
+7. PESAN PENAWARAN JASA
+Tulis pesan WhatsApp singkat untuk menawarkan jasa rekap bulanan ke pemilik [JENIS USAHA]. Sebut hasil yang mereka terima, tarif contoh [TARIF] per bulan, dan ajakan kirim data 1 bulan sebagai contoh.
+Hasil: Pesan siap kirim, tarifnya kamu tentuin sendiri.
+
+BONUS A. FORMAT LAPORAN
+Susun kerangka laporan rekap bulanan 1 halaman untuk usaha [JENIS USAHA]: judul, periode, tabel total per kategori, 3 catatan penting, dan saran bulan depan. Kosongkan angka, aku isi sendiri.
+
+BONUS B. CARA HITUNG TARIF
+Aku mau menawarkan jasa rekap bulanan. Bantu aku menghitung tarif: estimasi jam kerja [JAM] per klien, jumlah klien [JUMLAH], target pendapatan [TARGET]. Tampilkan hitungannya langkah demi langkah dan beri 3 pilihan tarif. Angkanya contoh, aku yang menentukan.
+
+BONUS C. CHECKLIST DATA DARI KLIEN
+Buat checklist data yang perlu kuminta dari klien usaha [JENIS USAHA] sebelum merekap: file apa, periode, format, dan hal yang harus dikonfirmasi kalau datanya tidak lengkap.
+
+BONUS D. BALASAN KLIEN
+Klien menanyakan angka di laporan rekap: [TEMPEL PERTANYAAN]. Tulis balasan WhatsApp yang sopan dan jelas, tunjukkan dari baris mana angka itu berasal, dan kalau ternyata ada salah, minta maaf singkat dan beri perbaikan.
+
+Simpan, cek ulang hasilnya, lalu pakai. @adrianthe.ai
