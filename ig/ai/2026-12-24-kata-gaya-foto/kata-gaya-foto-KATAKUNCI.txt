@@ -1,0 +1,24 @@
+DAFTAR KATA GAYA FOTO, EDIT, DAN BEDAH BUKU UNTUK CHATGPT
+dari @adrianthe.ai
+
+Catatan: ini bukan perintah resmi atau kode rahasia. Panduan resmi OpenAI bilang nggak perlu sintaks khusus, cukup jelaskan hal yang kelihatan (cahaya, bahan, warna, jenis foto). Tulis kata-kata ini di dalam kalimat biasa. Hasil tiap orang beda.
+
+A. CAHAYA DAN SUDUT
+softlight: cahaya lembut | hardlight: bayangan tegas | backlight: cahaya dari belakang | studio: seperti foto studio | lowkey: gelap dramatis | highkey: terang bersih | bokeh: latar jadi bulatan cahaya | shallowdof: objek fokus, latar blur | wideangle: ruang lebih luas | telephoto: perbesar tanpa banyak distorsi | lowangle: dari bawah | highangle: dari atas | pov: seolah dari matamu | overtheshoulder: dari balik bahu | goldenhour: cahaya hangat sore | flash: seperti difoto pakai flash | nightphoto: foto malam | moody: dramatis
+
+B. JENIS FOTO
+candid: spontan | headshot: foto profil | selfie | lifestyle: sehari-hari | corporate: profesional | editorial: ala majalah | luxury: elegan | ugc: ala rekaman orang biasa | rawphoto: natural | macro: detail dekat | fashion | foodphoto: foto makanan | productpremium: foto produk mewah | flatlay: dari atas | workspace: di meja kerja | cinematic: ala film | documentary: ala foto kehidupan nyata
+
+C. EDIT FOTO
+cleanbg: bersihkan latar | replacebg: ganti latar | removeobject: hapus satu objek | removepeople: hapus orang | restore: perbaiki foto lama | colorize: warnai foto hitam putih | bw: hitam putih | upscale: tingkatkan ketajaman | mockup: taruh di desain | poster | sticker | sketch | watercolor | comic | anime | pixelart | 3drender | beforeafter: sebelum dan sesudah
+
+D. BEDAH BUKU (upload foto buku dulu)
+summary | simple | chapters | keyideas | lessons | characters | timeline | quotes | glossary | infographic | presentation | mindmap | flashcards | quiz | worksheet | comparison | review | actionsteps
+
+CARA PAKAI
+1. Jadikan kalimat utuh. Contoh: "Ubah foto produk ini jadi gaya productpremium, cahaya softlight, latar bersih. Ubah cuma latar dan cahayanya, bentuk produk tetap sama."
+2. Sebut apa yang harus tetap sama (saran resmi OpenAI untuk edit gambar).
+3. Meleset? Tambah detail: cahaya dari mana, warna apa, jenis fotonya.
+4. Foto yang diupload harus yang kamu berhak pakai. Cek ringkasan buku ke bukunya.
+
+Kata-kata di atas daftar gaya racikan, bukan fitur resmi.
