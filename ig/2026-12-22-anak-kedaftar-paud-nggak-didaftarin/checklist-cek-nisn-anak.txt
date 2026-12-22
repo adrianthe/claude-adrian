@@ -1,0 +1,11 @@
+CHECKLIST: CEK NISN ANAK + CARA LAPOR
+
+1. Buka nisn.data.kemendikdasmen.go.id, pilih "Berdasarkan Nama".
+2. Isi nama lengkap anak, tempat tanggal lahir, dan nama ibu kandung. Klik "Cari Data Siswa".
+3. Lihat hasilnya: nama, NISN, sekolah asal, NPSN. Ada sekolah yang nggak pernah lu daftarin?
+4. Screenshot hasilnya (nama sekolah, NPSN, tanggal lu cek). Simpen.
+5. Siapin fotokopi KK dan catatan bahwa anak lu nggak pernah daftar di sekolah itu.
+6. Lapor lewat kanal resmi Kemendikdasmen (ULT: ult.kemendikdasmen.go.id), minta data anak dikoreksi. Bisa juga datengin dinas pendidikan setempat.
+7. Kalau harus ngasih fotokopi KK, tutup NIK dan data yang nggak perlu pakai stamp roller.
+
+Catatan: langkah 4-5 itu saran praktis dari panduan media, bukan aturan resmi. Motif kuota murid itu dugaan, bukan putusan.
