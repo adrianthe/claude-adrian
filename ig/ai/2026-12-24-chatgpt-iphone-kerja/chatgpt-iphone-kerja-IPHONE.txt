@@ -1,0 +1,54 @@
+15 PERINTAH CHATGPT IPHONE BUAT RUTINITAS KERJA
+dari @adrianthe.ai
+
+Cara pakai: ganti bagian [KURUNG SIKU] dengan isi kamu. Fitur ini untuk pengguna ChatGPT Plus dan Pro di iPhone (catatan rilis OpenAI, 17/12/2026). Hubungkan dulu: minta ChatGPT connect, atau buka Plugin directory, pilih app, cek izin. Alarm dari ChatGPT diatur lewat plugin Alarms dan tidak muncul di app Jam. Hasil tiap orang beda, cek hasilnya sekali di awal.
+
+1. KONTAK JADI PENGINGAT
+Cari kontak [NAMA] di ponselku, lalu buat pengingat untuk menelepon dia hari [HARI] jam [JAM] soal [TOPIK].
+Hasil: Pengingat telepon langsung jadi, tanpa buka dua app.
+
+2. PECAH TUGAS JADI PENGINGAT
+Aku harus menyelesaikan [TUGAS] sebelum [TANGGAL]. Pecah jadi 4 langkah kecil dan buat pengingat untuk tiap langkah dengan jam yang masuk akal.
+Hasil: Satu tugas besar jadi langkah yang kelihatan.
+
+3. ALARM BANGUN RAPAT PAGI
+Setel alarm jam [JAM] untuk bersiap rapat [NAMA RAPAT], dan buat pengingat 15 menit sebelumnya untuk cek bahan.
+Hasil: Ingat: alarm ini tidak muncul di app Jam.
+
+4. RUTINITAS PULANG KERJA
+Jam [JAM] nanti ingatkan aku menutup laptop, balas pesan yang belum terjawab, dan siapkan daftar tugas besok.
+Hasil: Hari kerja punya garis akhir yang jelas.
+
+5. MATIKAN LAMPU SEBELUM TIDUR
+Matikan lampu [NAMA LAMPU] di Home dan ingatkan aku jam [JAM] untuk menaruh HP jauh dari tempat tidur.
+Hasil: Butuh perangkat Home yang sudah terhubung.
+
+6. CEK JADWAL HARI INI
+Lihat pengingat yang kupunya untuk hari ini, urutkan dari yang paling mendesak, dan kasih tahu mana yang bisa digeser.
+
+7. TELEPON BALIK
+Cari kontak [NAMA] lalu buat pengingat jam [JAM] untuk telepon balik soal [TOPIK], tulis satu kalimat pembuka yang sopan.
+
+8. PENGINGAT MINUM DAN ISTIRAHAT
+Buat pengingat tiap 2 jam dari jam 09.00 sampai 17.00 untuk berdiri dan minum air.
+
+9. ALARM CADANGAN
+Setel alarm jam [JAM] sebagai cadangan, dan ingatkan aku untuk cek app Jam bahwa alarm utamaku tetap menyala.
+
+10. PERSIAPAN PERJALANAN DINAS
+Aku berangkat [TANGGAL]. Buat pengingat H-2 cek dokumen, H-1 packing, dan hari H jam [JAM] berangkat ke bandara.
+
+11. TAGIHAN BULANAN
+Buat pengingat tiap tanggal [TANGGAL] untuk bayar [TAGIHAN] dan satu hari sebelumnya untuk cek saldo.
+
+12. ULANG TAHUN KONTAK
+Cari kontak [NAMA] dan buat pengingat H-1 ulang tahunnya untuk kirim ucapan.
+
+13. MALAM SEBELUM RAPAT BESAR
+Malam sebelum rapat [NAMA RAPAT] ingatkan aku jam [JAM] untuk baca ulang bahan dan siapkan 3 pertanyaan.
+
+14. LAMPU MODE FOKUS
+Matikan lampu [NAMA LAMPU] di Home jam [JAM] dan ingatkan aku mulai sesi fokus 45 menit.
+
+15. EVALUASI MINGGUAN
+Tiap Jumat jam [JAM] ingatkan aku menulis 3 hal yang selesai dan 3 hal untuk minggu depan.
