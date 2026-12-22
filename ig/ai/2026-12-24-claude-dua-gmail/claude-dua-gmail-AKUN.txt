@@ -1,0 +1,34 @@
+10 PROMPT ATUR EMAIL DAN JADWAL PAKAI CLAUDE
+dari @adrianthe.ai
+
+Catatan: fitur multi akun Google (Gmail, Calendar, Drive) di Claude masih beta (diumumkan 16/12/2026). Tambah akun lewat Customize > Add another account. Isi [kurung siku] pakai kondisimu. Cek hasilnya sebelum kamu balas atau kirim apa pun.
+
+1. Gabung dua kalender
+Lihat kalender kerja dan kalender pribadiku minggu ini. Cari 3 slot 1 jam yang kosong di dua-duanya, dan tandai hari yang paling padat.
+
+2. Cari email lintas akun
+Cari semua email tentang [TOPIK] dari kedua akun Gmail-ku dalam 30 hari terakhir. Urutkan per tanggal dan tulis akun asalnya.
+
+3. Rangkum dokumen Drive
+Cari dokumen soal [PROYEK] di Drive-ku, rangkum jadi 5 poin, dan sebutkan nama file serta akun asalnya.
+
+4. To-do mingguan
+Dari email dan kalender dua akunku, susun daftar to-do minggu ini per hari. Tandai yang punya tenggat dan yang butuh balasan.
+
+5. Email yang belum dibalas
+Cari email di dua akunku 7 hari terakhir yang kelihatannya butuh balasan tapi belum aku balas. Urutkan dari yang paling mendesak.
+
+6. Draf balasan
+Dari email [PENGIRIM/SUBJEK], tulis 2 draf balasan: satu singkat, satu lebih rinci. Nada sopan dan santai. Jangan kirim, kasih ke aku dulu.
+
+7. Persiapan rapat
+Lihat rapat [NAMA RAPAT] di kalenderku. Cari email dan dokumen terkait di dua akun, lalu susun ringkasan 5 poin dan 3 pertanyaan yang perlu aku siapkan.
+
+8. Tenggat yang bentrok
+Cek semua tenggat dan rapat dua minggu ke depan di dua kalenderku. Tunjukkan yang bentrok dan usulkan cara menggesernya.
+
+9. Rekap mingguan
+Dari email dan kalender dua akunku, tulis rekap singkat minggu lalu: apa yang selesai, apa yang tertunda, apa yang perlu ditindaklanjuti.
+
+10. Bersih-bersih kotak masuk
+Dari email [AKUN] 30 hari terakhir, kelompokkan jadi: penting, newsletter, notifikasi, lainnya. Sarankan mana yang aman diarsipkan, tapi jangan hapus apa pun.
