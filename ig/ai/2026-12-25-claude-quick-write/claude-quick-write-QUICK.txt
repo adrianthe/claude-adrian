@@ -1,0 +1,36 @@
+10 PROMPT NULIS CEPAT PAKAI CLAUDE QUICK WRITE
+dari @adrianthe.ai
+
+Cara pakai: nyalakan Quick write di Claude Desktop (Settings > Desktop app > Quick write > Dictate anywhere, beta). Untuk 1-3 pakai dikte (tahan tombol dikte, lalu ngomong). Untuk 4-10 blok teksnya dulu, tahan tombol Speak atau Type, lalu bilang/ketik perintahnya. Cek hasilnya sebelum kamu kirim.
+
+1. DIKTE BALASAN EMAIL
+Ngomong santai aja: "Halo [Nama], soal [topik], tolong konfirmasi [hal yang diminta] sebelum [tanggal], terima kasih."
+
+2. DIKTE CATATAN RAPAT
+Ngomong urut: keputusan, siapa pegang tugas, tenggatnya. Biarkan Clean up dictation merapikan.
+
+3. DIKTE IDE MENTAH
+Ngomong bebas 1 menit soal idemu. Nanti blok hasilnya dan pakai prompt 9.
+
+4. RAPIKAN CATATAN
+"Rapikan jadi 5 poin, tulis siapa yang pegang tugas dan tenggatnya."
+
+5. PENDEKIN
+"Jadikan 3 kalimat, makna tetap sama."
+
+6. RAMAHIN NADANYA
+"Ubah nadanya jadi lebih ramah tapi tetap sopan dan jelas."
+
+7. TERJEMAH
+"Terjemahkan ke bahasa Inggris yang sopan dan singkat."
+
+8. PERBAIKI TYPO
+"Perbaiki ejaan dan tanda baca saja, jangan ubah isi."
+
+9. IDE MENTAH JADI DRAF
+"Ubah jadi draf pesan singkat: pembuka, inti, ajakan bertindak."
+
+10. TEGASKAN PERMINTAAN
+"Tulis ulang supaya permintaannya jelas di kalimat pertama, lengkap dengan batas waktunya."
+
+Catatan: Quick write masih beta, nggak jalan di terminal dan kolom password, dan tiap permintaan dihitung ke batas pemakaianmu. Sumber: support.claude.com/en/articles/18981055
