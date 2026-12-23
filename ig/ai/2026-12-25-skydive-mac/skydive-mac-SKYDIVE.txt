@@ -1,0 +1,36 @@
+10 PROMPT TUGAS AMAN BUAT CHATGPT SKYDIVE DI MAC
+dari @adrianthe.ai
+
+Catatan: Skydive dirilis OpenAI 14/12/2026 di aplikasi ChatGPT desktop (Mac, lalu Windows 18/12). Paket awal: Pro dan Business Premium. Daftar aman vs jangan di bawah adalah saran racikan sendiri, bukan aturan OpenAI. Isi [kurung siku] pakai kondisimu. Berhenti kapan saja: tombol stop, Escape dua kali, atau gerakin mouse.
+
+1. Rapiin screenshot
+Pindahin file screenshot di Desktop ke folder per bulan. Jangan hapus file apa pun.
+
+2. Rapiin Downloads
+Kelompokkan file di folder Downloads ke subfolder per jenis (dokumen, gambar, installer). Cuma pindahin, jangan hapus.
+
+3. Salin data
+Salin 10 baris pertama dari [FILE/SHEET] ke [TABEL TUJUAN]. Berhenti sebelum klik Simpan.
+
+4. Ganti nama file
+Ganti nama file di folder [FOLDER] jadi format tanggal-judul. Tunjukin dulu daftar nama barunya, tunggu aku setuju.
+
+5. Ngajarin aplikasi
+Tunjukin di layar tombol buat [FITUR] di [APLIKASI]. Jangan klik, cukup tandain.
+
+6. Cari setelan
+Cari setelan [NAMA SETELAN] di aplikasi ini dan tunjukin langkahnya. Jangan ubah apa pun.
+
+7. Isi formulir draf
+Isi formulir ini pakai data dari [CATATAN]. Berhenti sebelum tombol Kirim, aku cek dulu.
+
+8. Rangkum layar
+Baca halaman yang kebuka sekarang dan rangkum jadi 5 poin. Jangan klik apa pun.
+
+9. Bandingin dua jendela
+Bandingin isi dua jendela yang kebuka, tulis perbedaannya dalam tabel. Jangan ubah isi jendela mana pun.
+
+10. Cek sebelum lanjut
+Sebelum kamu lakuin langkah berikutnya, tulis dulu apa yang mau kamu klik dan kenapa. Tunggu aku bilang lanjut.
+
+Jangan dulu diserahin penuh: bayar tagihan, transfer, checkout belanja, kirim pesan penting, hapus file permanen.
