@@ -1,0 +1,41 @@
+7 PROMPT + 3 BONUS UBAH CATATAN KERJA JADI SOP
+dari @adrianthe.ai
+
+Cara pakai: tempel catatanmu di bagian [KURUNG SIKU]. Jangan tempel data rahasia perusahaan atau data pelanggan ke AI tanpa izin. Cek ulang SOP hasilnya sebelum dipakai orang lain. Hasil tiap orang beda.
+
+1. CATATAN ACAK JADI LANGKAH
+Ini catatan kerjaku soal [NAMA TUGAS]: [TEMPEL CATATAN]. Susun jadi SOP berurutan: tujuan, bahan yang disiapkan, langkah bernomor. Jangan tambah langkah yang tidak ada di catatan, tulis [TANYA] kalau ada bagian yang kurang jelas.
+Hasil: SOP kasar yang masih jujur sama catatanmu.
+
+2. BIAR AI YANG NANYA BALIK
+Aku mau bikin SOP [NAMA TUGAS]. Tanya aku satu pertanyaan per giliran, sampai kamu tahu semua langkah, alat, dan kebiasaan kecil yang biasa kulakukan tanpa sadar. Setelah 10 pertanyaan, rangkum jadi draf SOP.
+Hasil: Kebiasaan yang cuma ada di kepalamu ikut keluar.
+
+3. KALAU ADA YANG MELESET
+Dari SOP ini [TEMPEL SOP], buat bagian pengecualian: 5 hal yang paling mungkin salah, tandanya apa, dan langkah yang diambil. Pakai situasi yang masuk akal buat [JENIS KERJAAN], jangan karang aturan perusahaan.
+Hasil: Orang pengganti nggak panik pas ada yang aneh.
+
+4. CHECKLIST SATU HALAMAN
+Ubah SOP ini [TEMPEL SOP] jadi checklist satu halaman: maksimal 12 butir, tiap butir diawali kata kerja, dan beri kotak centang. Pisahkan jadi sebelum mulai, saat jalan, dan sebelum selesai.
+Hasil: Versi cepat yang dibuka tiap hari.
+
+5. DARI REKAMAN ATAU TRANSKRIP
+Ini transkrip aku menjelaskan cara kerja ke temanku: [TEMPEL TRANSKRIP]. Buang kalimat basa-basi, urutkan jadi langkah, dan tandai bagian yang aku sebut samar seperti 'biasanya' atau 'terserah'.
+Hasil: Cukup ngomong sambil kerja, SOP-nya jadi belakangan.
+
+6. UJI PAKAI ORANG BARU
+Kamu berperan jadi karyawan baru yang belum pernah ngerjain ini. Baca SOP ini [TEMPEL SOP], lalu sebutkan semua langkah yang menurutmu membingungkan atau butuh akses yang belum dijelaskan. Beri 5 pertanyaan yang pasti dia tanyakan.
+Hasil: Lubang SOP ketahuan sebelum orangnya benar-benar mulai.
+
+7. PESAN SERAH TERIMA CUTI
+Dari SOP ini [TEMPEL SOP], tulis pesan serah terima untuk [NAMA PENGGANTI] selama aku cuti tanggal [TANGGAL]. Isi: 3 tugas yang wajib jalan, jam pentingnya, siapa yang dihubungi kalau mentok, dan link atau file yang dibutuhkan.
+Hasil: Pesan siap kirim sebelum kamu berangkat.
+
+BONUS A. VARIAN ADMIN
+Dari catatan kerja admin ini [TEMPEL CATATAN], susun SOP rutin harian, mingguan, dan akhir bulan. Pisahkan tugas yang butuh persetujuan atasan dari yang bisa jalan sendiri. Tandai [TANYA] untuk bagian yang belum jelas.
+
+BONUS B. VARIAN OLSHOP
+Dari catatan cara aku proses pesanan ini [TEMPEL CATATAN], susun SOP dari pesanan masuk, cek stok, packing, input resi, sampai balas komplain. Sertakan checklist packing dan 3 contoh balasan pembeli yang kecewa.
+
+BONUS C. VARIAN FREELANCE
+Dari catatan cara aku ngerjain proyek klien ini [TEMPEL CATATAN], susun SOP dari brief, revisi, sampai serah file. Sertakan daftar pertanyaan brief dan pesan konfirmasi revisi yang sopan.
