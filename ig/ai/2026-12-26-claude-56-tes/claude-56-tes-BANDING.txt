@@ -1,0 +1,45 @@
+LEMBAR TES 5 TUGAS: BANDINGIN CLAUDE 5.6 DENGAN KEBIASAANMU
+dari @adrianthe.ai
+
+Cara pakai: jalankan 5 tugas di bawah dengan input yang SAMA di model lama dan Claude 5.6 (Opus atau Sonnet). Nilai tiap hasil 1 sampai 5 pakai rubrik di bawah. Ini racikan sendiri, bukan hasil uji resmi. Hasil tiap orang beda.
+
+TES 1. EMAIL YANG SUSAH
+Tulis balasan ke klien yang minta diskon 30% padahal sudah deal. Nada sopan, tegas, tawarkan 1 alternatif. Maks 120 kata.
+Perhatikan: tegas tanpa jadi kasar?
+
+TES 2. RINGKAS DOKUMEN PANJANG
+Ringkas dokumen ini jadi 5 poin. Lalu sebut 2 hal penting yang mungkin terlewat. [tempel dokumen]
+Perhatikan: ada yang penting kebuang?
+
+TES 3. RAPIKAN DATA BERANTAKAN
+Rapikan daftar ini jadi tabel: nama, tanggal, nominal. Tandai baris yang janggal, jangan ditebak. [tempel data]
+Perhatikan: baris janggal ditandai atau dikarang?
+
+TES 4. RENCANA KERJA
+Susun rencana kerja minggu ini dari daftar tugas ini. Kasih estimasi waktu tiap tugas dan sebut asumsinya. [tempel tugas]
+Perhatikan: estimasinya masuk akal buatmu? (Changelog Claude 21/12/2026 menyebut model baru memberi estimasi waktu kerja yang lebih realistis, cek sendiri.)
+
+TES 5. CEK LOGIKA
+Baca rencana ini. Cari 3 celah logika atau asumsi yang belum teruji, urut dari yang paling berisiko. [tempel rencana]
+Perhatikan: celahnya nyata atau cuma basa-basi?
+
+RUBRIK (nilai 1-5 per pertanyaan)
+1. Bisa langsung dipakai tanpa diedit?
+2. Ada yang dikarang?
+3. Lebih hemat waktumu?
+
+TABEL NILAI
+Tes | Model lama | Claude 5.6
+1 Email | _ | _
+2 Ringkas | _ | _
+3 Data | _ | _
+4 Rencana | _ | _
+5 Logika | _ | _
+Total | _ | _
+
+BONUS
+- Pakai tugas dari kerjaan minggu lalu, bukan contoh karangan.
+- Jangan tempel data rahasia klien atau data pribadi.
+- Ulang tes yang sama bulan depan, lihat apakah penilaianmu berubah.
+
+Sumber: claude.com/changelog (21/12/2026).
