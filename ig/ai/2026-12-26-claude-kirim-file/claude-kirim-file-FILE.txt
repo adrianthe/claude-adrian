@@ -1,0 +1,26 @@
+4 PROMPT ALUR KERJA FILE BUAT CLAUDE + 6 BONUS
+dari @adrianthe.ai
+
+Catatan: fitur transfer file lewat connector dirilis Anthropic 18/12/2026 (catatan rilis: claude.com/changelog/files-now-work-with-connectors). Jalan di aplikasi terhubung yang sudah mendukung file, dan Claude minta izin sebelum kirim file pertama ke tiap aplikasi. Daftar prompt di bawah racikan sendiri, bukan daftar resmi. Isi [kurung siku] pakai kondisimu.
+
+1. Simpan hasil kerja
+Simpan file [JENIS FILE] yang barusan kamu bikin ke [APLIKASI TUJUAN], di folder [NAMA FOLDER]. Kasih tahu aku nama file akhirnya.
+
+2. Ambil file lama
+Ambil file [NAMA FILE] dari [APLIKASI], rangkum jadi 5 poin, lalu tandai bagian yang perlu aku putuskan.
+
+3. Edit lalu kembaliin
+Ambil [NAMA FILE], rapiin bahasanya tanpa ngubah isi, simpan sebagai file baru berakhiran -revisi. Jangan timpa file asli.
+
+4. Bagi file ke tim
+Kirim ringkasan rapat tadi sebagai file ke [APLIKASI TIM], nama filenya tanggal-judul. Tunjukin nama dan tujuannya dulu, tunggu aku setuju.
+
+BONUS
+5. Bandingin dua versi: Ambil [FILE A] dan [FILE B] dari [APLIKASI], tulis tabel beda isinya.
+6. Judul rapi: Cek nama file di folder [FOLDER] dan usulin format nama yang konsisten. Jangan ganti dulu, kasih daftarnya.
+7. Arsip bulanan: Kumpulin laporan bulan ini dari [APLIKASI], gabung jadi satu ringkasan, simpan di folder arsip.
+8. Draf email dari file: Ambil [FILE], bikin draf email dari isinya, simpan draf sebagai file teks.
+9. Cek kelengkapan: Baca [FILE] dan sebut bagian yang kosong atau belum jelas sebelum aku kirim ke orang lain.
+10. Versi singkat: Ambil [FILE], bikin versi 1 halaman buat dibaca atasan, simpan di samping file asli.
+
+Tips: baca izin yang muncul sebelum setuju, simpan sebagai file baru dulu, dan hasil tiap orang beda.
