@@ -1,0 +1,22 @@
+3 PROMPT TUGAS GEMINI HELIUM + BONUS
+dari @adrianthe.ai
+
+Catatan: prompt racikan aku, bukan daftar resmi Google. Ganti isian [KURUNG SIKU] sesuai kerjaanmu. Hasil tiap orang beda.
+
+1. RAPIIN CATATAN
+Ini catatan rapat mentah: [TEMPEL CATATAN]. Ubah jadi: 1) ringkasan 5 poin, 2) daftar keputusan, 3) tugas per orang beserta tenggat. Kalau ada yang nggak jelas, tandai, jangan ditebak.
+
+2. BANDINGIN OPSI
+Aku lagi milih antara [OPSI A], [OPSI B], [OPSI C] buat [TUJUAN]. Buat tabel perbandingan harga, kelebihan, kekurangan. Lalu rekomendasi satu pilihan beserta alasannya. (Cek harga ke situs resmi dulu.)
+
+3. RENCANA SEMINGGU
+Aku punya kerjaan: [DAFTAR KERJAAN] dan tenggat: [TENGGAT]. Susun rencana per hari Senin sampai Jumat, urut dari yang paling mendesak, sisakan waktu cadangan tiap hari.
+
+BONUS
+4. Ubah email panjang ini jadi 3 poin dan 1 balasan singkat: [EMAIL]
+5. Dari daftar belanja/pengeluaran ini, kelompokkan per kategori dan tandai yang bisa dihemat: [DAFTAR]
+6. Buat checklist persiapan [ACARA] dari H-7 sampai hari H.
+7. Baca dokumen ini lalu tulis 5 pertanyaan yang harus aku tanyakan sebelum setuju: [DOKUMEN]
+8. Susun materi presentasi 5 slide tentang [TOPIK], tiap slide judul + 3 poin.
+
+Sumber info model: blog.google (Gemini Helium, 18/12/2026).
