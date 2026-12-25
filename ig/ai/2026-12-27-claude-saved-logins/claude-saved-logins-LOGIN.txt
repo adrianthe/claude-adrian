@@ -1,0 +1,32 @@
+CHECKLIST AMAN TITIP LOGIN KE AI (CLAUDE) + 5 TIPS
+dari @adrianthe.ai
+
+Catatan: fitur saved logins untuk tugas browser Claude dirilis 18/12/2026 (catatan rilis: claude.com/changelog/saved-logins-for-browser-tasks). Statusnya beta, bertahap di paket Pro, Max, Ultra di AS. Menurut catatan rilis: browser yang memasukkan password, kolom password disembunyikan dari Claude; mode bawaan mengunci password pakai passkey dan kamu setujui tiap login; di mode "Always allow" Anthropic memegang kunci enkripsi dan bisa membuka password; banyak bank dan penyedia single sign-on tidak bisa disimpan. Daftar di bawah racikan sendiri, bukan daftar resmi.
+
+SEBELUM KAMU SIMPAN LOGIN
+[ ] Akun ini dampaknya kecil kalau sampai bocor?
+[ ] Tugasnya rutin dan jelas (cek dashboard, ambil laporan, isi form yang sama)?
+[ ] Akun ini nggak jadi kunci reset akun lain (bukan email utama)?
+[ ] Akun ini bukan akun kantor atau klien yang punya aturan sendiri?
+[ ] Kamu paham bedanya mode bawaan (setujui tiap login) dan "Always allow"?
+[ ] Kamu tahu cara cabut akses kalau ragu (cek Help Center Claude)?
+
+JANGAN DITITIP DULU
+- Bank dan dompet digital
+- Email utama
+- Akun kantor atau klien
+- Akun yang menyimpan data pribadi sensitif
+
+BOLEH DICOBA (1 AKUN DULU)
+- Dashboard tools yang kamu cek rutin
+- Portal langganan
+- Akun uji yang memang dibuat buat otomatisasi
+
+5 TIPS
+1. Mulai dari 1 akun berisiko rendah, lihat hasilnya dulu.
+2. Pakai mode bawaan, jangan buru-buru "Always allow".
+3. Kasih tugas yang spesifik, misal: "Masuk ke [SITUS], ambil angka [X] hari ini, rangkum 3 baris. Jangan klik apa pun yang mengubah data."
+4. Cek hasil kerja pertama sendiri sebelum dijadikan rutinitas.
+5. Fitur masih beta dan belum merata: kalau tombol simpan nggak muncul, itu wajar.
+
+Hasil tiap orang beda.
