@@ -1,0 +1,21 @@
+4 PROMPT MARKETING TANPA TIM
+dari @adrianthe.ai
+
+Catatan: ini racikan aku buat niru cara kerja ChatGPT for Marketing (OpenAI, 18/12/2026) tanpa plugin. Bukan fitur resmi. Hasil tiap orang beda. Jangan tempel data pelanggan pribadi.
+
+1. PANDUAN BRAND
+Dari 5 contoh postingan ini, rangkum panduan brand: gaya bahasa, target pembeli, 5 kata khas, 5 hal yang dihindari. Contoh: [TEMPEL 5 POSTINGAN]
+
+2. RISET DARI ULASAN
+Dari ulasan ini, cari 5 keluhan dan 5 alasan beli yang paling sering. Kutip kalimat asli buat tiap poin. Ulasan: [TEMPEL ULASAN]
+
+3. IDE JADI BRIEF
+Pakai panduan brand di atas, ubah ide [IDE] jadi brief 1 halaman: tujuan, target, pesan utama, 3 format konten, ajakan bertindak.
+
+4. EVALUASI HASIL
+Ini hasil 3 konten terakhir: [ANGKA DARI DASHBOARD]. Mana yang paling jalan, kenapa menurutmu, dan 2 hal yang dicoba minggu depan.
+
+BONUS
+5. Minta 10 judul konten dari satu keluhan pembeli, pakai gaya brand di atas.
+6. Minta versi singkat brief buat dikasih ke freelancer: maks 150 kata.
+7. Minta checklist cek sebelum posting: klaim berlebihan, janji hasil, ejaan nama produk.
