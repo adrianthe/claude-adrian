@@ -1,0 +1,27 @@
+CHECKLIST CEK DAN BERSIHIN LABEL NOMOR
+dari @adrianthe_
+
+CEK LABELNYA
+[ ] Buka Getcontact, masuk ke akun nomor lu sendiri
+[ ] Cari menu Tag Saya (My Tags), pilih Lihat Semua (Show All)
+[ ] Catat label yang salah atau nggak pantes
+
+HAPUS YANG NGGAK PANTES
+[ ] Geser labelnya ke kiri sampai muncul ikon tempat sampah
+[ ] Pilih alasannya, lalu konfirmasi
+[ ] Salah hapus? Buka Tag Terhapus (Deleted Tags) di bagian bawah, lalu tampilkan lagi
+
+KALAU NGGAK MAU NOMOR LU BISA DICARI
+[ ] Bersihin label dulu, karena setelah visibilitas mati lu nggak bisa lihat label baru
+[ ] Matiin Search Visibility di pengaturan, atau lewat situs resmi getcontact.com/manage
+[ ] Tunggu sekitar 1 sampai 3 jam sampai perubahannya aktif
+[ ] Catatan: lu juga nggak dapet pemberitahuan lagi kalau nomor lu dicari orang
+
+BIAR NGGAK KEJADIAN LAGI (saran gua)
+[ ] Nomor utama cuma buat keluarga dan bank
+[ ] Nomor kedua buat daftar online, jualan, dan formulir
+[ ] Daftarin nomor kedua pakai NIK lu sendiri
+[ ] Jaga dua nomornya tetap aktif
+
+Nama menu bisa beda tiap versi aplikasi.
+Sumber: CNN Indonesia 29/01/2026 dan Agustus 2023, detikInet 25/02/2025.
