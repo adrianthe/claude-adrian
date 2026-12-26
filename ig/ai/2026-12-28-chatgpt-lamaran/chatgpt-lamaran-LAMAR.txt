@@ -1,0 +1,41 @@
+5 PROMPT CARI KERJA + TEMPLATE TABEL PELACAK
+dari @adrianthe.ai
+
+Racikan aku, bukan fitur resmi ChatGPT. Hasil tiap orang beda. Cek ulang fakta di CV dan surat sebelum dikirim. Jangan tempel nomor KTP, rekening, atau alamat rumah.
+
+1. SISTEM CARI KERJA
+Kamu strategis karier dan rekruter senior. Susun sistem cari kerja untuk posisi [target]. Dari riwayat kerjaku [tempel], buat daftar perusahaan, ritme lamaran mingguan, versi CV, rencana kontak, tabel pelacak, dan review tiap Jumat.
+Hasil: Satu rencana, bukan lamar asal-asalan.
+
+2. PEMBACA LOWONGAN
+Kamu rekruter yang biasa nulis lowongan. Bedah lowongan ini: syarat wajib vs pelengkap, masalah di balik posisinya, kata kunci filternya. Bandingkan dengan CV-ku, sebut celahnya, lalu nilai layak dilamar atau tidak. [tempel lowongan + CV]
+Hasil: Tahu lowongan mana yang layak waktumu.
+
+3. PENYESUAI CV
+Kamu editor CV dan mantan manajer perekrutan. Sesuaikan CV-ku ke lowongan ini tanpa mengubah fakta. Beri ringkasan baru, poin pengalaman lebih tajam, daftar skill, bagian yang dibuang, dan catatan alasan tiap perubahan. [tempel CV + lowongan]
+Hasil: CV pas per lowongan, faktanya tetap benar.
+
+4. TABEL PELACAK
+Kamu manajer operasional untuk cari kerjaku. Buat tabel pelacak yang bisa ditempel ke spreadsheet: perusahaan, posisi, sumber, tanggal, versi CV, kontak, status, langkah berikutnya. Tulis juga aturan kapan follow-up dan kapan berhenti.
+Hasil: Nggak ada lamaran yang kelupaan.
+
+5. SURAT LAMARAN
+Kamu manajer perekrutan yang cuma skim surat sekilas. Tulis surat lamaran singkat dari CV-ku dan satu cerita nyata. Beri 3 kalimat pembuka, isi di bawah 160 kata, kalimat penutup yakin, dan versi untuk email. [tempel CV + lowongan + ceritamu]
+Hasil: Surat singkat yang nggak generik.
+
+BONUS 1: TEMPLATE TABEL PELACAK (tempel ke spreadsheet, pisahkan kolom dengan tab)
+Perusahaan | Posisi | Sumber lowongan | Tanggal kirim | Versi CV | Kontak | Status | Langkah berikutnya | Tanggal follow-up
+
+Status yang dipakai: Belum kirim, Terkirim, Dihubungi, Interview, Ditolak, Ditutup.
+
+BONUS 2: PROMPT FOLLOW-UP
+Kamu manajer perekrutan yang sibuk. Tulis pesan follow-up singkat (maks 70 kata) untuk lamaran [posisi] di [perusahaan] yang kukirim [tanggal]. Nada sopan, tidak menuntut, sebut satu alasan aku cocok. Beri versi email dan versi LinkedIn.
+
+BONUS 3: PROMPT PERSIAPAN INTERVIEW
+Kamu pewawancara untuk posisi [posisi]. Dari lowongan dan CV-ku [tempel], buat 8 pertanyaan yang mungkin muncul, urut dari yang paling mungkin. Untuk tiap pertanyaan, kasih kerangka jawaban 3 poin dari pengalamanku. Tandai bagian yang perlu bukti nyata.
+
+BONUS 4: PROMPT REVIEW MINGGUAN
+Ini tabel pelacak lamaranku minggu ini [tempel]. Hitung berapa yang terkirim, dibalas, dan ditolak. Versi CV mana yang paling sering dibalas? Beri 3 saran untuk minggu depan.
+
+Simpan, dan kirim ke temen yang lagi cari kerja.
+@adrianthe.ai
