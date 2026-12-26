@@ -1,0 +1,18 @@
+10 PROMPT TABEL CLAUDE SHEETS UNTUK USAHA KECIL
+dari @adrianthe.ai
+
+Cara pakai: buka chat baru di Claude (paket Free juga bisa, Claude Sheets GA 17/12/2026 menurut changelog resmi Claude), tempel prompt, ganti [KURUNG SIKU] sesuai usahamu. Cek rumus di beberapa sel sebelum dipakai. Jangan masukin data pelanggan sensitif. Prompt ini racikan aku, hasil tiap orang beda.
+
+5 DARI CAROUSEL
+1. Tracker calon pembeli: kolom nama, asal kontak, tanggal chat, status, tindak lanjut + tab ringkasan per status.
+2. Budget bulanan: pemasukan [ANGKA], kategori kebutuhan, cicilan, tabungan, hiburan, sisa otomatis.
+3. Hitung harga jual: modal bahan, ongkos kemas, biaya lain, margin [PERSEN], laba per pcs.
+4. Catatan stok: stok awal, masuk, keluar, stok sekarang, warnai yang di bawah batas minimal.
+5. Kalender konten 30 hari: tanggal, platform, topik, format, status + hitung tayang per minggu.
+
+5 BONUS
+6. Buatin spreadsheet catat utang piutang: nama, jumlah, tanggal pinjam, jatuh tempo, status lunas. Tandai yang lewat jatuh tempo.
+7. Buatin spreadsheet rekap penjualan harian untuk [JENIS USAHA]. Tab ringkasan: total per minggu dan produk paling laku.
+8. Buatin spreadsheet jadwal shift [JUMLAH] karyawan untuk 1 minggu, tanpa ada yang kerja dua shift sehari.
+9. Buatin spreadsheet hitung titik impas: biaya tetap [ANGKA], harga jual, modal per pcs. Tampilkan berapa pcs yang harus terjual.
+10. Buatin spreadsheet daftar supplier: nama, barang, harga terakhir, lead time, catatan kualitas, urut dari yang paling murah.
