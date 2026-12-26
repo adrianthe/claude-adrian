@@ -1,0 +1,29 @@
+15 KALIMAT PEMBUKA BUAT NGOBROL SAMBIL NUNJUKIN KAMERA KE CHATGPT
+dari @adrianthe.ai
+
+Cara pakai: buka mode suara di app ChatGPT (iOS atau Android), nyalain kamera atau bagi layar, lalu ucapkan kalimat di bawah. Ganti [KURUNG SIKU] sesuai kebutuhan. Fitur video dan layar tersedia di paket Plus dan Pro (catatan rilis OpenAI 18/12/2026); Free dan Go suara saja. Jangan arahin kamera ke KTP, kartu bank, atau kode OTP. Cek lagi jawabannya sebelum dipakai. Hasil tiap orang beda.
+
+DAPUR DAN BELANJA
+1. Aku arahin kamera ke menu. Pilihan mana yang cocok buat [PANTANGAN MAKAN]?
+2. Ini isi kulkasku. Kasih 3 ide masakan 20 menit dari bahan yang kelihatan.
+3. Ini label belanjaan. Bacain bahan utamanya dan bilang kalau ada yang perlu aku waspadai soal [ALERGI].
+4. Aku lagi di rak ini. Bandingin dua produk yang aku pegang dari sisi bahan dan ukuran, tanpa nyebut mana yang terbaik.
+
+DOKUMEN DAN CATATAN
+5. Ini tagihanku. Jelasin tiap baris pakai bahasa biasa.
+6. Ini surat dari [PENGIRIM]. Intinya apa dan apa yang harus aku lakuin sebelum [TANGGAL]?
+7. Ini catatan tulisan tanganku. Ketik ulang rapi, tandai kata yang kamu ragu.
+8. Ini whiteboard rapat tadi. Ubah jadi daftar tugas, siapa mengerjakan apa kalau tertulis.
+
+HP DAN LAYAR
+9. Aku bagi layar. Pandu aku satu langkah per giliran buat [TUJUAN SETELAN], tunggu aku bilang udah.
+10. Aku bagi layar yang ada pesan error. Artinya apa dan apa yang aku cek dulu?
+11. Aku bagi layar spreadsheet ini. Rumus di kolom [KOLOM] ngapain, dan kenapa hasilnya salah?
+12. Aku bagi layar halaman ini. Rangkum isinya jadi 5 poin.
+
+BENDA SEKITAR
+13. Ini kabel dan colokan di belakang TV-ku. Bantu aku kenali mana input yang kupakai buat [PERANGKAT].
+14. Ini tanaman di depanku. Kira-kira apa jenisnya dan apa tanda kalau dia kurang air? Bilang kalau kamu nggak yakin.
+15. Ini barang yang mau aku jual. Bantu tulis deskripsi singkat dari yang kelihatan di kamera.
+
+Tips: tanya satu hal per giliran, kalau gambar kurang jelas minta dia bilang "kurang jelas" daripada nebak. Aku nyusun daftar ini sendiri, bukan daftar resmi OpenAI.
