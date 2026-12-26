@@ -1,0 +1,42 @@
+10 TEMPLATE PERMINTAAN 3D BUAT CLAUDE + CHECKLIST CEK HASIL
+dari @adrianthe.ai
+
+Catatan: 3D Builds dirilis Anthropic 21/12/2026 (beta, paket Pro, Max, Ultra). Sumber: claude.com/changelog/design-3d-parts-in-claude dan claude.com/blog/claude-3d-builds. Template di bawah racikan sendiri, bukan daftar resmi. Isi [kurung siku] pakai kebutuhanmu. Selalu sebut ukuran utama dan cara pembuatannya.
+
+1. Organizer meja
+Rancang organizer meja [PANJANG] x [LEBAR] cm dengan [JUMLAH] sekat buat [ISI]. Dicetak 3D, tebal dinding 2 mm.
+
+2. Dudukan HP
+Rancang dudukan HP lebar 8 cm, sudut miring [SUDUT] derajat, ada celah kabel charger di bawah. Dicetak 3D.
+
+3. Maket kamar
+Bikin maket kamar [P] x [L] meter skala 1:20 dengan [DAFTAR FURNITUR]. Tampilan dari atas.
+
+4. Mainan anak
+Rancang mainan [JENIS] panjang [UKURAN] cm, bagian bergerak bisa muter, semua tepi membulat. Dicetak 3D.
+
+5. Prototipe produk jualan
+Rancang [PRODUK] ukuran [UKURAN] cm, tanpa bagian tipis di bawah 2 mm. Dicetak 3D, buat dilihat dan difoto dulu.
+
+6. Dari foto
+Ini foto benda [NAMA BENDA] yang patah. Rancang bagian penggantinya, ukuran [UKURAN] cm. Aku lampirin ukuran aslinya.
+
+7. Dari sketsa
+Ini sketsa tangan [BENDA]. Ubah jadi model 3D, ukuran utama [UKURAN] cm, tanya aku kalau ada yang kurang jelas.
+
+8. Pengait atau tatakan
+Rancang pengait dinding buat [BARANG] seberat sekitar [BERAT] kg. Jelasin bagian mana yang paling rawan patah.
+
+9. Versi lebih ringan
+Dari model tadi, bikin versi yang pakai bahan lebih sedikit tapi bentuk luarnya sama. Sebut apa yang kamu ubah.
+
+10. Siap ekspor
+Rapiin model terakhir dan jelasin format ekspor yang cocok buat software cetak 3D atau CAD yang aku pakai: [NAMA SOFTWARE].
+
+CHECKLIST CEK HASIL
+- Ukuran utama sudah sesuai yang kamu minta?
+- Ada bagian tipis atau menggantung yang gampang patah?
+- Stress test Claude itu perkiraan awal, bukan jaminan.
+- Benda penahan beban atau soal keselamatan: tes bagian-bagiannya di dunia nyata juga.
+- Belum punya printer 3D? Anthropic menyebut ada templat cetak.
+- Ingat batas pemakaian: tiap desain makan lebih banyak dari chat biasa. Senjata dan karakter berhak cipta ditolak.
