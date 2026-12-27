@@ -1,0 +1,23 @@
+CHECKLIST PRIVASI DIGITAL + 3 PROMPT CEK JEJAK
+dari @adrianthe.ai
+
+Catatan: prompt dan checklist ini racikan sendiri, bukan fitur resmi. Cari data kamu sendiri saja. Hasil AI bisa salah, selalu buka link sumbernya. Info penghapusan dari halaman bantuan Google (support.google.com/websearch/answer/9673730).
+
+3 PROMPT (ganti isian dalam kurung siku)
+1. Cari informasi publik tentang [nama lengkapku] di internet. Rangkum apa yang ketemu dan tulis link sumbernya.
+2. Cari halaman publik yang memuat foto atau nama [nama lengkapku] di [kota/kampus/kantor]. Daftar halamannya, jangan tebak kalau nggak yakin.
+3. Cek apakah nomor HP atau email [aku sebut sendiri] tampil di halaman publik. Tulis halamannya, jangan ulang nomornya penuh.
+
+CHECKLIST MALAM INI
+[ ] Jalanin 3 prompt di atas, catat halaman yang muncul
+[ ] Cek nama kamu beneran kamu, bukan orang lain bernama sama
+[ ] Alamat/telepon/email tampil? Ajukan lewat fitur "Results about you" Google
+[ ] Nomor KTP atau rekening tampil? Ajukan lewat formulir penghapusan konten Google
+[ ] Siapkan URL halaman dan tangkapan layar buat dilampirkan
+[ ] Hubungi pemilik situs asal supaya kontennya diturunin (Google cuma hapus dari hasil pencarian)
+[ ] Batasi siapa yang bisa lihat foto dan profil di medsos
+[ ] Ulangi cek tiap beberapa bulan
+
+JANGAN
+- Jangan pakai buat nyari data orang lain
+- Jangan kirim nomor KTP/rekening penuh ke AI
