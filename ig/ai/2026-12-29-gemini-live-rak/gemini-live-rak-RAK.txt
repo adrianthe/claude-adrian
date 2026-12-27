@@ -1,0 +1,18 @@
+8 KALIMAT PERINTAH GEMINI LIVE (KAMERA) UNTUK TOKO
+dari @adrianthe.ai
+
+Cara pakai: buka aplikasi Gemini, mulai Live, nyalain kamera, arahkan pelan, lalu ucapkan perintahnya. Ganti [ ] sesuai tokomu.
+Catatan: ini racikan aku, bukan daftar resmi Google. Cek hasilnya sama barang aslinya.
+
+1. "Sebutin semua barang yang kelihatan di rak ini, urut dari atas ke bawah."
+2. "Baca struk ini, kelompokin per jenis barang, jumlahin per kelompok."
+3. "Baca semua label harga di sini. Tandai yang formatnya beda atau kelihatan salah ketik."
+4. "Dari nota ini, sebut nama barang, jumlah, dan harga satuan. Bikin daftar rapi."
+5. "Menurut kamu, apa yang bikin display ini kurang menarik? Kasih 3 perubahan kecil yang bisa kulakuin hari ini."
+
+BONUS
+6. "Barang apa di rak ini yang posisinya kurang gampang dijangkau pembeli? Kasih saran tata ulang."
+7. "Dari daftar barang tadi, bikin format tabel dengan kolom nama barang dan catatan, biar gampang kusalin ke Google Sheets."
+8. "Tulisan di kemasan ini kecil dan burem. Baca pelan-pelan, bagian mana yang kamu nggak yakin?"
+
+Ingat: jangan arahin kamera ke data pelanggan.
