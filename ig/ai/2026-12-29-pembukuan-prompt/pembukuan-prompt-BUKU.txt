@@ -1,0 +1,17 @@
+TEMPLATE PROMPT PEMBUKUAN SEDERHANA UNTUK USAHA KECIL
+dari @adrianthe.ai
+
+Cara pakai: buka chat baru di Claude, tempel prompt, ganti [KURUNG SIKU] dengan datamu. Jangan kirim nomor rekening lengkap. Hasilnya hitungan AI, cocokkan 5 transaksi acak dengan data aslimu. Prompt ini racikan aku, bukan fitur resmi QuickBooks.
+
+4 DARI CAROUSEL
+1. Kategorikan mutasi: "Ini mutasi rekening usahaku bulan ini [TEMPEL DATA]. Kelompokkan tiap transaksi ke kategori: bahan, ongkir, iklan, gaji, lain-lain. Tampilkan dalam tabel dan tandai yang kamu ragu."
+2. Cocokkan dengan nota: "Ini daftar pemasukan [DATA] dan daftar nota penjualan [DATA]. Cocokkan satu per satu, lalu tulis mana yang ada di salah satu daftar saja."
+3. Rekonsiliasi akhir bulan: "Saldo akhir di catatanku [ANGKA], di rekening [ANGKA]. Ini transaksi bulan ini [DATA]. Cari kemungkinan penyebab selisihnya dan urutkan dari yang paling mungkin."
+4. Aturan vendor tetap: "Dari transaksi ini [DATA], buat daftar aturan: nama penerima tertentu selalu masuk kategori apa. Tulis sebagai tabel supaya aku bisa cek dan setujui satu per satu."
+
+3 BONUS
+5. Ringkasan laba rugi: "Dari transaksi yang sudah dikategorikan ini [DATA], hitung total pemasukan, total pengeluaran per kategori, dan laba bersih bulan ini. Tampilkan dalam tabel."
+6. Pengingat tagihan telat: "Ini daftar tagihan pelangganku [DATA]. Buat draf pesan WhatsApp sopan untuk yang sudah lewat jatuh tempo, urut dari yang paling lama."
+7. Cek kas cukup: "Saldo kasku [ANGKA]. Pengeluaran wajib minggu depan: [DAFTAR]. Cukup nggak? Kalau kurang, apa yang bisa kutunda?"
+
+Sumber fitur: claude.com/blog/intuit-quickbooks-in-claude (8/12/2026).
