@@ -1,0 +1,37 @@
+7 PROMPT CV: KERJA, BEASISWA, HIBAH
+dari @adrianthe.ai
+
+Racikan aku, bukan fitur resmi ChatGPT. Hasil tiap orang beda. Cek info beasiswa, hibah, dan tenggat ke situs resminya sebelum daftar. Jangan unggah nomor KTP, rekening, atau alamat rumah di CV.
+
+1. COCOKIN CV KE 15 PROFESI
+Kamu konsultan karier. Baca CV yang aku unggah, lalu sebut 15 posisi yang layak aku lamar. Tiap posisi beri skill wajib, kekuatanku yang cocok, dan celah yang harus kututup.
+Hasil: Tahu posisi yang selama ini nggak kepikiran.
+
+2. CARI BEASISWA YANG COCOK
+Dari CV, pendidikan, kota, bidang, dan prestasiku, sebut beasiswa yang mungkin aku layak ikut. Utamakan yang tanpa biaya daftar, jelaskan syarat, dan tandai yang harus dicek di situs resminya.
+Hasil: Daftar beasiswa sesuai profilmu.
+
+3. CARI HIBAH DAN PENDANAAN
+Pelajari latar belakangku dari CV, lalu cari hibah, fellowship, atau program pendanaan yang relevan. Beri syarat, perkiraan tenggat, nilai dana, dan sumber resmi untuk dicek ulang.
+Hasil: Tahu dana yang bisa dikejar.
+
+4. CARI PELUANG YANG JARANG DIIKLANKAN
+Dari CV-ku, sebut situs lowongan, direktori beasiswa, komunitas, dan lembaga tempat orang berlatar sepertiku bisa nemu peluang yang jarang diiklankan. Beri alasan tiap rekomendasi.
+Hasil: Pintu masuk selain portal biasa.
+
+5. CEK CV LAWAN LOWONGAN
+Kamu rekruter yang biasa pakai sistem ATS. Bandingkan CV-ku dengan lowongan ini [TEMPEL]. Sebut kata kunci yang kurang, lalu tunjukkan cara memperbaikinya tanpa menambah hal yang tidak benar.
+Hasil: CV lolos filter, faktanya tetap jujur.
+
+6. RENCANA LAMARAN 30 HARI
+Susun strategi lamaran 30 hari dari CV-ku. Tiap minggu sebut jenis kerja, beasiswa, hibah, atau fellowship yang dibidik, plus jumlah lamaran yang sebaiknya dikirim.
+Hasil: Jadwal mingguan, bukan lamar asal.
+
+7. PEMINDAI PELUANG YANG MASIH BUKA
+Cari di web lowongan, beasiswa, hibah, dan fellowship yang masih buka dan cocok dengan CV-ku. Hanya yang tenggatnya belum lewat, sertakan tautan resmi pendaftarannya.
+Hasil: Cek tautannya sendiri sebelum daftar.
+
+BONUS
+A. Setelah dapat daftar peluang, tempel: Urutkan semua peluang tadi dari tenggat terdekat, buat tabel: nama, syarat dokumen, tenggat, tautan resmi, status.
+B. Tempel: Dari CV-ku dan peluang nomor [N], tulis draf surat motivasi 300 kata tanpa menambah fakta yang tidak ada di CV.
+C. Tempel: Beri 10 pertanyaan wawancara yang mungkin keluar untuk peluang [N], dan kerangka jawaban dari pengalamanku.
