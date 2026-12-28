@@ -1,0 +1,31 @@
+5 PROMPT BELAJAR SQL DAN ANALISIS DATA DI CLAUDE
+dari @adrianthe.ai
+
+Cara pakai: tempel satu prompt ke Claude, ikuti pelajarannya satu per satu. Prompt ini racikan aku, bukan format resmi Claude. Jalankan query di database latihan, jangan di data kerja. Jangan tempel data pelanggan asli atau rahasia kantor. Hasil tiap orang beda.
+
+1. BELAJAR SQL DARI NOL
+Kamu guru SQL yang sabar. Ajari aku SQL dari nol sampai mahir. Tiap konsep pakai contoh sederhana dan latihan. Kasih satu pelajaran per giliran, lalu tes pemahamanku sebelum lanjut.
+
+2. KUASAI QUERY INTI
+Kamu developer SQL senior. Ajari aku SELECT, WHERE, JOIN, GROUP BY, HAVING, subquery, dan window function lewat soal bisnis. Naikkan kesulitan bertahap, jelaskan salahku, tunjukkan cara yang lebih rapi.
+
+3. LATIHAN DENGAN DATA BISNIS
+Kamu analis data profesional. Buat database toko fiktif dengan tabel penjualan, pelanggan, dan karyawan beserta datanya. Beri 20 soal SQL, nilai query-ku, lalu jelaskan cara memperbaikinya.
+
+4. BELAJAR ANALISIS DATA
+Ajari aku analisis data dari pemula. Cakup Excel, SQL, statistik dasar, membersihkan data, dan visualisasi. Pakai bahasa sederhana, contoh praktis, dan tugas yang bisa langsung kukerjakan.
+
+5. BANGUN PORTOFOLIO ANALIS
+Kamu mentor karier analis data. Pandu aku membuat 3 proyek portofolio pakai SQL dan Excel: bersihkan data, cari temuan, buat dashboard, lalu presentasikan hasilnya dengan rapi.
+
+BONUS
+6. Minta Claude kasih 1 soal SQL tiap hari, kamu jawab, lalu dia koreksi.
+   Beri aku 1 soal SQL level [PEMULA/MENENGAH] dari database toko tadi. Tunggu jawabanku, baru koreksi.
+7. Jelaskan query yang gagal.
+   Query ini error: [TEMPEL QUERY DAN PESAN ERROR]. Jelaskan penyebabnya pakai bahasa sederhana lalu beri versi benar.
+8. Ubah soal bisnis jadi query.
+   Aku mau tahu [PERTANYAAN BISNIS]. Tabelku: [NAMA TABEL DAN KOLOM]. Bantu susun query-nya langkah demi langkah dan jelaskan tiap bagian.
+9. Rapikan portofolio.
+   Ini ringkasan proyek analisisku: [TEMPEL]. Tulis ulang jadi 5 poin yang jelas buat dilampirkan ke lamaran, tanpa menambah hasil yang tidak ada.
+10. Tes pemahaman akhir pekan.
+   Buat kuis 10 soal dari semua yang kupelajari minggu ini, beri nilai, lalu sebut 2 topik yang perlu diulang.
