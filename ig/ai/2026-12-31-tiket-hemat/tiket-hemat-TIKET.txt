@@ -1,0 +1,28 @@
+5 PROMPT HEMAT TIKET + LIBURAN
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu. Hasil tiap orang beda, harga dan promo selalu cek ke situs resmi maskapai/hotel.
+
+1. PENCARI TIKET FLEKSIBEL
+"Kamu pakar perjalanan hemat. Aku mau terbang dari [kota asal] ke [tujuan] sekitar [tanggal]. Beri strategi cari tiket termurah: tanggal geser, bandara terdekat, hari terbaik berangkat, dan situs resmi yang harus aku cek."
+
+2. PEMBURU PROMO
+"Kamu pemburu promo tiket. Beri cara memantau promo dan harga yang tiba-tiba turun untuk rute [asal] ke [tujuan]: aplikasi atau situs resmi yang dicek, cara pasang notifikasi harga, dan tanda promo yang aman dipercaya."
+
+3. PENCARI PENGINAPAN HEMAT
+"Aku di [tujuan] selama [jumlah] malam dengan budget maksimal [Rp per malam]. Beri 3 tipe area menginap yang dekat transportasi umum dan tempat wisata, plus hal yang harus dicek di ulasan sebelum booking."
+
+4. PENCARI KEGIATAN GRATIS
+"Aku mau jelajah [tujuan] dengan budget tipis. Daftar 5 kegiatan gratis atau murah: taman, museum, acara lokal, pemandangan. Tulis jam terbaik, perkiraan biaya, dan cara ke sana. Ingatkan aku cek jadwal resminya."
+
+5. AHLI KULINER MURAH
+"Aku suka makanan enak, bukan harga mahal. Rekomendasikan 3 tipe tempat makan lokal di [tujuan] dengan budget [Rp per porsi], menu yang wajib dicoba, dan tanda warung yang dipercaya warga setempat."
+
+BONUS: CHECKLIST SEBELUM BAYAR TIKET
+- Bandingkan harga di situs resmi maskapai, bukan cuma satu aplikasi.
+- Cek biaya bagasi, pilih kursi, dan pajak: total akhir, bukan harga awal.
+- Cek aturan refund dan reschedule.
+- Nama di tiket sama persis dengan paspor/KTP.
+- Cek masa berlaku paspor dan syarat visa tujuan.
+- Jangan kirim data paspor, KTP, atau kartu ke AI.
+- Screenshot harga dan kode booking sebelum bayar.
