@@ -1,0 +1,34 @@
+7 PROMPT RUANGAN LEBIH MAHAL + CHECKLIST BELANJA
+dari @adrianthe.ai
+
+Cara pakai: upload foto ruangan ke ChatGPT (bisa di paket gratis, ada batas pemakaian), lalu tempel prompt. Isi bagian [kurung siku]. Ini racikan, bukan fitur resmi. Hasil tiap orang beda.
+
+1. RENCANA TRANSFORMASI LENGKAP
+"Aku upload foto kamarku. Kamu desainer interior. Nilai tata letak, furnitur, cahaya, dan warna. Beri rencana: apa yang dibuang, dipindah, dicat, ditambah. Budget [Rp] dan gaya [gaya]."
+
+2. BIKIN KELIHATAN MAHAL
+"Lihat foto ruanganku. Cari perubahan paling murah yang dampak visualnya paling besar. Rinci soal lampu, tirai, warna, hiasan dinding, seprai, tanaman, karpet."
+
+3. RENOVASI SESUAI BUDGET
+"Budget maksimal [Rp]. Dari foto ini, bagi ke 3 daftar: wajib, dampak tinggi, opsional. Sebut apa yang dipertahankan, dibuang, diperbaiki, dibeli."
+
+4. TATA ULANG FURNITUR
+"Dari foto ini, susun ulang furnitur tanpa beli baru. Beri 2 opsi tata letak, alur jalan, dan titik fokus ruangan. Jelaskan alasan tiap opsi."
+
+5. CAHAYA DAN WARNA
+"Lihat ukuran ruangan, cahaya alami, lantai, dan warna dinding di foto. Rekomendasikan warna dinding, jenis lampu, posisi tirai, dan warna aksen supaya terasa nyaman."
+
+6. KAMAR SEMPIT TAMPAK LUAS
+"Ruangan ini sempit. Dari foto, beri 7 trik bikin terasa lebih luas: warna, cermin, penyimpanan, ukuran furnitur. Urutkan dari paling murah."
+
+7. CEK KESELURUHAN RUMAH
+"Aku upload foto beberapa ruangan. Nilai bareng-bareng: warna, gaya furnitur, cahaya, dekor yang nggak nyambung. Beri konsep kohesif dan urutan perbaikan."
+
+BONUS 1: "Dari rencana tadi, buat daftar belanja berurutan prioritas dengan perkiraan harga dan kata kunci pencarian di marketplace."
+BONUS 2: "Beri versi sebelum-sesudah dalam bentuk checklist akhir pekan: apa dikerjakan hari 1 dan hari 2."
+
+CHECKLIST SEBELUM BELANJA
+- Ukur ruangan dan furnitur dulu, jangan cuma andalkan perkiraan AI.
+- Cek harga dan stok langsung di toko, AI bisa salah harga terbaru.
+- Beli satu barang dampak terbesar dulu, lihat hasilnya baru lanjut.
+- Jangan unggah foto yang memperlihatkan data pribadi (alamat, dokumen).
