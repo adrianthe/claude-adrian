@@ -1,0 +1,34 @@
+5 PROMPT KONTEN INSTAGRAM + 3 BONUS
+dari @adrianthe.ai
+
+Catatan: prompt ini racikan sendiri, bukan fitur resmi. Claude nggak login ke akunmu, jadi tempel sendiri bahannya (caption, naskah, catatan insight). Jangan kirim password atau data pribadi. Hasil tiap akun beda. Ganti isian dalam kurung siku.
+
+5 PROMPT
+1. Cek niche
+Niche akunku [niche], targetku [siapa]. Dari 5 caption ini [tempel], apa yang kurang jelas? Beri 5 sudut konten yang layak dicoba.
+
+2. Naskah 20 detik
+Tulis naskah reel 20 detik soal [topik]. Dua detik pertama harus bikin orang berhenti scroll. Satu ide saja, akhiri ajakan simpan atau komen.
+
+3. 5 pembuka
+Buat 5 kalimat pembuka reel soal [topik]. Variasikan: pertanyaan, larangan, angka, kontras. Tandai yang paling kuat.
+
+4. Cek orang kabur
+Ini naskahku [tempel]. Tandai bagian yang bikin orang bosan atau kabur. Rapikan jadi lebih singkat tanpa ngubah maksud.
+
+5. Jadwal seminggu
+Susun rencana posting 7 hari soal [niche]. Tiap hari: topik, format, hook, ajakan. Sesuaikan sama waktu luangku [jam per hari].
+
+3 BONUS
+6. Caption dari naskah
+Dari naskah reel ini [tempel], tulis caption 3 baris: janji, isi singkat, ajakan komen. Tanpa emoji, bahasa santai.
+
+7. Evaluasi seminggu
+Ini catatan insight 5 post terakhirku [tempel angka milikku]. Mana yang paling ditonton dan paling disimpan? Apa kemungkinan penyebabnya? Beri 3 hal buat dites minggu depan.
+
+8. Ide dari komen
+Ini 10 komen dan pertanyaan di postku [tempel]. Kelompokkan jadi tema, lalu ubah 3 tema jadi ide konten baru.
+
+TIPS
+- Tes satu ide dulu, lihat respons audiensmu sendiri.
+- AI bisa salah, putusan akhir tetap di kamu.
