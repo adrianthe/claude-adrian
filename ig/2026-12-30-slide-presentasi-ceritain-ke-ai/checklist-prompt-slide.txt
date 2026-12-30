@@ -1,0 +1,19 @@
+KUMPULAN PROMPT SLIDE 3 LANGKAH
+dari @adrianthe_
+
+Ganti bagian [kurung] sama punya lu. Kirim satu-satu di chat yang sama.
+
+LANGKAH 1: SURUH AI NANYA DULU
+"Gua mau presentasi soal [topik], untuk [audiens]. Waktunya [berapa menit]. Isi yang ada di kepala gua: [ceritain bebas, acak juga nggak apa-apa]. Jangan bikin slide dulu, tanya gua dulu apa yang belum jelas."
+
+LANGKAH 2: SUSUN KERANGKA
+"Dari jawaban gua tadi, susun jadi kerangka slide. Judul tiap slide maksimal enam kata, isinya poin pendek. Tandai angka atau fakta yang harus gua cek sendiri."
+
+LANGKAH 3: NASKAH NGOMONG + LATIHAN
+"Bikin naskah ngomong per slide, sekitar satu menit tiap slide, bahasanya santai kayak ngobrol. Terus kasih lima pertanyaan susah yang mungkin ditanyain audiens, sama bantu gua siapin jawabannya."
+
+SEBELUM DIPAKAI
+[ ] Cek lagi semua angka dan fakta dari AI
+[ ] Pindahin teksnya ke PowerPoint, Google Slides, atau Canva
+[ ] Jangan tempel data rahasia kantor ke AI
+[ ] Latihan ngomong minimal sekali pakai naskahnya
