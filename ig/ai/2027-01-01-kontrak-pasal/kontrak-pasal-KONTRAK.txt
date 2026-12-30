@@ -1,0 +1,33 @@
+7 PROMPT BACA KONTRAK + CHECKLIST
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu. Ini bukan nasihat hukum, AI bisa salah baca atau melewatkan pasal. Samarkan KTP, nomor rekening, dan alamat sebelum ditempel. Kontrak besar tetap tunjukkan ke orang yang paham hukum.
+
+1. TERJEMAHIN KE BAHASA BIASA
+"Kamu teman yang paham dokumen. Ini kontrak [jenis kontrak]. Jelaskan tiap pasal dengan bahasa sehari-hari, 2 kalimat per pasal. Tandai istilah yang nggak aku ngerti."
+
+2. CARI PASAL YANG BERAT SEBELAH
+"Baca kontrak ini dari sisiku sebagai [penyewa/karyawan/pelanggan]. Tunjukkan pasal yang terasa berat sebelah, kutip kalimatnya, dan jelaskan kenapa."
+
+3. BIAYA YANG NGGAK DISEBUT DI DEPAN
+"Cari semua biaya, denda, dan kewajiban bayar di kontrak ini, termasuk yang tersirat. Buat tabel: nama biaya, jumlah, kapan ditagih, di pasal berapa."
+
+4. KALAU MAU BERHENTI
+"Dari kontrak ini, jelaskan cara berhenti atau membatalkan: syaratnya, batas waktu pemberitahuan, denda, dan hal yang masih mengikat setelah selesai."
+
+5. PASAL YANG OTOMATIS PERPANJANG
+"Cari pasal tentang perpanjangan otomatis, perubahan harga, dan perubahan syarat sepihak. Kutip kalimatnya dan beri tahu tanggal atau kondisi yang harus aku catat."
+
+6. DAFTAR PERTANYAAN BUAT LAWAN KONTRAK
+"Dari kontrak ini, susun 8 pertanyaan yang sebaiknya aku ajukan ke pihak sebelah sebelum tanda tangan. Urutkan dari paling penting. Pakai nada sopan."
+
+7. KALIMAT NEGO YANG SOPAN
+"Aku keberatan dengan pasal [nomor pasal]. Tulis pesan WA atau email sopan untuk minta diubah, dengan alasan yang jelas dan usulan kalimat penggantinya."
+
+CHECKLIST SEBELUM TANDA TANGAN
+- Sudah baca pasal biaya, denda, dan jangka waktu?
+- Tahu cara berhenti dan batas waktu pemberitahuannya?
+- Ada perpanjangan otomatis atau perubahan harga sepihak?
+- Semua janji lisan sudah tertulis di kontrak?
+- Punya salinan kontrak yang sudah ditandatangani dua pihak?
+- Pertanyaan yang belum dijawab sudah ditanyakan?
