@@ -1,0 +1,66 @@
+KAMUS FRASA FOTO PRODUK
+dari @adrianthe.ai
+
+Cara pakai: ambil 2 sampai 3 frasa dari kategori berbeda, tempel ke prompt gambarmu. Ini racikan frasa, bukan kode resmi tool mana pun. Hasil tiap tool beda.
+
+1. ATUR CAHAYA:
+- soft diffused light – cahaya lembut
+- hard side light – satu sisi terang tegas
+- golden hour glow – hangat sore hari
+- backlit – cahaya dari belakang
+- rim light – garis cahaya di tepi
+- dark moody light – gelap dengan satu titik terang
+- bright even light – terang merata tanpa bayangan
+
+2. LATAR DAN TAMPILAN BERSIH:
+- pure white background – latar putih bersih
+- seamless paper backdrop – kertas polos mulus
+- soft shadow below – bayangan tipis di bawah
+- floating product – produk melayang
+- centered, lots of copy space – tengah, ruang kosong buat teks
+- top-down flat lay – dari atas, ditata rapi
+- product on marble surface – di atas meja marmer
+
+3. PRODUK DALAM SITUASI NYATA:
+- held in hand – dipegang tangan
+- lifestyle scene – dipakai sehari-hari
+- on a shop shelf – di rak toko
+- gift box open – kotak hadiah terbuka
+- unboxing view – tampilan buka paket
+- outdoor natural use – dipakai di luar ruangan
+- stacked set of three – tiga unit ditumpuk rapi
+
+4. TUNJUKIN DETAIL DAN BAHAN:
+- macro texture – tekstur close-up
+- stitching detail – detail jahitan
+- material grain – serat bahan kelihatan
+- exploded view – komponen dipisah melayang
+- cutaway view – dipotong, bagian dalam terlihat
+- all color variants in a row – semua varian warna
+- scale next to a hand – ukuran dibanding tangan
+
+5. MAKANAN DAN MINUMAN:
+- steam rising – uap mengepul
+- sauce drip – saus menetes
+- cheese pull – keju melar
+- condensation on glass – embun di gelas dingin
+- fresh ingredients scattered – bahan segar tersebar
+- overhead table spread – meja makan dari atas
+- fine dining plating – tata piring rapi
+
+6. GAYA FOTO DAN FORMAT JUALAN:
+- film grain look – butiran film analog
+- high contrast black and white – hitam putih kontras
+- clean minimal catalog style – katalog polos rapi
+- vertical 4:5 for feed – ukuran feed IG
+- vertical 9:16 for story – ukuran story
+- square 1:1 for marketplace – kotak marketplace
+- poster layout with empty space – poster, ruang teks
+
+3 CONTOH PROMPT SIAP PAKAI
+
+1. Foto produk botol kecil di atas meja, pure white background, soft diffused light, soft shadow below, centered, lots of copy space, 4:5.
+2. Foto produk dipegang tangan, lifestyle scene, golden hour glow, macro texture pada bahan, clean minimal catalog style, 4:5.
+3. Minuman dingin di gelas, condensation on glass, backlit, overhead table spread dengan bahan segar tersebar, 1:1 untuk marketplace.
+
+Ganti nama produk dan detailnya sesuai barang jualanmu. Cek hasil gambar sebelum dipakai jualan, jangan sampai bentuk atau warna produk beda dari aslinya.
