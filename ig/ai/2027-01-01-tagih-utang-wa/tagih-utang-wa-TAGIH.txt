@@ -1,0 +1,36 @@
+5 TEMPLATE PESAN TAGIH UTANG
+dari @adrianthe.ai
+
+Racikan aku, bukan fitur resmi. Hasil tiap orang beda. Bukan nasihat hukum. Jangan mengancam, jangan menyebar chat, simpan bukti pinjaman. Ganti [NAMA], [JUMLAH], [TANGGAL] dengan data asli.
+
+1. PENGINGAT HALUS DULU
+Kamu teman yang sopan. Tulis pesan WhatsApp singkat untuk mengingatkan [NAMA] soal pinjaman [JUMLAH] dari [TANGGAL]. Nada santai, tanpa menyindir, tanpa menyalahkan, maksimal 3 kalimat.
+Hasil: Pesan pertama yang nggak bikin canggung.
+
+2. SEBUT TANGGAL DAN JUMLAH
+Tulis pesan WA yang menyebut jelas jumlah [JUMLAH] dan tanggal pinjam [TANGGAL], lalu tanya kapan [NAMA] bisa kembalikan. Nada tetap ramah, kalimat pendek, tanpa nada menuduh.
+Hasil: Pesan jelas, orangnya nggak bisa pura-pura lupa.
+
+3. TAWARKAN CICILAN
+Tulis pesan WA yang menawarkan [NAMA] mencicil [JUMLAH] dalam [BERAPA] kali dengan tanggal yang disepakati. Beri ruang dia memilih jadwal sendiri. Nada pengertian tapi tetap jelas ada batas waktu.
+Hasil: Dia merasa dibantu, kamu tetap dapat kepastian.
+
+4. VERSI TEGAS TAPI SOPAN
+Tulis pesan WA tegas ke [NAMA] karena pesan sebelumnya belum dibalas. Sebut jumlah dan tenggat [TANGGAL BARU]. Tanpa ancaman, tanpa kata kasar, tanpa membawa orang lain.
+Hasil: Tegas tanpa jadi musuhan.
+
+5. PESAN TERAKHIR DAN CATATAN
+Tulis pesan WA terakhir yang menutup urusan secara dewasa: ingatkan jumlah dan tenggat, sebut aku akan mencatat soal ini, dan beri satu pintu terakhir untuk bicara. Tanpa ancaman. Lalu buat ringkasan 3 baris riwayat pesanku untuk catatan pribadi.
+Hasil: Ada penutup dan catatan rapi.
+
+KAPAN NAIK TINGKAT
+- Pesan 1: kalau belum jatuh tempo atau baru lewat beberapa hari.
+- Pesan 2: kalau pesan 1 dibalas ngambang atau dibaca saja.
+- Pesan 3: kalau dia mengaku belum mampu bayar penuh.
+- Pesan 4: kalau tenggat cicilan lewat tanpa kabar.
+- Pesan 5: pilihan terakhir sebelum kamu putuskan langkah selanjutnya sendiri.
+Beri jeda beberapa hari antar pesan, jangan kirim bertubi-tubi.
+
+BONUS
+- Kalau mau ngomong langsung: minta AI bikin 3 kalimat pembuka telepon yang tenang.
+- Sebelum meminjamkan lagi: minta AI susun catatan pinjaman 1 halaman (jumlah, tanggal, tenggat) yang disetujui berdua.
