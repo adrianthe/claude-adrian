@@ -1,0 +1,47 @@
+7 PROMPT MENU HEMAT DARI ISI KULKAS
+dari @adrianthe.ai
+
+Racikan aku, bukan fitur resmi. Hasil tiap orang beda. Bahan berbau atau berlendir, buang saja. Soal alergi atau kondisi kesehatan, tanya ahli gizi atau dokter. Ganti [DAFTAR BAHAN] dan isian lain dengan data kamu.
+
+1. MENU DARI SISA BAHAN
+Isi kulkasku: [DAFTAR BAHAN]. Susun 3 menu makan malam yang cuma pakai bahan ini plus bumbu dapur dasar. Tulis langkah masaknya singkat, maksimal 5 langkah per menu.
+Hasil: Malam ini nggak jadi pesan antar.
+
+2. MENU 7 HARI
+Dari bahan ini: [DAFTAR BAHAN], susun menu makan 7 hari untuk [JUMLAH] orang. Satu baris per hari: sarapan, makan siang, makan malam. Pakai bahan yang sama berulang biar hemat.
+Hasil: Seminggu makan sudah kebayang.
+
+3. DAFTAR BELANJA TAMBAHAN
+Dari menu 7 hari tadi, tulis daftar belanja untuk bahan yang belum ada. Kelompokkan: sayur, protein, bumbu, lainnya. Budget maksimal [Rp]. Coret yang bisa diganti pakai bahan yang sudah ada.
+Hasil: Belanja sekali, nggak bolak-balik.
+
+4. SELAMATKAN SAYUR LAYU
+Aku punya [SAYUR] yang mulai layu tapi belum busuk. Beri 4 cara olah supaya habis hari ini: tumis, sup, goreng, atau lainnya. Sebut tanda mana yang masih aman dan mana yang harus dibuang.
+Hasil: Sayur selamat, uang nggak terbuang.
+
+5. MASAK SEKALI, MAKAN TIGA KALI
+Beri 3 resep yang bisa dimasak sekali dalam porsi besar lalu diolah jadi 3 menu beda untuk 3 hari. Pakai bahan: [DAFTAR BAHAN]. Sebut cara simpan di kulkas atau freezer dan batas waktunya.
+Hasil: Satu sesi masak, tiga hari beres.
+
+6. MENU SESUAI KONDISI
+Susun menu 3 hari dari bahan [DAFTAR BAHAN] dengan batasan: [ALERGI / PANTANGAN / DIET]. Tandai bahan yang perlu aku cek lagi. Ingatkan aku konsultasi ke ahli gizi kalau ada kondisi kesehatan.
+Hasil: Menu hemat yang tetap sesuai batasanmu.
+
+7. BEKAL ANAK ATAU KANTOR
+Buat 5 ide bekal sederhana dari bahan [DAFTAR BAHAN], dimakan dingin atau dihangatkan di microwave. Tiap ide: bahan, cara siap dalam 15 menit, dan cara kemas supaya nggak basi sampai siang.
+Hasil: Bekal siap tanpa mikir pagi-pagi.
+
+BONUS: TEMPLATE DAFTAR BELANJA MINGGUAN
+Salin, isi, lalu tempel ke catatan HP.
+
+Anggaran minggu ini: Rp ____
+Sayur: ____
+Protein (telur, tahu, tempe, ayam, ikan): ____
+Bumbu yang habis: ____
+Lainnya: ____
+Sudah ada di kulkas, JANGAN dibeli lagi: ____
+Total perkiraan: Rp ____
+
+Tips: tempel daftar bahan kulkasmu ke prompt 1, lalu minta AI mencoret dari daftar belanja apa yang sudah kamu punya.
+
+dari @adrianthe.ai
