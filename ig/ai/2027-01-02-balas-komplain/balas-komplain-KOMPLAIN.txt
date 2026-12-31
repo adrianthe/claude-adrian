@@ -1,0 +1,64 @@
+7 PROMPT BALAS KOMPLAIN PELANGGAN + TEMPLATE 10 SITUASI
+dari @adrianthe.ai
+
+Catatan: prompt ini racikan, bukan fitur resmi tool mana pun. Baca balasan AI sebelum dikirim, samarkan nama dan nomor pelanggan, jangan janji yang nggak bisa kamu tepati.
+
+1. BACA DULU, JANGAN LANGSUNG BALES
+Ini pesan komplain pelanggan: [PESAN]. Rangkum keluhannya dalam 2 kalimat, tandai yang sebenarnya dia minta, dan sebut emosinya. Belum perlu membalas.
+Hasil: Kamu paham masalahnya sebelum mengetik.
+
+2. BALASAN PERTAMA YANG MENENANGKAN
+Tulis balasan WhatsApp untuk komplain ini: [PESAN]. Urutannya: terima kasih sudah memberi tahu, akui keluhannya, bilang akan dicek. Maksimal 4 kalimat, nada hangat, tanpa janji yang belum pasti.
+Hasil: Pelanggan merasa didengar.
+
+3. MINTA MAAF TANPA MENYALAHKAN
+Buat 3 versi permintaan maaf untuk kejadian ini: [KEJADIAN]. Jangan menyalahkan pelanggan, kurir, atau tim. Jangan terlalu berlebihan. Satu versi singkat, satu formal, satu santai.
+Hasil: Maaf yang tulus, bukan drama.
+
+4. TAWARIN SOLUSI YANG JELAS
+Masalahnya: [MASALAH]. Pilihan yang bisa kuberikan: [PILIHAN: ganti, retur, atau refund]. Susun balasan yang menawarkan pilihan itu dengan langkah dan estimasi waktu. Jangan menambah janji di luar pilihanku.
+Hasil: Pelanggan tahu langkah berikutnya.
+
+5. TOLAK DENGAN SOPAN
+Pelanggan minta [PERMINTAAN], padahal kebijakanku: [KEBIJAKAN]. Tulis penolakan yang sopan: jelaskan alasannya sederhana, sebut hal yang masih bisa kubantu, dan tutup dengan ramah.
+Hasil: Tegas tanpa terdengar ketus.
+
+6. KALAU PELANGGANNYA SUDAH MARAH
+Pesan ini nadanya marah: [PESAN]. Buat balasan yang pendek, tidak membela diri, tidak membalas nada marahnya, dan fokus ke satu langkah yang bisa kulakukan sekarang.
+Hasil: Suasana turun, bukan makin panas.
+
+7. TINDAK LANJUT SETELAH BERES
+Komplain ini sudah kuselesaikan: [RINGKASAN]. Tulis pesan tindak lanjut 3 kalimat untuk memastikan pelanggan puas dan mengucapkan terima kasih. Jangan menawarkan diskon kalau tidak kuminta.
+Hasil: Pelanggan kecewa bisa balik lagi.
+
+BONUS: TEMPLATE BALASAN 10 SITUASI (ganti isian dalam kurung siku)
+
+1. Barang telat
+Halo [NAMA], makasih sudah kabarin. Maaf pesananmu belum sampai. Aku cek ke kurir hari ini dan kabarin lagi paling lambat [WAKTU].
+
+2. Barang rusak
+Halo [NAMA], maaf barangnya sampai dalam kondisi rusak. Boleh kirim foto kondisinya? Setelah itu aku proses [GANTI/REFUND] ya.
+
+3. Barang salah kirim
+Halo [NAMA], maaf kami keliru kirim. Aku siapkan barang yang benar. Barang yang salah boleh dikirim balik, ongkirnya kami yang tanggung.
+
+4. Ukuran tidak cocok
+Halo [NAMA], makasih infonya. Untuk tukar ukuran, syaratnya [SYARAT]. Kalau sesuai, kabari aku ukuran yang diinginkan ya.
+
+5. Minta refund di luar kebijakan
+Halo [NAMA], aku paham kamu kecewa. Untuk kasus ini kami belum bisa refund karena [ALASAN]. Yang bisa kubantu: [ALTERNATIF].
+
+6. Layanan lambat dibalas
+Halo [NAMA], maaf balasannya lama. Terima kasih sudah sabar. Soal [MASALAH], ini jawabannya: [JAWABAN].
+
+7. Pelanggan marah
+Halo [NAMA], aku minta maaf atas ketidaknyamanannya. Hal pertama yang kulakukan sekarang: [LANGKAH]. Kabar berikutnya kusampaikan sebelum [WAKTU].
+
+8. Ulasan negatif publik
+Halo [NAMA], terima kasih masukannya dan maaf atas pengalamanmu. Kami ingin membereskannya, boleh lanjut lewat pesan pribadi?
+
+9. Salah info dari kami
+Halo [NAMA], infonya yang kami berikan sebelumnya keliru. Yang benar: [INFO]. Maaf atas kebingungannya, dan terima kasih sudah mengingatkan.
+
+10. Tindak lanjut setelah beres
+Halo [NAMA], masalah [MASALAH] sudah beres ya. Kalau masih ada yang kurang pas, kabari aku. Terima kasih sudah sabar.
