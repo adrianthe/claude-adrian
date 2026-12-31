@@ -1,0 +1,34 @@
+5 PROMPT NEGO GAJI + SKRIP 3 SKENARIO
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu sendiri. Pakai angka dan pencapaian yang benar-benar ada, jangan dikarang. Prompt ini racikan, bukan fitur resmi tool mana pun, dan nggak menjamin gaji naik. Keputusan tetap di perusahaan.
+
+1. KUMPULIN DULU PENCAPAIANMU
+"Aku akan tempel catatan kerjaku 12 bulan terakhir: [CATATAN]. Susun jadi daftar pencapaian per kuartal. Pisahkan hasil nyata dan sekadar tugas rutin. Tandai bagian yang datanya masih kurang."
+Hasil: Daftar bukti, bukan cuma ingatan.
+
+2. UBAH JADI ANGKA BUKTI
+"Dari daftar pencapaian ini: [DAFTAR]. Bantu aku ubah tiap poin jadi kalimat dengan dampak. Pakai hanya angka yang aku kasih. Kalau angkanya belum ada, tanya aku, jangan mengarang."
+Hasil: Poin yang bisa dibuktikan.
+
+3. CARI TAHU TANGGUNG JAWAB BARUMU
+"Ini deskripsi kerjaku dulu: [DESKRIPSI LAMA] dan yang kukerjakan sekarang: [KERJAAN SEKARANG]. Tunjukkan bagian yang sudah melebihi posisiku. Tulis dalam 5 poin singkat."
+Hasil: Alasan yang masuk akal buat naik.
+
+4. SUSUN SKRIP NGOMONG KE ATASAN
+"Buat skrip ngobrol 3 menit dengan atasanku soal kenaikan gaji. Urutannya: terima kasih, 3 bukti terkuat dari [DAFTAR], permintaan yang jelas, lalu tanya pendapatnya. Nada sopan, tenang, tanpa memelas."
+Hasil: Kamu tahu mau ngomong apa.
+
+5. SIAPIN JAWABAN KALAU DITOLAK
+"Atasanku bisa menjawab: belum ada anggaran, nanti saja, atau kerjamu biasa saja. Buat 3 balasan sopan untuk tiap jawaban. Tambahkan satu permintaan alternatif, misalnya evaluasi ulang tanggal tertentu."
+Hasil: Ditolak pun kamu punya langkah lanjut.
+
+BONUS: SKRIP 3 SKENARIO
+1. Atasan bilang 'belum ada anggaran': 'Aku paham kondisinya. Boleh kita jadwalkan evaluasi ulang di [bulan]? Sebelum itu aku mau tahu target apa yang perlu kucapai.'
+2. Atasan bilang 'nanti saja': 'Baik. Kapan waktu yang pas buat bahas ini lagi? Aku catat tanggalnya biar nggak lewat.'
+3. Atasan bilang 'kerjamu biasa saja': 'Terima kasih masukannya. Bagian mana yang menurut Bapak/Ibu perlu aku tingkatkan? Aku mau susun rencananya.'
+
+CEK AMAN
+- Pakai data kerjamu sendiri
+- Jangan bandingkan gaji rekan tanpa izin
+- Pilih waktu yang tenang, bukan pas atasan sibuk
