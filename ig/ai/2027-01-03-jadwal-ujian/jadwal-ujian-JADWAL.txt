@@ -1,0 +1,41 @@
+6 PROMPT JADWAL BELAJAR + TEMPLATE 7 HARI
+dari @adrianthe.ai
+
+Ganti [isian] dengan catatan dan data ujianmu sendiri. Prompt ini racikan, bukan fitur resmi tool mana pun, dan nggak menjamin nilai. Hasil tiap orang beda.
+
+1. PILAH MATERI DULU
+"Ini catatan dan silabus ujianku: [CATATAN]. Kelompokkan jadi topik besar. Tandai mana yang paling sering muncul di silabus dan mana yang masih belum kupahami. Jangan menambah materi yang tidak ada."
+Hasil: Kamu tahu mana yang dikejar duluan.
+
+2. HITUNG WAKTU YANG ADA
+"Ujianku tanggal [TANGGAL]. Aku bisa belajar [JAM] jam per hari, mulai [JAM MULAI]. Hitung total jam belajar yang tersisa dan bagi ke topik tadi sesuai tingkat kesulitannya."
+Hasil: Waktu jelas, bukan perkiraan.
+
+3. SUSUN JADWAL PER HARI
+"Dari pembagian waktu tadi, buat jadwal belajar per hari sampai ujian. Tiap sesi maksimal 45 menit, diselingi istirahat 10 menit. Sisakan hari terakhir untuk mengulang saja."
+Hasil: Tinggal ikuti, nggak perlu mikir.
+
+4. BIKIN LATIHAN SOAL
+"Buat 10 soal latihan dari topik [TOPIK] sesuai catatanku saja. Campur pilihan ganda dan uraian singkat. Jangan kasih jawabannya dulu. Tunggu jawabanku, baru koreksi."
+Hasil: Belajar aktif, bukan cuma baca ulang.
+
+5. JELASKAN YANG BELUM PAHAM
+"Aku masih bingung soal [TOPIK]. Jelaskan seperti ke teman yang baru kenal materi ini. Pakai contoh sehari-hari, lalu tanya aku 2 pertanyaan untuk tes apakah aku sudah paham."
+Hasil: Bagian sulit jadi lebih jinak.
+
+6. RINGKASAN MALAM SEBELUM UJIAN
+"Dari semua topik dan soal yang sudah kupelajari, buat ringkasan satu halaman. Isinya rumus atau istilah penting, 5 kesalahan yang paling sering kulakukan, dan 3 hal yang perlu dicek pagi hari."
+Hasil: Malam terakhir lebih tenang.
+
+BONUS: TEMPLATE JADWAL BELAJAR 7 HARI (isi sendiri)
+Hari 1: Pilah materi + mulai topik tersulit
+Hari 2: Topik sulit kedua + 10 soal latihan
+Hari 3: Topik menengah + koreksi jawaban
+Hari 4: Topik menengah + latihan soal
+Hari 5: Topik ringan + kumpulkan kesalahan
+Hari 6: Ulang semua bagian yang masih salah
+Hari 7: Ringkasan satu halaman + istirahat cukup
+
+Kalau ujianmu cuma 3 hari lagi, padatkan: hari 1 = topik tersulit, hari 2 = latihan soal, hari 3 = ulang + ringkasan.
+
+Catatan: AI cuma bantu menyusun. Kamu yang belajar dan tetap cek materi ke buku atau dosenmu.
