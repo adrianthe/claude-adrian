@@ -1,0 +1,30 @@
+6 PROMPT GEMINI BUAT LAMAR KERJA + CHECKLIST SEBELUM KIRIM
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu sendiri. Gemini tidak login ke akun lowongan, LinkedIn, atau emailmu, dan tidak mengirim lamaran. Kamu tempel bahannya, cek hasilnya, lalu kirim sendiri. Prompt ini racikan, bukan fitur resmi Gemini. Hasil tiap orang beda, dan ini tidak menjamin kamu dipanggil kerja.
+
+1. CARI LOWONGAN YANG COCOK
+"Ini profilku: [SKILL, PENGALAMAN, KOTA, GAJI YANG DIHARAP]. Bantu susun 10 kata kunci pencarian dan daftar situs lowongan yang pas. Tulis juga tanda lowongan yang patut dicurigai."
+
+2. RAPIKAN CV PER LOWONGAN
+"Ini CV-ku: [CV]. Ini deskripsi lowongannya: [LOWONGAN]. Tulis ulang CV dengan format yang mudah dibaca sistem pelamar dan kata kunci yang relevan. Jangan tambah pengalaman yang nggak kupunya."
+
+3. TULIS SURAT LAMARAN
+"Buat surat lamaran 150 kata untuk posisi [POSISI] di [PERUSAHAAN], berdasarkan CV dan lowongan tadi. Nada sopan dan jujur, sebut 2 kecocokan utama. Beri 1 versi lebih santai."
+
+4. CARI LOWONGAN YANG NGGAK DIIKLANKAN
+"Aku mau kerja di bidang [BIDANG] di [KOTA]. Sebut cara mencari peluang yang jarang diiklankan: halaman karier perusahaan, komunitas, dan kenalan. Susun daftar 10 perusahaan yang perlu kucek sendiri."
+
+5. TULIS PESAN KE REKRUTER
+"Buat pesan singkat 60 kata untuk menghubungi rekruter di LinkedIn soal posisi [POSISI]. Sopan, jelas, tanpa memaksa. Tambahkan 1 pesan tindak lanjut kalau 5 hari nggak dibalas."
+
+6. ISI FORMULIR, MINTA IZIN DULU
+"Bantu isi formulir lamaran ini pakai dataku: [DATA]. Tulis jawabannya di sini dulu. Jangan kirim apa pun. Tunggu aku bilang SETUJU sebelum tahap berikutnya."
+
+BONUS: CHECKLIST SEBELUM KIRIM LAMARAN
+- Nama perusahaan dan posisi di surat sudah benar.
+- Semua pengalaman di CV memang kamu punya, tidak ada tambahan dari AI.
+- Gaji, tanggal, dan nomor kontak sudah kamu cek sendiri.
+- Lowongan kamu cek keasliannya: jangan bayar apa pun untuk melamar.
+- Nama file CV jelas, misalnya CV_NamaKamu_Posisi.
+- Kamu yang pencet tombol kirim, bukan AI.
