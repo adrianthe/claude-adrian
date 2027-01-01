@@ -1,0 +1,45 @@
+7 PROMPT RAPIIN FILE LAPTOP + TEMPLATE ATURAN PENAMAAN
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu sendiri. AI cuma melihat daftar nama file yang kamu tempel, bukan isi file-nya. Prompt ini racikan, bukan fitur resmi tool mana pun. Backup folder dulu sebelum memindah atau mengganti nama, dan cek sendiri sebelum menghapus apa pun. Hasil tiap orang beda.
+
+1. SALIN DAFTAR NAMANYA DULU
+"Aku tempel daftar nama file dari satu folder: [DAFTAR NAMA FILE]. Kelompokkan jadi kategori yang masuk akal, misalnya kerja, keuangan, foto, dan lain-lain. Tulis dulu kategorinya, jangan pindahkan apa pun."
+Hasil: Peta isi folder sebelum ada yang digeser.
+
+2. BIKIN STRUKTUR FOLDER
+"Dari kelompok tadi, usulkan struktur folder maksimal 3 tingkat. Beri nama folder singkat tanpa spasi. Tulis dalam bentuk pohon, lalu sebut file mana masuk folder mana."
+Hasil: Struktur yang bisa langsung kamu buat.
+
+3. TENTUKAN ATURAN PENAMAAN
+"Buat aturan penamaan file yang konsisten: tanggal, topik, versi. Beri 5 contoh dari daftar namaku. Hindari kata seperti final, baru, dan revisi2 yang bikin bingung."
+Hasil: Nama file yang bisa dibaca setahun lagi.
+
+4. GANTI NAMA MASSAL
+"Tulis ulang nama file di daftar ini mengikuti aturan tadi. Tampilkan tabel dua kolom: nama lama dan nama baru. Kalau ada yang ambigu, tanya aku dulu."
+Hasil: Tabel lama dan baru buat kamu cek.
+
+5. CARI YANG KELIHATAN DOBEL
+"Dari daftar nama ini, tandai file yang kemungkinan dobel, misalnya ada tulisan salinan, copy, atau (1). Jangan bilang pasti sama, karena kamu cuma melihat nama. Aku yang cek manual."
+Hasil: Daftar curiga dobel, bukan perintah hapus.
+
+6. PISAHKAN ARSIP DAN AKTIF
+"Dari daftar ini, bagi file jadi dua: yang masih dipakai rutin dan yang layak jadi arsip. Pakai petunjuk dari tanggal dan nama. Beri alasan singkat per kelompok, aku yang memutuskan."
+Hasil: Meja kerja lebih ringan.
+
+7. JADWAL RAPI MINGGUAN
+"Buat rutinitas 10 menit tiap Jumat untuk menjaga folder tetap rapi. Isinya 4 langkah singkat dan satu aturan untuk file baru yang masuk. Sesuaikan dengan struktur folder yang sudah kita buat."
+Hasil: Rapinya awet, nggak cuma sehari.
+
+BONUS: TEMPLATE ATURAN PENAMAAN
+Format: TAHUN-BULAN-TANGGAL_topik_versi
+Contoh: 2027-01-03_laporan-penjualan_v2
+- Tanggal selalu di depan supaya urut otomatis.
+- Pakai huruf kecil, pisahkan kata dengan tanda hubung.
+- Versi pakai v1, v2, v3. Jangan pakai final, baru, atau FIX.
+- Satu folder, satu topik. Kalau bingung, tanya: folder ini isinya tentang apa?
+
+BONUS: CEK SEBELUM HAPUS
+- Sudah kamu buka dan baca sendiri isinya?
+- Ada salinannya di tempat lain?
+- Kalau ragu, pindahkan ke folder arsip dulu, hapus bulan depan.
