@@ -1,0 +1,28 @@
+5 PROMPT LATIHAN WAWANCARA KERJA + CHECKLIST H-1
+dari @adrianthe.ai
+
+Ganti [isian] dengan datamu sendiri. Claude tidak tahu pertanyaan asli perusahaanmu, dan jawaban contohnya hanya kerangka. Pakai pengalaman yang benar-benar kamu punya. Prompt ini racikan, bukan fitur resmi Claude. Hasil tiap orang beda dan ini tidak menjamin lolos wawancara.
+
+1. 20 PERTANYAAN + KERANGKA JAWABAN
+"Kamu HRD untuk posisi [POSISI]. Ini CV-ku: [CV]. Ini lowongannya: [LOWONGAN]. Buat 20 pertanyaan yang mungkin muncul (teknis, perilaku, situasi) plus kerangka jawaban dari pengalaman di CV-ku saja."
+
+2. SIMULASI SATU PERTANYAAN PER GILIRAN
+"Jadilah pewawancara posisi [POSISI]. Tanya SATU pertanyaan, tunggu jawabanku, baru lanjut. Jangan kasih komentar dulu. Setelah 8 pertanyaan, baru beri penilaian."
+
+3. KRITIK JAWABANKU
+"Ini jawabanku untuk pertanyaan [PERTANYAAN]: [JAWABAN]. Nilai dari 1-10 soal kejelasan dan bukti. Tunjukkan bagian yang bertele-tele, lalu tulis ulang versi lebih singkat tanpa menambah fakta yang nggak kupunya."
+
+4. PERTANYAAN BALIK KE HRD
+"Untuk posisi [POSISI] di [PERUSAHAAN], susun 6 pertanyaan cerdas yang bisa kuajukan ke pewawancara soal tim, target kerja, dan proses seleksi. Hindari pertanyaan yang jawabannya ada di lowongan."
+
+5. RENCANA LATIHAN 3 HARI
+"Wawancaraku [HARI/TANGGAL]. Susun rencana latihan 3 hari, 45 menit per hari, berdasarkan jawabanku yang masih lemah: [DAFTAR]. Tiap hari beri target dan 1 cara cek sendiri."
+
+BONUS: CHECKLIST H-1 WAWANCARA
+- Baca ulang lowongan dan CV, pastikan semua isi CV bisa kamu jelaskan.
+- Siapkan 3 cerita nyata dari pengalamanmu: berhasil, gagal, kerja sama tim.
+- Cek alamat atau link meeting, waktu, dan zona waktu.
+- Siapkan 3 pertanyaan untuk pewawancara.
+- Tes kamera, mikrofon, dan koneksi kalau wawancara online.
+- Siapkan pakaian dan dokumen yang diminta.
+- Tidur cukup. Jangan bayar apa pun untuk ikut wawancara.
