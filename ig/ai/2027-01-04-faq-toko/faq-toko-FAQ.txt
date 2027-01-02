@@ -1,0 +1,38 @@
+6 PROMPT FAQ TOKO ONLINE + TEMPLATE FAQ SIAP ISI
+dari @adrianthe.ai
+
+Catatan: prompt ini racikan, bukan fitur resmi tool mana pun. Baca jawaban AI sebelum dipakai, isi harga dan kebijakan sendiri, samarkan nama dan nomor pelanggan saat menempel chat. Hasil tiap orang beda.
+
+1. KUMPULIN PERTANYAAN YANG SERING MUNCUL
+Ini chat pelanggan seminggu terakhir: [TEMPEL CHAT, nama dan nomor dihapus]. Kelompokkan pertanyaan yang mirip, lalu urutkan dari yang paling sering muncul. Jangan menambah pertanyaan baru.
+Hasil: Kamu tahu apa yang paling sering ditanya.
+
+2. TULIS JAWABAN BAKUNYA
+Info tokoku: [HARGA, ONGKIR, JAM BUKA, RETUR]. Untuk tiap pertanyaan tadi, tulis jawaban baku. Pakai hanya info yang kuberikan. Kalau datanya kurang, tulis [ISI SENDIRI], jangan mengarang.
+Hasil: Jawaban konsisten, tanpa angka karangan.
+
+3. UBAH JADI BALASAN CHAT CEPAT
+Ubah tiap jawaban jadi balasan WhatsApp maksimal 3 kalimat. Mulai dengan sapaan ramah, tanpa bahasa kaku, dan akhiri dengan satu kalimat ajakan, misalnya lanjut pesan.
+Hasil: Tinggal salin, tempel, kirim.
+
+4. RAPIIN JADI FAQ DI DESKRIPSI TOKO
+Susun semua jawaban tadi jadi halaman FAQ dengan 8 pertanyaan. Urutkan dari yang paling penting buat calon pembeli baru. Kalimat pendek, tanpa janji yang tidak kuberikan.
+Hasil: Calon pembeli baca dulu sebelum chat.
+
+5. SIAPIN BALASAN BUAT YANG DI LUAR FAQ
+Buat 3 balasan untuk pertanyaan yang tidak ada di FAQ. Isinya: terima kasih sudah bertanya, minta detail yang kurang, bilang akan kucek dulu. Jangan menebak jawaban.
+Hasil: Tetap sopan saat belum tahu jawabannya.
+
+6. TES DULU SEBELUM DIPAKAI
+Berperan sebagai pembeli baru. Ajukan 10 pertanyaan tentang tokoku. Jawab hanya pakai FAQ tadi. Tandai pertanyaan yang belum tercakup, biar kutambah jawabannya.
+Hasil: Celah FAQ ketemu sebelum pelanggan nanya.
+
+TEMPLATE FAQ SIAP ISI (ganti [..] dengan info tokomu)
+- Ada stok? "Halo kak, stok [PRODUK] [TERSEDIA/HABIS]. Kalau mau lanjut, kabari ukuran dan alamatnya ya."
+- Berapa ongkirnya? "Ongkir ke [KOTA] sekitar [ISI SENDIRI], cek pasti di keranjang ya kak."
+- Kirim kapan? "Pesanan sebelum jam [JAM] dikirim hari yang sama, setelah itu besok."
+- Bisa retur? "Bisa, syaratnya [KEBIJAKAN TOKO]. Kabari kami maksimal [BATAS WAKTU] setelah barang diterima."
+- Bisa COD? "[YA/TIDAK] kak, untuk wilayah [WILAYAH]."
+- Cara bayar? "Bisa lewat [METODE PEMBAYARAN TOKO]."
+- Jam buka? "Kami balas chat setiap [JAM BUKA]."
+- Bisa dropship/reseller? "[JAWABAN TOKO], info harga reseller kami kirim lewat chat."
