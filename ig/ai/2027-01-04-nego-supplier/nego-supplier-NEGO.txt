@@ -1,0 +1,30 @@
+5 PROMPT NEGO HARGA KE SUPPLIER
+dari @adrianthe.ai
+
+Racikan aku, bukan fitur resmi. Hasil tiap orang beda dan nggak ada jaminan harga turun. Ganti semua isian [KURUNG SIKU] dengan data kamu sendiri. Jangan kirim data rahasia atau pribadi ke AI.
+
+1. KENALI POSISIMU DULU
+Aku mau beli [BARANG] dari supplier dengan jumlah [JUMLAH] per [PERIODE]. Harga sekarang [HARGA]. Bantu aku daftar apa saja yang jadi kekuatanku saat nego, misalnya beli rutin atau bayar cepat. Jangan mengarang fakta yang tidak kusebut.
+
+2. TENTUKAN BATAS SEBELUM NGOMONG
+Dari data tadi, bantu aku tentukan tiga angka: harga ideal, harga yang masih oke, dan batas paling mahal yang kuterima. Jelaskan alasan tiap angka dengan hitungan sederhana dari data yang kukasih.
+
+3. BUKA NEGO DENGAN SOPAN
+Tulis pesan WhatsApp pembuka ke supplier [NAMA]. Nada sopan dan hangat, sebut bahwa aku pelanggan rutin, lalu tanya apakah ada harga khusus untuk pembelian [JUMLAH]. Maksimal 5 kalimat, jangan menyebut pesaing.
+
+4. TAWARKAN IMBAL BALIK
+Supplier bilang harga belum bisa turun. Tulis 3 balasan yang menawarkan sesuatu sebagai gantinya, misalnya pesan lebih banyak, bayar di muka, atau kontrak [DURASI]. Pilih yang paling masuk akal untuk usahaku: [DESKRIPSI USAHA].
+
+5. TUTUP KESEPAKATAN
+Rangkum hasil nego ini jadi pesan konfirmasi singkat: harga, jumlah, tanggal kirim, cara bayar. Tambahkan satu kalimat meminta konfirmasi tertulis. Data kesepakatan: [RINGKASAN].
+
+BONUS A: TEMPLATE BALASAN KALAU DITOLAK
+"Terima kasih infonya, Kak. Boleh aku tahu di angka berapa yang masih memungkinkan untuk jumlah segini? Kalau cocok, aku siap order rutin."
+
+BONUS B: TEMPLATE KALAU HARGA NAIK
+"Aku paham ada penyesuaian. Kalau aku naikkan jumlah order jadi [JUMLAH BARU], apakah ada harga yang lebih ringan?"
+
+BONUS C: TEMPLATE TERIMA KASIH SETELAH DEAL
+"Makasih banyak, Kak, sudah dibantu. Aku konfirmasi ulang ya: [RINGKASAN]. Kalau sudah sesuai, aku lanjut proses."
+
+Catatan: jangan pakai kalimat mengancam atau bohong soal harga pesaing. Nego yang sehat bikin hubungan dagang tahan lama.
